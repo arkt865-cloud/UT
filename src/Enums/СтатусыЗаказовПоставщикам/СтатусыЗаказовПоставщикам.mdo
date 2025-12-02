@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8b02113a-40c4-4848-8789-61a8eb5c97ff" extendedConfigurationObject="f0f914f1-87eb-4a06-a4ed-7e69de8f2d8c">
+  <producedTypes>
+    <refType typeId="70db63e8-a026-4506-ba3b-a9e8b286b036" valueTypeId="b3769d09-0a66-4f3d-8948-5c9486d6e9c6"/>
+    <listType typeId="d265d94c-b9b8-4555-b96d-d28d008e0127" valueTypeId="ffe40119-90cd-4973-b97e-258d223b1fdf"/>
+    <managerType typeId="3135fe6d-13c9-4b99-8760-c31207a0ee6a" valueTypeId="0a28b834-4047-47cc-810c-c8bfe5a058ea"/>
+  </producedTypes>
+  <name>СтатусыЗаказовПоставщикам</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="31586365-5a74-4651-8e9f-0383f231b3f0" extendedConfigurationObject="6c6ec02e-3ed2-4a05-a55f-81415ba33bc2">
+    <name>Закрыт</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

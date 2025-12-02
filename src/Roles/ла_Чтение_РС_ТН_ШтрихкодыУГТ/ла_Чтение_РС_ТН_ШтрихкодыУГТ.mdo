@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="769cc750-3201-4f37-a5de-f38a08302d61">
+  <name>ла_Чтение_РС_ТН_ШтрихкодыУГТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение регистра сведений Штрихкоды УГТ</value>
+  </synonym>
+</mdclass:Role>

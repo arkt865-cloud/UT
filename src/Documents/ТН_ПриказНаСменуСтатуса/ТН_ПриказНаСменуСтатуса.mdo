@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="511554a5-d518-44a3-bffc-2d7e034d5e9e" extendedConfigurationObject="74156d2a-b2ae-45d7-b390-d32bec6db5af">
+  <producedTypes>
+    <objectType typeId="b0dc7b4d-9995-471b-a8a5-d0a6b2a5e264" valueTypeId="96eeb32e-0908-47c7-8aa0-fe5418cf3f77"/>
+    <refType typeId="45b1a4cf-51a5-4801-9ae7-bb5ebfa13bea" valueTypeId="be914f4c-52df-4c6d-bbe1-b6ac72e23778"/>
+    <selectionType typeId="ad5d2455-1afc-486f-87cb-8e34155e55b0" valueTypeId="a23bd0ee-9f0b-4fcc-b270-4959ae3f3a47"/>
+    <listType typeId="4ad8a9d7-b8fd-4030-9a17-cc75654e3282" valueTypeId="06b80dc1-9285-4724-a636-e3b195cd42b4"/>
+    <managerType typeId="07110a14-6f6b-4621-bfdc-9dc7373b9644" valueTypeId="fa24efbe-7811-452c-8142-976f7233d0fd"/>
+  </producedTypes>
+  <name>ТН_ПриказНаСменуСтатуса</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="9f1cfc99-9ea8-44c2-87ed-946ec26bb8b2" extendedConfigurationObject="7d727419-9160-43f6-a575-193cf3da4c74">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="eae1be37-6c5a-41a6-b91b-31124ffdb8d3" extendedConfigurationObject="ce48cc71-bf13-4d57-984d-09112fff9727">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

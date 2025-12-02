@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="681258e0-40e0-4dc6-adb4-7a2efe0b78eb" extendedConfigurationObject="52557c18-8c0c-4643-bd47-a5280405230c">
+  <producedTypes>
+    <objectType typeId="de547fec-1c5c-46f6-9a28-346965ecba00" valueTypeId="5ba8eaee-7ca3-4dde-9223-e3cc01b49f29"/>
+    <refType typeId="ce4aaa22-d0c0-4b30-bd85-38f3f0f136db" valueTypeId="81375119-8c03-4d78-ae1a-4fc0003a57e2"/>
+    <selectionType typeId="325dbef0-0ce1-4abd-a6c3-100bb480f9c8" valueTypeId="d861394e-25c0-477d-91b3-91fd1bc2cd1b"/>
+    <listType typeId="d190de54-c210-4b77-b9e2-1ec38cf23f79" valueTypeId="aaf312bf-5d9c-4efa-b746-c0060910f531"/>
+    <managerType typeId="fb5ff1d1-921a-43da-9582-1ecf07cbce67" valueTypeId="f014a31b-cfff-4276-9dba-43bb3f3cfde8"/>
+  </producedTypes>
+  <name>ТН_ПриказНаВводМП</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="52229294-1a9a-4087-bcd9-6f9854fc2341" extendedConfigurationObject="fe0558fa-bac8-4723-903c-1383c57e7f96">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="102da1a9-4cb9-414e-aeb7-a8fa0f525d7a" extendedConfigurationObject="b182ec93-6679-4bc6-84ca-0b57f6be5e16">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="d3a7d03e-a3fb-4198-9509-bad1a5c350ca" extendedConfigurationObject="3192067a-0278-4605-9c36-135617e268fb">
+    <name>ТН_ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9e2685ec-687b-423f-90db-3a6ee0b48772" extendedConfigurationObject="720347a0-3451-4527-825c-3b7f00bb2ab2">
+  <producedTypes>
+    <refType typeId="6fbb3cc2-d53e-4c6d-8368-19d95f824ff6" valueTypeId="c657996b-e1d8-4569-8fbc-8edd3036c98c"/>
+    <listType typeId="22d63d42-5cc4-4ca3-ba23-18b39a1119a7" valueTypeId="27f6e61a-942a-4679-bc93-c581717a2568"/>
+    <managerType typeId="2987bbeb-c6d0-4b67-bb11-238a1ae440b6" valueTypeId="4ac3d021-ada4-4786-b94f-5d5d9ed0c03d"/>
+  </producedTypes>
+  <name>НазначенияШаблоновЭтикетокИЦенников</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="8daebf92-6acb-41bb-90f3-99a3e85a59e2" extendedConfigurationObject="4152f2df-7fa4-4b1e-afe4-91d65f0db52c">
+    <name>ЭтикеткаДляТоваров</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="6c64d86d-feb0-4f8f-bb07-30693c16cc31" extendedConfigurationObject="30da2a06-698a-4f94-84ff-6d80777fa122">
+    <name>ЦенникДляТоваров</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

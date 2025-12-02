@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0b3964cc-9816-4def-85a3-3f0c3f7467a2" extendedConfigurationObject="17d6d642-f9f4-4184-9494-c31448761a97">
+  <producedTypes>
+    <refType typeId="6d5181c4-e878-40fc-a14f-23a64d4da7dd" valueTypeId="8ab4b1b2-96db-4dbb-942d-91f376c390f9"/>
+    <listType typeId="7dd8dff4-be1d-4b43-b518-bd7be82dfc74" valueTypeId="1c15eac4-7821-4165-8b48-ef177e9c1d6d"/>
+    <managerType typeId="1bb8fa2d-ca95-4c44-ad7b-ab68e42fa804" valueTypeId="edff670e-a334-41bc-974b-dfee6b37be92"/>
+  </producedTypes>
+  <name>ТипыПлатежнойСистемыККТ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="24833014-91fb-4ed6-a094-c70764db1d3c" extendedConfigurationObject="fc13509e-eb4f-4d15-beb7-65b67ba34e89">
+    <name>ПлатежнаяКарта</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="de915211-ff1c-4ef3-b346-95371facdda7" extendedConfigurationObject="e225080a-7355-4bd6-93f0-9701a233c00a">
+    <name>СертификатНСПК</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="a78a72d0-ce3b-4ce2-9cd3-5115a4dc1908" extendedConfigurationObject="058b36d9-0f38-4998-bd16-e38c9448a1ce">
+    <name>СистемаБыстрыхПлатежей</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

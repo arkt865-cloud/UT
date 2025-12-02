@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bd5971d3-b4bd-4c3c-96ec-690e2aeaa516" extendedConfigurationObject="4d062a27-f83e-4b1f-98a4-a2c8b3fbef0f">
+  <producedTypes>
+    <objectType typeId="31efe314-888f-4171-bf5f-de098968a72d" valueTypeId="690e1a70-0d85-4c15-a8c8-d5f7beca0770"/>
+    <refType typeId="9c5701ef-fbf2-4fd1-907d-019613a5352d" valueTypeId="87320bda-10d0-4c20-a086-b8f5b551b7e0"/>
+    <selectionType typeId="c305a53f-eb12-4ee8-9a2d-e2ea0b5e62d1" valueTypeId="e099657a-4d33-4103-adf1-9335f85d2e98"/>
+    <listType typeId="e7d06858-a3d4-41cc-9695-b3765fc1d5c5" valueTypeId="735f4dd2-d1f0-4437-b57f-626c016619d0"/>
+    <managerType typeId="7a1ed01a-804b-4de1-a661-16a3d18663c4" valueTypeId="f8a8dd42-c687-4c3e-9ffb-4090943730df"/>
+  </producedTypes>
+  <name>ТН_ВидыПеремещений</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="1a7316c2-cfbe-4942-b84f-936ac682f017" extendedConfigurationObject="fb10085d-2ab3-46ab-a18d-c37029cfb11d">
+    <name>НазначениеСкладаОтправителя</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ла_НазначенияСклада</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="cba83bfe-27e7-4e16-a418-229d9aa1bbd9" extendedConfigurationObject="2a83a29c-4792-4dc4-9507-e99376b542a5">
+    <name>НазначениеСкладаПолучателя</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ла_НазначенияСклада</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

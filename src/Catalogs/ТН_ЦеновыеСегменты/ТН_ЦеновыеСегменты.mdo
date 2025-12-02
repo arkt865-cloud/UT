@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="3437a7b6-8ecc-472c-baf8-22265deee484" extendedConfigurationObject="e4b97bd1-3c25-4d13-9d7c-c4b69c2b0f27">
+  <producedTypes>
+    <objectType typeId="0d056620-7f11-496e-bef0-ea5f7b7b9c12" valueTypeId="e301c004-6085-4b3d-b3b8-35a9a05977fa"/>
+    <refType typeId="fa9c8e62-445b-4c17-9f63-c6fbe603aff3" valueTypeId="94c717b3-d51b-4578-908b-ff95b2a5c5b3"/>
+    <selectionType typeId="5c696a3e-4676-46b6-96a4-18afb1b32f7e" valueTypeId="99380c02-046f-4719-9b12-8badd4d70a05"/>
+    <listType typeId="9035258e-f5f8-444c-9433-3854f70bd6e8" valueTypeId="f1ad9eaf-bd2e-4304-8384-e58fafcbe667"/>
+    <managerType typeId="471f706d-7839-4aa2-a7b4-9c7c4fd8af6d" valueTypeId="4746aedd-733f-450e-8e61-66b0207da3fd"/>
+  </producedTypes>
+  <name>ТН_ЦеновыеСегменты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

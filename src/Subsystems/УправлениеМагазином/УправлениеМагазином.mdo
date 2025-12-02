@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="82809c21-9ad6-4368-aee5-104070286cbd">
+  <name>УправлениеМагазином</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управление магазином</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.ТН_КартинкаУправлениеМагазином</picture>
+  </picture>
+  <content>CommonCommand.ТН_ДополнительныеОтчеты</content>
+  <content>CommonPicture.ТН_КартинкаУправлениеМагазином</content>
+  <subsystems>Номенклатура</subsystems>
+  <subsystems>ИзменениеЦен</subsystems>
+  <subsystems>ПриемкаТоваров</subsystems>
+  <subsystems>Ценообразование</subsystems>
+  <subsystems>Инвентаризация</subsystems>
+  <subsystems>ПриходныеИРасходныеДокументы</subsystems>
+  <subsystems>ЗаказыНаВывозТовара</subsystems>
+  <subsystems>ПеремещениеВнутриТТ</subsystems>
+  <subsystems>СписаниеИУценка</subsystems>
+  <subsystems>РаботаСТестерами</subsystems>
+  <subsystems>Продажи</subsystems>
+  <subsystems>УчетВремени</subsystems>
+</mdclass:Subsystem>

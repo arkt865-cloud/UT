@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9edb290b-4377-4064-9bfb-c303ab11bf86" extendedConfigurationObject="04784c74-caca-4b91-b015-ed6bc66030ce">
+  <producedTypes>
+    <refType typeId="fa56b9a9-8fc4-4f79-b867-766d1de79ce0" valueTypeId="dec8a486-2bee-443b-bc20-d79379fa929c"/>
+    <listType typeId="86c9187d-5970-4199-a54f-56627f5648f3" valueTypeId="18421e44-64f4-426e-8b66-e4250003a261"/>
+    <managerType typeId="c49adab4-6606-4a17-ae89-b46894ac7786" valueTypeId="321e7aa6-43f4-40e0-927f-6ec7f48223e2"/>
+  </producedTypes>
+  <name>ТН_СтатусыЗаказовНаВывозИзлишков</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <enumValues uuid="685e4357-95cb-4028-919b-04e0fcddf332" extendedConfigurationObject="61131620-f307-4e9f-9523-4f2629737c68">
+    <name>Размещен</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="3fbcb7e8-6c6c-4374-9334-b31875a7d99c" extendedConfigurationObject="ae19cbe9-9a33-4f0d-98c6-0ed379f63823">
+    <name>Закрыт</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="70ef6b0e-490c-4763-8d59-6dfe92108a3d" extendedConfigurationObject="46c14e49-12b2-4600-a071-0ca2115cba50">
+    <name>Аннулирован</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

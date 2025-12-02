@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0fa5e8c7-119e-4c9e-a9c9-baf848b76993">
+  <name>ТН_ДобавлениеИзменение_ГруппыАнализа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Права на добавление/изменение данных справочника Группы анализа</value>
+  </synonym>
+</mdclass:Role>

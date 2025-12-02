@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="21e26417-016f-4666-9918-3b0c3a95ad3c" extendedConfigurationObject="64081e4f-b72e-44e1-b5c2-b18ec45e3e89">
+  <producedTypes>
+    <selectionType typeId="17f525d3-e005-4122-9dba-757c2620678f" valueTypeId="aecfd7ed-1538-45a4-88e3-33be5883efbf"/>
+    <listType typeId="09df6449-ef19-4186-be2b-cb226f8b6516" valueTypeId="26f3005e-8e60-4797-9c50-4b7c2bcb6d23"/>
+    <managerType typeId="e921c18a-dd0b-4d95-81f3-65ff96ff2289" valueTypeId="e155fe1d-79bd-419e-8664-fb426be5a43a"/>
+    <recordSetType typeId="a04f45b5-2b39-4aa9-87a6-8cf887841b71" valueTypeId="ff37aaa8-7fe5-43d4-a5cd-5af98f1d59c2"/>
+    <recordKeyType typeId="cfb0aafe-ed2c-4b6f-b192-0f4e51b0f437" valueTypeId="4b4a7bd4-90a5-4747-b701-e09516334648"/>
+    <recordType typeId="886b7a11-2aa0-425a-b998-012e148d5ea6" valueTypeId="2827e6c9-0fed-4f63-b48d-69b44887dee1"/>
+    <recordManagerType typeId="1e9ab986-2a28-41e3-a14d-ee5f6530f439" valueTypeId="db69812b-647a-463e-b959-f4834f94e66b"/>
+  </producedTypes>
+  <name>ПулКодовМаркировкиСУЗ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:InformationRegister>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6feecac2-f578-42ef-a1e7-06411b4ff681" extendedConfigurationObject="f6ecc26c-bdc7-4d8e-81ef-5bbffd7ce8cf">
+  <producedTypes>
+    <objectType typeId="29794770-ddb4-44f4-934c-ae97327b5934" valueTypeId="44370523-4ee8-41e4-b629-1cf4d224b9b9"/>
+    <refType typeId="75f0adba-e8f1-4943-b18a-82a96b3ae6f1" valueTypeId="ad8d8aac-ec2d-4448-947d-c3b9628be8bf"/>
+    <selectionType typeId="f39e4a82-3c27-4bac-9bc9-5f16884a10db" valueTypeId="3346693c-acd3-495c-b6ed-14b454911a99"/>
+    <listType typeId="2adc159c-4452-44d0-bda2-0fd7ff0a9356" valueTypeId="3ea78e4a-0b47-448a-825e-2684263f6dfd"/>
+    <managerType typeId="b7a58e40-d873-4bc7-a755-42bceb9a84c2" valueTypeId="2b9dc91c-7fef-47e5-93c7-383139bce96a"/>
+  </producedTypes>
+  <name>ШаблоныЭтикетокИЦенников</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="cb572401-50f3-4118-be6b-00c4b68b6e8c" extendedConfigurationObject="13a442c1-4164-4452-862b-8f8010ac9628">
+    <name>ФормаРедактированияШаблонаЭтикетокИЦенников</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

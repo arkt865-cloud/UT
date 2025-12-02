@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:HTTPService xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="62e423bc-8f29-47b3-9432-ffa482079ef0">
+  <name>ла_ТСД</name>
+  <synonym>
+    <key>ru</key>
+    <value>ТСД</value>
+  </synonym>
+  <rootURL>TSD</rootURL>
+  <sessionMaxAge>20</sessionMaxAge>
+  <urlTemplates uuid="5dd3064d-f7c7-42f4-9931-f7c7dc226e68">
+    <name>URLGet</name>
+    <synonym>
+      <key>ru</key>
+      <value>URL Get</value>
+    </synonym>
+    <template>/Get</template>
+    <methods uuid="85612e47-4006-486e-b0ff-8b3929461d4b">
+      <name>Get</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGet</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="9e7a8acd-9dbc-4f24-a6e9-b7bb9ba83294">
+    <name>URLGetOrder</name>
+    <synonym>
+      <key>ru</key>
+      <value>URL Get order</value>
+    </synonym>
+    <template>/GetOrder</template>
+    <methods uuid="5148e7fb-6040-43eb-aa9d-2134d030f830">
+      <name>GetOrder</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get order</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetOrder</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="76f8813b-a3f1-43a0-9bee-951b4f8050f3">
+    <name>URLGetListOfOrders</name>
+    <synonym>
+      <key>ru</key>
+      <value>URL Get list of orders</value>
+    </synonym>
+    <template>/GetListOfOrders</template>
+    <methods uuid="abc71efb-aea0-477e-b97b-516ffce098da">
+      <name>GetListOfOrders</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get list of orders</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetListOfOrders</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="716b1001-d6ae-4517-a8ce-d442281fdb41">
+    <name>URLGetListOfReturnOrders</name>
+    <synonym>
+      <key>ru</key>
+      <value>URL Get list of return orders</value>
+    </synonym>
+    <template>/GetListOfReturnOrders</template>
+    <methods uuid="409d72e3-9fbe-49fe-b4ac-8779434d8685">
+      <name>GetListOfReturnOrders</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get list of return orders</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetListOfReturnOrders</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="515e2500-b358-47f0-82a1-9aa216cf49af">
+    <name>URLGetReturnOrder</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet return order</value>
+    </synonym>
+    <template>/GetReturnOrder</template>
+    <methods uuid="8c3d7bce-558c-4e25-88fd-2f38b7731856">
+      <name>GetReturnOrder</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get return order</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetReturnOrder</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="1e6d5e57-3247-43bb-85fa-fda2d3edce5e">
+    <name>URLGetShopIDDomino</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet shop IDDomino</value>
+    </synonym>
+    <template>/GetShopIDDomino</template>
+    <methods uuid="edf95904-febf-4665-ad2f-ac8b946b34e2">
+      <name>GetShopIDDomino</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get shop IDDomino</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetIDDomino</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="585d563d-9b99-4b06-95c6-4f4c792b7e91">
+    <name>URLGetBarcode</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet barcode</value>
+    </synonym>
+    <template>/GetBarcode</template>
+    <methods uuid="e453b72f-9e49-4a09-b6c6-2fcad8efec63">
+      <name>GetBarcode</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get barcode</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetBarcode</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="5aadc28c-a225-45cc-a7bf-e28992406eb6">
+    <name>URLGetCheckList</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet check list</value>
+    </synonym>
+    <template>/GetCheckList</template>
+    <methods uuid="09fd76a3-2aec-408c-9286-6a89131c3558">
+      <name>GetCheckList</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get check list</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetCheckList</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="b8901b62-ea5c-4b5b-a1b3-f610596acba4">
+    <name>URLGetArticles</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet articles</value>
+    </synonym>
+    <template>/GetArticles</template>
+    <methods uuid="c2c6bffa-086b-4516-bf92-c4f3745b9e1d">
+      <name>GetArticles</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get articles</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetArticlesGetArticles</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="6cf0e9b2-7750-47e3-b6fb-4d1c3a7b2130">
+    <name>URLGetRouteList</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet route list</value>
+    </synonym>
+    <template>/GetRouteList</template>
+    <methods uuid="c9035381-ca59-4a24-ac3b-612175e07b4f">
+      <name>GetRouteList</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get route list</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetRouteListGetRouteList</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="6e879647-0d17-4ad2-bede-74c7aa8e495b">
+    <name>URLGetMatrix</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet matrix</value>
+    </synonym>
+    <template>/GetMatrix</template>
+    <methods uuid="35c857e9-3262-4361-b34b-ea4592637dff">
+      <name>GetMatrix</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get matrix</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetMatrixGetMatrix</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="05b6ba12-216d-494f-964d-bc7f1f96e2a5">
+    <name>URLGetCatalogs</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet catalogs</value>
+    </synonym>
+    <template>/GetCatalogs</template>
+    <methods uuid="64e1d1c4-395a-4459-b86a-9fbe3914e23a">
+      <name>GetCatalogs</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get catalogs</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetCatalogsGetCatalogs</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="8990375f-b201-4da7-94c5-dcbd0b831798">
+    <name>URLGetDeleteOrders</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet delete orders</value>
+    </synonym>
+    <template>/GetDeleteOrders</template>
+    <methods uuid="f87a5d9b-bcb1-403f-8bc2-a79cd1a712cd">
+      <name>GetDeleteOrders</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get delete orders</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetDeleteOrders</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="a5037f0d-345a-4426-a083-08d3d690efbc">
+    <name>URLGetMultiPrice</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet multi price</value>
+    </synonym>
+    <template>/GetMultiPrice</template>
+    <methods uuid="8db0f419-f01a-4d61-8ea7-6f0693ea6db5">
+      <name>GetMultiPrice</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get multi price</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>GetMultiPrice</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="777cc32a-24e0-4c92-8293-d6544782746e">
+    <name>URLPostInvent</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost invent</value>
+    </synonym>
+    <template>/PostInvent</template>
+    <methods uuid="aa7ebef6-7c31-4b78-8bf8-0abc0e13eae6">
+      <name>PostInvent</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post invent</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>PostInvent</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="59ef5a95-530f-422e-bd82-5532649fbb2e">
+    <name>URLPostPriemka</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost priemka</value>
+    </synonym>
+    <template>/PostPriemka</template>
+    <methods uuid="fffa3f7b-ba9e-4fd4-b18c-2beb0c740c32">
+      <name>PostPriemka</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post priemka</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>PostPriemka</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="6794170d-189e-4079-99a4-6e93c0f4efd8">
+    <name>URLPostSinglePriemka</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost single priemka</value>
+    </synonym>
+    <template>/PostSinglePriemka</template>
+    <methods uuid="ede2bde0-e616-46b3-a908-6ed754a796db">
+      <name>PostSinglePriemka</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post single priemka</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>PostSinglePriemka</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="b14b9852-fc9c-443a-b83b-f05d08dbde8f">
+    <name>URLPostReturn</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost return</value>
+    </synonym>
+    <template>/PostReturn</template>
+    <methods uuid="7a55f364-1993-4d4c-bac2-89caea95b352">
+      <name>PostReturn</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post return</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>PostReturn</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="3b0c2888-ecf3-451b-8731-e399e249cb04">
+    <name>URLPostPodsort</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost podsort</value>
+    </synonym>
+    <template>/PostPodsort</template>
+    <methods uuid="c069f2ea-0670-49db-841c-56f544feff21">
+      <name>PostPodsort</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post podsort</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>PostPodsort</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="c3f74e12-f0d4-4229-91f9-331233a19da1">
+    <name>URLPostTransfers</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost transfers</value>
+    </synonym>
+    <template>/PostTransfers</template>
+    <methods uuid="0b6c5ff2-991e-4e34-af58-707440292e85">
+      <name>PostTransfers</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post transfers</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLPostTransfersPostTransfers</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="1afb33f9-8f46-45b4-a2a3-2b4415c94055">
+    <name>URLPostDostavka</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost dostavka</value>
+    </synonym>
+    <template>/PostDostavka</template>
+    <methods uuid="b11139ae-bf96-4058-a78b-7a3f4db7993f">
+      <name>PostDostavka</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post dostavka</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLPostDostavkaPostDostavka</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="ecd76b12-9566-421c-a3f5-bffb90c6fa38">
+    <name>URLPostStartSkan</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost start skan</value>
+    </synonym>
+    <template>/PostStartSkan</template>
+    <methods uuid="d7d882d4-0530-4aee-9bd7-040f5c71160f">
+      <name>PostStartSkan</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post start skan</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLPostStartSkanPostStartSkan</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="3bd416a9-e03b-462b-9e98-bd5fd6312820">
+    <name>URLPostVikladka</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost vikladka</value>
+    </synonym>
+    <template>/PostVikladka</template>
+    <methods uuid="c42fed13-75f0-43b5-8adb-a0c5b6fe20fd">
+      <name>PostVikladka</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post vikladka</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLPostVikladkaPostVikladka</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="25bdd265-810f-480d-ac66-8c0fe767b155">
+    <name>URLPostFoto</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost foto</value>
+    </synonym>
+    <template>/PostFoto</template>
+    <methods uuid="2db83811-db30-4c58-a066-ad5f0d1c676b">
+      <name>PostFoto</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post foto</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLPostFotoPostFoto</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="94fe5b06-16ee-4d89-84f1-a1b07c1cebec">
+    <name>URLPostIdentificator</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost identificator</value>
+    </synonym>
+    <template>/PostIdentificator</template>
+    <methods uuid="9d0e9ad0-8c09-4f9d-a4d7-239f00f30014">
+      <name>PostIdentificator</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post identificator</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLPostIdentPostIdent</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="988de021-573b-494f-887b-26d412deeee6">
+    <name>URLPostBusProcess</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost bus process</value>
+    </synonym>
+    <template>/PostBusProcess</template>
+    <methods uuid="c92cf3c8-e0eb-4100-a544-c01f53638239">
+      <name>PostBusProcess</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post bus process</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLPostBusProcess</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="ff3fb9a1-29e0-4f23-b045-16f3961d0e07">
+    <name>URLCheckingFile</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLChecking file</value>
+    </synonym>
+    <template>/CheckingFile</template>
+    <methods uuid="ebcf3830-c266-4161-a61d-df37671dd85f">
+      <name>CheckingFile</name>
+      <synonym>
+        <key>ru</key>
+        <value>Checking file</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLCheckingFile</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="d6e57612-7b18-4c0e-bc5a-4f4f1e5dd71c">
+    <name>URLGetByCode</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet by code</value>
+    </synonym>
+    <template>/GetByCode</template>
+    <methods uuid="3ca2badf-ddd2-4b15-9fc1-397b8efbdd6e">
+      <name>GetByCode</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get by code</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetByCodeGetByCode</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="6d4ac869-289e-42f5-8b2a-f907f3322b51">
+    <name>URLДатыОтгрузокНаМагазин</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLДаты отгрузок на магазин</value>
+    </synonym>
+    <template>/GetShippingDates</template>
+    <methods uuid="0c77611b-9ada-4ef1-9e69-b4547cc6ff67">
+      <name>ДатыОтгрузокНаМагазин</name>
+      <synonym>
+        <key>ru</key>
+        <value>Даты отгрузок на магазин</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLДатыОтгрузокНаМагазинДатыОтгрузокНаМагазин</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="a8182dc5-f2a0-4329-9ddb-e16edd9aef44">
+    <name>URLGetOwner</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLGet owner</value>
+    </synonym>
+    <template>/GetOwner</template>
+    <methods uuid="265d3a75-2043-4e02-a498-cd9604ae4b28">
+      <name>GetOwner</name>
+      <synonym>
+        <key>ru</key>
+        <value>Get owner</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLGetOwnerGetOwner</handler>
+    </methods>
+  </urlTemplates>
+  <urlTemplates uuid="e6daa3f0-8e59-4dc5-a4a1-5a89bf3ca4bf">
+    <name>URLPostInventGISMT</name>
+    <synonym>
+      <key>ru</key>
+      <value>URLPost invent GISMT</value>
+    </synonym>
+    <template>/PostInventGISMT</template>
+    <methods uuid="2364b3ff-9e6e-4d9f-963c-8d668b1bb205">
+      <name>PostInventGISMT</name>
+      <synonym>
+        <key>ru</key>
+        <value>Post invent GISMT</value>
+      </synonym>
+      <httpMethod>POST</httpMethod>
+      <handler>URLPostInventGISMTPostInventGISMT</handler>
+    </methods>
+  </urlTemplates>
+</mdclass:HTTPService>

@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a07a93c3-9cc1-4b97-9a68-b08c7f60a75b" extendedConfigurationObject="07b3c407-9a3a-4f94-b798-226c96d66840">
+  <producedTypes>
+    <objectType typeId="aad6432e-5276-4e9a-a088-863c80e35db0" valueTypeId="62ae4742-d478-44e4-88d7-05f6ba8baa88"/>
+    <refType typeId="8f3cae4c-3756-4906-8929-b245985d82d9" valueTypeId="20d61d96-a3f5-41d6-bab0-075eca6d206b"/>
+    <selectionType typeId="e015f87d-570e-4b5f-93e5-e62a91edbbaa" valueTypeId="516659b5-c897-4a56-bb7d-3ec6712ffe29"/>
+    <listType typeId="76d89c8c-580c-4c64-a825-1064395dedde" valueTypeId="e5647cfe-234f-4cd4-9bd3-975a729e00b3"/>
+    <managerType typeId="f8c051a6-ff4b-412c-9534-fcd0cb4f4fae" valueTypeId="2c6164b0-89eb-46a9-8ca0-743e93a0b441"/>
+  </producedTypes>
+  <name>Склады</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+    <hierarchical>Checked</hierarchical>
+    <descriptionLength>Checked</descriptionLength>
+  </extension>
+  <hierarchical>true</hierarchical>
+  <descriptionLength>100</descriptionLength>
+  <attributes uuid="c9144202-8684-466a-8a45-81eea1ce9101" extendedConfigurationObject="94ad3eb3-99b0-4182-a385-cf78a614dd8e">
+    <name>ЦеховаяКладовая</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="32382b3e-b8f3-47a5-8f39-5d8fac3db6df" extendedConfigurationObject="c012553b-3166-4faa-8b26-aa4fa06f3d49">
+    <name>ИсточникИнформацииОЦенахДляПечати</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ИсточникиИнформацииОЦенахДляПечати</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="18c83b4b-b3da-4c83-bc2a-97fad875c6cd" extendedConfigurationObject="705875bd-327b-4406-8971-1f2e3104e325">
+    <name>УчетныйВидЦены</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ВидыЦен</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="50e0e09a-98b2-4116-86a8-070b041d8b71" extendedConfigurationObject="2f9ce8f1-8c66-4086-96dc-b98cd095f6d8">
+    <name>РозничныйВидЦены</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ВидыЦен</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="5b57662d-7872-4fd9-aa9d-e09d3b0c44db" extendedConfigurationObject="2cfebe7e-1d28-4aa9-82bc-ad1239d29edc">
+    <name>ТекущийОтветственный</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ФизическиеЛица</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="6c89ef50-8c41-49f8-9bc1-e4fea8f9fff3" extendedConfigurationObject="57e0aed5-e49a-43a9-9de3-168a2b8ab3a5">
+    <name>Календарь</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Календари</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="8d4927e3-7bb0-40c4-8c78-79535d768ef6" extendedConfigurationObject="645fc2cd-4dd7-4d17-bb7b-03bd709a1390">
+    <name>ИспользоватьСтатусыПриходныхОрдеров</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="36da4a2e-1d1c-4aea-b36a-aac0dd465f6b" extendedConfigurationObject="4f41c975-1f0d-4d95-b6fc-9938d4d8d4ff">
+    <name>ИспользоватьОрдернуюСхемуПриОтгрузке</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="57dbede5-cf7d-4c4d-8bb8-6b25d3f7f5f6" extendedConfigurationObject="14004998-ff9c-4a15-8918-de3992d8a065">
+    <name>ДатаНачалаОрдернойСхемыПриОтгрузке</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="d4cb1395-e462-4f3c-9b04-f64869cb3273" extendedConfigurationObject="d7c7e034-87e6-46a2-95d8-673727c1a2d2">
+    <name>ИспользоватьСтатусыРасходныхОрдеров</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="b8ced0a2-56fa-42c6-9656-fb8fb2cb673c" extendedConfigurationObject="f459e2e3-93ba-4b46-9b48-38ca910f782c">
+    <name>ИспользоватьОрдернуюСхемуПриОтраженииИзлишковНедостач</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="317fd43a-01ea-4106-a33b-bc7b7868e453" extendedConfigurationObject="f555b3a4-c778-4c47-b2cd-59b56ab921ff">
+    <name>ДатаНачалаОрдернойСхемыПриОтраженииИзлишковНедостач</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="bbf02d62-6e69-4a49-99a8-b1e514a9ee4b" extendedConfigurationObject="abcd819f-8d0a-483d-a65a-0472e3c63461">
+    <name>ДатаНачалаАдресногоХраненияОстатков</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="17ec3b8f-33aa-47b7-a38d-c2d5006cb068" extendedConfigurationObject="f317d59f-53ea-4eb3-960e-51d09cc25737">
+    <name>ИспользоватьСтатусыПересчетовТоваров</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="9b80c2a4-b4cd-4b3d-bd07-ae10817e3cd3" extendedConfigurationObject="2fa0a18b-71bc-4262-a64b-d02e9ba948a0">
+    <name>КонтролироватьОперативныеОстатки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="8fe9735d-ae49-4bb0-858d-92b3beee5864" extendedConfigurationObject="105516fc-fd0b-4415-ac14-2256fcb2b0d1">
+    <name>ДатаНачалаИспользованияСкладскихПомещений</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="a1772028-9a0b-4914-b037-1a33989cf8c5" extendedConfigurationObject="e7df8c54-b75d-4bea-98ad-344c4dd6e693">
+    <name>НастройкаАдресногоХранения</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.НастройкиАдресногоХранения</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="d3892504-8e22-4e30-929b-27eb40f3aa6a" extendedConfigurationObject="ada0293f-f914-4574-a736-8d902be6260b">
+    <name>ТН_ВидЦеныВременногоСнижения</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ВидыЦен</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="db43a7c4-0953-4aff-85a8-f5ecdc1fb14a" extendedConfigurationObject="b5bcff01-098c-4767-97ce-2ea12d0b26a3">
+    <name>ТипСклада</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ТипыСкладов</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="1dc736d4-e701-4e00-969f-ff60ff52a8f6" extendedConfigurationObject="0c471353-9c40-4232-adee-979899e9bf76">
+    <name>Подразделение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СтруктураПредприятия</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="2ae37144-be0d-4cca-979d-21527b0178bc" extendedConfigurationObject="6456751a-d8bb-4cb7-acf1-a25755d1ab55">
+    <name>ла_НазначениеСклада</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ла_НазначенияСклада</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="a3f93682-fd35-4b73-b8ff-b044a94426d4" extendedConfigurationObject="55267de6-f2f0-4826-aaf8-99a7078c267d">
+    <name>ТН_Организация</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Организации</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="9eca5b74-ecd0-48a0-8d05-832b74941ae4" extendedConfigurationObject="6469b27c-66c5-4010-b852-40fb7585da1d">
+    <name>ТН_КодДомино</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="9c319538-7879-4362-9f65-fc240ebcd761" extendedConfigurationObject="97b70e9d-3bbc-4dc5-8215-dc7f0fdbb707">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="895edcd5-a9f2-4c77-b88f-cf4e517f03d3" extendedConfigurationObject="280ea6c5-73bc-4948-9a45-b1cf91667bce">
+    <name>РазблокированиеРеквизитов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="642e4769-63e3-4220-abc7-49968945dbf9" extendedConfigurationObject="c19b7f70-42b4-4a48-9e04-c86227eb396e">
+  <producedTypes>
+    <selectionType typeId="c4163275-67b3-44dc-ba70-8306b4a6565e" valueTypeId="a25345c4-487d-4e23-9d69-60c90f28f610"/>
+    <listType typeId="680f8aae-1a12-4712-b653-b1202314465e" valueTypeId="ffa979c4-5e63-4dec-a476-c5bbf6df40eb"/>
+    <managerType typeId="103ba4ee-15f2-4a95-8aee-33152c9ecac9" valueTypeId="e6b0131a-f5ab-4272-bf07-c75e6ae74197"/>
+    <recordSetType typeId="4cf055ec-d3af-4491-8aa7-4fe19c6cfc85" valueTypeId="48ade516-7b8a-4ae4-94c6-ccc81755a224"/>
+    <recordKeyType typeId="4be1552f-61eb-4587-b1b3-aad6c1093f2a" valueTypeId="87b87fab-32f1-412d-8138-e43786e2cb3a"/>
+    <recordType typeId="4980489d-b7a6-45e8-b7fa-295782332bea" valueTypeId="feab63b0-7db0-4260-af62-7152ae94a5e3"/>
+    <recordManagerType typeId="bc2abea9-6bf3-43f7-97ff-43aed6eb9dce" valueTypeId="fa6d3de3-2735-4c89-a486-9f1c2639e4d0"/>
+  </producedTypes>
+  <name>ТН_МатрицаПоМагазинам</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <dimensions uuid="942561dc-5ff9-41df-9e07-705d68ef5327" extendedConfigurationObject="9993fbbb-97f8-47be-bfc8-7b1aacb264b6">
+    <name>КубГруппыАнализа</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ТН_КубыГруппыАнализа</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="bfdaf71b-1363-443a-a3e6-b20c95c1ef1e" extendedConfigurationObject="19a7726c-8495-49ca-8c43-31855166b993">
+    <name>Склад</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Склады</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

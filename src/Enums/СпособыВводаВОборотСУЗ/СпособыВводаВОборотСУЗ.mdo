@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="674ad85a-9457-41ed-94b5-8af69107878b" extendedConfigurationObject="f149a3db-292c-4ccc-a682-1908d728e607">
+  <producedTypes>
+    <refType typeId="b9834d09-a69f-4a30-9c81-b12ffda39d66" valueTypeId="bd60e891-b484-4903-8877-7ef778e21368"/>
+    <listType typeId="c6273292-a40e-43f4-835e-23cba7b24982" valueTypeId="db362df8-c85a-4ce1-ac43-571f3abdbbbf"/>
+    <managerType typeId="8499882f-0bfa-4844-9e3f-bb2b620d6344" valueTypeId="0322f828-363d-484c-a8aa-e516749ed446"/>
+  </producedTypes>
+  <name>СпособыВводаВОборотСУЗ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="40ce8ae6-0443-4d26-bf22-7a5ee253843a" extendedConfigurationObject="d0559933-92fa-461b-abc7-a566bae24c45">
+    <name>МаркировкаОстатков</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="c850370d-f58f-4b46-955f-db342ec25bb4" extendedConfigurationObject="12ae645b-b8eb-445b-908d-80d1c4570319">
+    <name>Производство</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="ae72b2fa-0866-4f8c-b6ba-aac0ff026896" extendedConfigurationObject="8144836a-161d-4ee3-80f5-085d5dab706e">
+    <name>Импорт</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="d892c90f-b02f-410a-83cd-5b4037367190" extendedConfigurationObject="de59a559-c3ae-4238-8e0f-fad23eb7d5db">
+    <name>ТрансграничнаяТорговля</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="1a23a36f-1ed4-437f-a2cc-f3516f60cd40" extendedConfigurationObject="34f35a64-8d8e-45b5-a9df-cdb6cfee15d9">
+    <name>Перемаркировка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

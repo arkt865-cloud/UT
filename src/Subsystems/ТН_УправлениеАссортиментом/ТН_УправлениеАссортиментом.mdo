@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c446df1b-e356-4c09-a33f-be1525b51774" extendedConfigurationObject="49ff77c7-de70-4aa9-b71b-0170348e91eb">
+  <name>ТН_УправлениеАссортиментом</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SubsystemExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <content>Extended</content>
+    <commandInterface>Extended</commandInterface>
+  </extension>
+  <content>DataProcessor.ТН_УправлениеАссортиментымиМатрицами</content>
+  <content>DataProcessor.ТН_УстановкаТекстовогоПризнака</content>
+  <content>DataProcessor.ТН_УстановкаЦветовогоОформленияНоменклатуры</content>
+  <content>DataProcessor.ПечатьЭтикетокИЦенников2_5</content>
+  <content>InformationRegister.ТН_НоменклатураЛинейки</content>
+  <content>InformationRegister.ТН_СоставВМТ</content>
+  <content>InformationRegister.ТН_ШтрихкодыУГТ</content>
+  <subsystems>АссортиментныеМатрицы</subsystems>
+  <subsystems>КубыГруппыАнализа</subsystems>
+  <subsystems>ГруппыАнализа</subsystems>
+  <subsystems>УправлениеМерчендайзингом</subsystems>
+  <subsystems>НСИ</subsystems>
+</mdclass:Subsystem>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ecef2140-7748-4491-97c5-a247b75de519" extendedConfigurationObject="9cc05752-ea4d-46eb-aed5-6c6f6d95ca45">
+  <producedTypes>
+    <refType typeId="c7121b41-47e8-409a-aae5-5b4d4c413519" valueTypeId="a912733c-4d34-4f3a-84ce-256a4a48c226"/>
+    <listType typeId="5bcd2591-e6bf-43c2-9302-e9930a8fb394" valueTypeId="d15c7fc5-e1bf-4a47-9062-a99eaa15e05b"/>
+    <managerType typeId="f1d69620-f0ff-4259-841d-90aa5ea54ce7" valueTypeId="391e495d-faa9-44f9-9d41-dab6faaf8d81"/>
+  </producedTypes>
+  <name>ла_НазначенияСклада</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="8aa14741-b78b-4a74-bd69-75a3f27a6870" extendedConfigurationObject="367df269-23bc-4000-b73b-991f97031ed2">
+    <name>ТорговыйЗал</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="18165835-5aa3-41af-92f3-19f50d24d0a7" extendedConfigurationObject="d7d2655c-ed1c-4775-a113-00ff698ced87">
+    <name>Неликвид</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="c1db6087-3693-440a-afb4-573c86851fe3" extendedConfigurationObject="67cb03b2-f4b4-4638-9089-82fbc9e1d52d">
+    <name>ВПути</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="a09e5923-c65e-4fa2-baa5-6a1cfaf8b76a" extendedConfigurationObject="b1e1b47d-ca2c-48cf-8786-407daf327323">
+    <name>Лост</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="c568ac98-3b46-45f8-abbb-dc84d32edb21" extendedConfigurationObject="e4f05044-4185-4c78-94e2-fdcf5bdefbc0">
+    <name>ЛостМаркировка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="ba9eb93c-5c44-4281-be93-9db6b099e801" extendedConfigurationObject="97c64d47-98da-448b-81a5-2130d43ba2dd">
+    <name>ВПутиНовыйМеханизм</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="3bf0c99b-fe32-41b8-aff6-2e9c12f3ab49" extendedConfigurationObject="92898aa3-8cd5-4d4d-b3a8-5f7d1fb5171a">
+    <name>ЛостНовыйМеханизм</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

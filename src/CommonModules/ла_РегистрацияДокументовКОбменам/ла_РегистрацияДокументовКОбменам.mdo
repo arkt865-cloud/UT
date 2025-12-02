@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0546fefe-2faf-42e9-93fe-326ab38b9d2e">
+  <name>ла_РегистрацияДокументовКОбменам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрация документов к обменам</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

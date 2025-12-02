@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9e3ed47e-07ca-4aba-a309-4252830c7544">
+  <name>ТН_ДобавлениеИзменение_Вложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Права на добавление/изменение данных справочника Вложения</value>
+  </synonym>
+</mdclass:Role>

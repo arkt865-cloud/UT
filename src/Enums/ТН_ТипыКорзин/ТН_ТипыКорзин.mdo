@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d969a18e-85a0-4a82-9845-8d1058fd548c" extendedConfigurationObject="4ffd3b92-aa83-4312-8d98-0f2ac1f5425f">
+  <producedTypes>
+    <refType typeId="9622778f-1ecd-4eed-8d5f-8f2a379c6a8e" valueTypeId="72e4a727-6ef0-4951-9529-5c28513ae32a"/>
+    <listType typeId="3e467fa0-fa99-4d3b-9a59-c3893a084671" valueTypeId="608ce10f-440f-4f71-b0bf-72db2d0b4e6b"/>
+    <managerType typeId="ad1350fc-8600-4ecd-9be2-19af8727e5eb" valueTypeId="81d8dee0-ce86-4da6-852d-a246280ec7f6"/>
+  </producedTypes>
+  <name>ТН_ТипыКорзин</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="edd13ade-8ac4-43d9-8f22-ca1fa975c777" extendedConfigurationObject="e4152278-5788-4631-b578-d8aa18c1c5b3">
+    <name>ВМТ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="0e9a1fa1-ed49-4e61-a1cb-a5fef9136fe3" extendedConfigurationObject="96f35ceb-9ae8-47fb-86ec-fa2d0ce2e521">
+    <name>ТоварнаяКорзина</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

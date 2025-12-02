@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b0e4cd9b-e378-4859-a9b5-0ce35e3dd554" extendedConfigurationObject="8965f225-afbc-4ff7-ac96-b5f31f39e808">
+  <producedTypes>
+    <objectType typeId="0842018e-afa5-4c94-9077-29c643f20a86" valueTypeId="b1ce9dc8-08c9-4530-9d0b-8267c6e49ec5"/>
+    <refType typeId="abf18392-4d72-4d56-9a7d-20370b13be4f" valueTypeId="53abc744-28b5-4e47-91ea-82d9b7be68ad"/>
+    <selectionType typeId="4fe98187-5118-4cdc-9ac8-4e269a59c095" valueTypeId="2202ac61-662b-470d-b8ba-1534b140edb0"/>
+    <listType typeId="0d728534-ddb2-49e9-8e9c-a57c579ca726" valueTypeId="2ee14746-cfae-4eb3-9d3b-ff7ef8313a65"/>
+    <managerType typeId="20613ef5-70af-484e-9c1f-900379411fed" valueTypeId="0bca31b5-8ece-458d-9009-7b62b4cb651d"/>
+  </producedTypes>
+  <name>СерииНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="fc4ead31-4142-4027-8fde-e4327abe2335" extendedConfigurationObject="43c7d80b-bd8e-4151-b0e1-084444292845">
+    <name>Номер</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.НомерСерии</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="b4681503-e8a4-429d-950d-f50450270ddf" extendedConfigurationObject="4944dfbb-271e-4809-85a4-b8a501c13d06">
+    <name>ГоденДо</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers/>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

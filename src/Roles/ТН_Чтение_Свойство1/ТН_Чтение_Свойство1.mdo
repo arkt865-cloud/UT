@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21440abc-c615-4144-8d78-54b87b1d9956">
+  <name>ТН_Чтение_Свойство1</name>
+  <synonym>
+    <key>ru</key>
+    <value>Права на чтение данных справочника Свойство 1</value>
+  </synonym>
+</mdclass:Role>

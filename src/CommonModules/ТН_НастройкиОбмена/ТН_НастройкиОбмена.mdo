@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="32eccbcd-9000-4009-aa22-1136ca77e324">
+  <name>ТН_НастройкиОбмена</name>
+  <synonym>
+    <key>ru</key>
+    <value>Т н настройки обмена</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+  <returnValuesReuse>DuringRequest</returnValuesReuse>
+</mdclass:CommonModule>

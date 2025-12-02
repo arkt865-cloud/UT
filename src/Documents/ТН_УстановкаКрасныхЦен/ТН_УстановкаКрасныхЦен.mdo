@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="38619c46-b59c-4c49-b948-ac0dccd8b5c3" extendedConfigurationObject="adeedc09-d110-4c72-999d-a42265826c4f">
+  <producedTypes>
+    <objectType typeId="b50548cb-7b3c-4c5a-825c-6cf3ca332091" valueTypeId="3e4cdfbb-84ec-46e8-b697-f0c6d659e139"/>
+    <refType typeId="4f1e2a1b-1d34-4414-9312-d5b3eb1d7936" valueTypeId="372e4704-be98-4a47-9f26-6f7f9090f42d"/>
+    <selectionType typeId="6301fb79-7af7-4c0c-ac72-1dcd55d82ccf" valueTypeId="dd81e84a-0da8-4782-9dc1-2b3abdad1d2e"/>
+    <listType typeId="20a394d9-fa15-4353-8cb7-ec1fd85ad676" valueTypeId="e5040745-261b-4e0d-a98a-09177f6d38c3"/>
+    <managerType typeId="2b7b85d0-05c5-45b2-889f-f88ec0f5bb95" valueTypeId="fd8a2d87-d726-4ef0-856a-a19ace257adc"/>
+  </producedTypes>
+  <name>ТН_УстановкаКрасныхЦен</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

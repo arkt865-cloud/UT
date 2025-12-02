@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3baab355-5840-4be2-bf72-9e1ae78df29a">
+  <producedTypes>
+    <objectType typeId="10ec83c2-9c2f-44d2-bd38-fc81908400a0" valueTypeId="4570fa8b-8262-4a3a-8ece-16ccb071fffe"/>
+    <managerType typeId="052493d8-5406-4ce6-a395-5cf7a01d9183" valueTypeId="d28d9694-3597-4335-9bf7-d948635b7523"/>
+  </producedTypes>
+  <name>ТН_ПеремещенияУГТСНеликвида</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перемещения УГТ со склада неликвид</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.ТН_ПеремещенияУГТСНеликвида.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="056c584f-e509-4f09-898e-faa0011f7707">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7c337dc2-f72e-4363-9132-a2b7c922e85e" extendedConfigurationObject="0026ae83-2895-428e-ac15-82af36e86bb9">
+  <producedTypes>
+    <objectType typeId="9aaf16eb-5e6c-4305-99aa-9adcd9d30fb4" valueTypeId="2f836a0e-e872-4577-bea5-81003fa1adcb"/>
+    <refType typeId="03c5e853-32a6-450d-8172-7e07bf80ca4f" valueTypeId="46a965a7-a984-41dd-bab1-576d4bfda05a"/>
+    <selectionType typeId="00bbc6ee-3c09-42ea-9896-c888209a4dda" valueTypeId="e68f43f5-baac-4a20-bec2-ef4f086bcac9"/>
+    <listType typeId="e127bacc-f44e-46d2-a2f6-757db0e6e924" valueTypeId="b17aa7a3-933b-41aa-be57-b352b625d2f6"/>
+    <managerType typeId="b41e0f79-57b2-46d6-a83b-6ecc89cf1843" valueTypeId="cab9a4ab-5f64-4346-ab2f-74e3c3a80c2c"/>
+  </producedTypes>
+  <name>ПриобретениеУслугПрочихАктивов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <forms uuid="d8b69d7a-f763-4836-a1f1-8317295e9597" extendedConfigurationObject="b8c1c101-1fcf-48a5-8cf1-7611edbb7e88">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="e35e8d87-8b0a-4a89-a66a-f2a2cbf8a86e" extendedConfigurationObject="2fe7fa30-302c-4cdf-857f-e66abd71ac28">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <tabularSections uuid="e15fcd29-cbe1-4c90-979b-d736c4e91baa" extendedConfigurationObject="4360b5bc-ed05-4557-a458-d5fd0c7b026a">
+    <producedTypes>
+      <objectType typeId="b713f182-1f22-447f-b972-d1c3af4e2b50" valueTypeId="1744835a-e1ed-4d15-a66e-5075cea9e97f"/>
+      <rowType typeId="2b0f9f04-5de0-4900-8a07-35ff0895ffc0" valueTypeId="8b6e8cc7-f780-4460-971f-4cc7811bef0d"/>
+    </producedTypes>
+    <name>Расходы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="a532b7a4-93cb-415d-8c6c-70dc633a242e" extendedConfigurationObject="1e1c2d1e-5586-4eb7-828c-5412f8ff2d73">
+      <name>АналитикаРасходов</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>Characteristic.СтатьиРасходов</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

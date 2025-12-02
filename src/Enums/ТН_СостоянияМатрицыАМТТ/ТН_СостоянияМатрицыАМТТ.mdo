@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ffa51c0d-ceac-455a-94e4-d38cd92f5ff6" extendedConfigurationObject="1ab7b329-87e1-4b06-995c-5c8f29562058">
+  <producedTypes>
+    <refType typeId="3e705806-c33d-4bb0-a075-e01d65562195" valueTypeId="ce67b081-8467-4613-a1cd-fca93d5b5b0b"/>
+    <listType typeId="39c2b52f-b7b2-48c1-86c6-becbd2d55308" valueTypeId="3b328916-c3a1-4949-a6a4-bc6b56471cf0"/>
+    <managerType typeId="39eadab8-7f94-4a0b-8c58-1f97c80d2af6" valueTypeId="02157ede-9c70-4fb5-bee6-a4a15170595f"/>
+  </producedTypes>
+  <name>ТН_СостоянияМатрицыАМТТ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="b424655e-a2f6-48cd-8b06-2ca4cbe3ff38" extendedConfigurationObject="58339ea7-e56e-4486-8252-c0ee3dc069b5">
+    <name>АМТТ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="8cf5d6a2-861e-46bf-b84a-1ac8b7c51f40" extendedConfigurationObject="28a53ab3-7c29-4a18-a764-af3113751cbb">
+    <name>НеАМТТ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

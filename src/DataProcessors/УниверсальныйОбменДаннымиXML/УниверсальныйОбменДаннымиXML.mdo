@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="50144a0d-6f96-4f6a-8d8b-6c3d224c2a02" extendedConfigurationObject="c9035b0f-cfc4-4761-9ba0-a8aacfaa9c72">
+  <producedTypes>
+    <objectType typeId="8cff303a-f3ae-4b96-b707-bfa158cc1c7d" valueTypeId="b09c9a7f-68ef-46c0-b0e6-b2d67e56df83"/>
+    <managerType typeId="6fb11743-c842-435a-aa66-ac72e87ac7fa" valueTypeId="5ab37d21-99df-4256-bffa-2309c4a16be8"/>
+  </producedTypes>
+  <name>УниверсальныйОбменДаннымиXML</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <attributes uuid="a60c10fc-e277-46f2-b106-675ab5cd16a6" extendedConfigurationObject="609a9bc9-4225-4fe1-91fa-90c9c2e5cfba">
+    <name>ИмяФайлаВнешнейОбработкиОбработчиковСобытий</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers/>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:DataProcessor>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="deb4c420-3c2f-4485-a2fd-7e19b05105f0">
+  <name>ТН_ПриемкаТоваровНаТочкуСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приемка товаров на точку сервер</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

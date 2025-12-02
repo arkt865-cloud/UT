@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="5182750e-4257-4f76-972d-4fb71eef664e" extendedConfigurationObject="cdf52ac4-13d7-42dc-b172-94c09cb7945e">
+  <producedTypes>
+    <refType typeId="29773aef-8717-420e-acff-d7067975f364" valueTypeId="a23d3bbc-bfd0-4f52-b506-298f567ab241"/>
+    <listType typeId="857d19c5-29e4-4f5a-8904-8657dfa8f471" valueTypeId="7e3932a6-a2da-4e08-ac2f-61942fdec5fd"/>
+    <managerType typeId="983585b3-6af2-4907-a430-8d1ad83e734e" valueTypeId="9a61b20a-f747-46f2-9384-8701d7793973"/>
+  </producedTypes>
+  <name>ТипыСкладов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="41e30ff2-0842-4bc2-b162-eed4ff0d1c95" extendedConfigurationObject="94e792b8-eb3d-476e-bc10-6552e2d0147c">
+    <name>ОптовыйСклад</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="5cef0783-b484-43e9-b5b5-ec03f4f34607" extendedConfigurationObject="1b09dfb7-8fec-4ddf-8f7f-2285584cea0b">
+    <name>РозничныйМагазин</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

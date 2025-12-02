@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="46b9abac-6e85-4fc7-a80a-0ec3ac15b7c4" extendedConfigurationObject="28487cbc-9630-41d5-a3dd-cf90ce01a110">
+  <name>УправлениеМерчендайзингом</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SubsystemExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <content>Extended</content>
+  </extension>
+  <content>Document.ТН_ДополнительныеМестаПродажи</content>
+  <content>AccumulationRegister.ТН_ДополнительныеМестаПродаж</content>
+  <parentSubsystem>Subsystem.ТН_УправлениеАссортиментом</parentSubsystem>
+</mdclass:Subsystem>

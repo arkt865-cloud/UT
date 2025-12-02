@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a000dc11-1056-4873-ad85-760b6406934b" extendedConfigurationObject="ce15c568-c6b7-4456-ade6-b3c7e1e00080">
+  <producedTypes>
+    <refType typeId="15260aca-b164-4333-91d3-5dc9b75e43b3" valueTypeId="57376ff1-2a9c-4882-bcf9-7b582d2c10f9"/>
+    <listType typeId="22808b6d-b0f3-42fd-91ac-e1277282281b" valueTypeId="f6b74c6c-a8d8-40b6-9c4b-ce26e812a6c7"/>
+    <managerType typeId="8b35e2fa-286b-44f8-957f-097a25c3c536" valueTypeId="c1fafea0-1a04-440f-96a1-55843aeb1da7"/>
+  </producedTypes>
+  <name>ВариантыКурсаДоговора</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

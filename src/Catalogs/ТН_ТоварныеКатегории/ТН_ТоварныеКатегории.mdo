@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="076b9603-6c7d-41c4-a5cd-e266fa7197a5" extendedConfigurationObject="f5633b08-f858-4fca-92ab-b10372e76d3f">
+  <producedTypes>
+    <objectType typeId="f7e86b46-b3a6-4765-916d-40e40d7570ea" valueTypeId="331b2060-4453-4e33-a782-c6c17ad46a24"/>
+    <refType typeId="02f6dd57-ed1a-4495-b3d1-9508e30b2772" valueTypeId="799d2784-95f2-4ff9-9044-9670c33db80e"/>
+    <selectionType typeId="b4e08c3f-4b19-4199-bf6a-fd631080b5b8" valueTypeId="d843af8d-c809-445c-9bb3-c0cec968b5e3"/>
+    <listType typeId="5c8ea20c-1e79-42b4-8cad-1b26b2dd1088" valueTypeId="d3b30f81-b840-4d7b-9934-9f868ab59ab9"/>
+    <managerType typeId="21cad767-8f6d-4495-9895-e3766807ef64" valueTypeId="2daf36bc-545d-49ad-8e7f-8024ec010f38"/>
+  </producedTypes>
+  <name>ТН_ТоварныеКатегории</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="1682eac4-d1be-4e5a-8df6-b3150417c74f" extendedConfigurationObject="2286fa60-5141-4a83-a32b-dbdd018cc86f">
+    <name>ТН_КодДомино</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

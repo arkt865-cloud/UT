@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="cc913bab-cca9-402b-902d-01e529983844" extendedConfigurationObject="4259c461-12b1-4f3e-8283-5927c75afdb6">
+  <producedTypes>
+    <objectType typeId="f81a2130-6d85-4da6-9d4e-06d97910d3ae" valueTypeId="e93bf0db-d4f9-41ee-b2fd-16fbadb10efb"/>
+    <refType typeId="63a6393e-c491-4915-a29b-700b7ea3e70b" valueTypeId="3c885f85-9e4c-4000-9710-a93bf07c9fdb"/>
+    <selectionType typeId="41a9b60b-c01d-43d5-945e-0c79e1f403e7" valueTypeId="6c66ed35-2387-40bd-b1aa-d272cd44bf51"/>
+    <listType typeId="8045079b-94b0-4db4-98f4-657585534508" valueTypeId="ecd6d2ec-bd4e-4d45-912b-ab7415557f63"/>
+    <managerType typeId="e587a15d-1ef6-4c8d-9082-b4b563e12385" valueTypeId="805f39ed-2601-439d-aa65-b46c14d71b82"/>
+  </producedTypes>
+  <name>Контрагенты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <attributes uuid="7c007dbd-1129-4339-9734-5d53c7601c55" extendedConfigurationObject="ce59e7d4-ce32-4e73-8b06-cda594aec2b3">
+    <name>Партнер</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Партнеры</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="aa60a6fe-3bb9-424d-8a4d-a45c24ff39dc" extendedConfigurationObject="94a7affe-e81a-4e16-9597-b677a73ec63f">
+    <name>ЮридическоеФизическоеЛицо</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ЮридическоеФизическоеЛицо</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="cc72e5ed-132e-4722-9706-30d6cb67ba3e" extendedConfigurationObject="2f5a6683-65fb-448c-ad58-641bda49dc85">
+  <producedTypes>
+    <refType typeId="6704574b-3b42-4078-a494-9644b0924fd1" valueTypeId="503b6476-4c13-48a8-8490-25e3cd9466d8"/>
+    <listType typeId="766ff8a7-902d-4b70-b51f-daea66aeb2fc" valueTypeId="be0d0610-24d9-4703-849b-02533a0ca490"/>
+    <managerType typeId="49c3f31d-9be4-4c93-b4c2-8abb7857a2be" valueTypeId="217bbf1f-c665-4b5e-a755-13bdd6703203"/>
+  </producedTypes>
+  <name>ТН_ОперацииВводаВКГА</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

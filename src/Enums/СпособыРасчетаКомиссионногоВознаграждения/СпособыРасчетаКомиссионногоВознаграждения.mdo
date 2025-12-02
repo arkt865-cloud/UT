@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="156174d9-0dcc-40b3-80f0-771da764b063" extendedConfigurationObject="995df211-e1c0-4df8-966c-93df3f50707d">
+  <producedTypes>
+    <refType typeId="685b569a-c7d5-4334-93b7-7e26f0e36497" valueTypeId="cb4c4dd4-010b-4c16-9601-c9305604041e"/>
+    <listType typeId="ecdebf0c-e70d-4dd2-8835-ccccec194606" valueTypeId="4ed0aa82-de98-4d19-898a-762084485780"/>
+    <managerType typeId="0c2bb04f-be1e-4851-9a4d-d9860ae6590e" valueTypeId="30dcf0f5-36ad-4466-a67b-d34a0137c291"/>
+  </producedTypes>
+  <name>СпособыРасчетаКомиссионногоВознаграждения</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

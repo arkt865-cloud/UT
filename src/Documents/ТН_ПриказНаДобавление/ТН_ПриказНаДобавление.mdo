@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7f32d189-d2e1-46bc-98b7-1611dd2cf660" extendedConfigurationObject="3057bbe4-bdd2-4f93-8ca9-b101be4cb916">
+  <producedTypes>
+    <objectType typeId="704c49ce-6dbb-4b00-ade7-56ca98e47581" valueTypeId="894cd3bc-031a-45b4-aa9a-dbe7a502a835"/>
+    <refType typeId="7ce62151-894c-4786-80fe-b66dea6e46f4" valueTypeId="c0a9a9f4-bbc5-49aa-aa08-7dd29e8f6402"/>
+    <selectionType typeId="34cf3481-0429-447d-bf62-79dea44c742c" valueTypeId="ebd96685-384c-4c82-82b5-6925bb1e3050"/>
+    <listType typeId="e8bed11f-9e60-40d5-86d3-9f04081791f8" valueTypeId="50f6f744-1470-4208-b0b5-3be64cb52929"/>
+    <managerType typeId="42e7f6bb-5a56-48e2-a6a7-fdecdfec8aec" valueTypeId="65bf1cca-2b8b-4539-9f50-3605ae3818ea"/>
+  </producedTypes>
+  <name>ТН_ПриказНаДобавление</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <registerRecords>InformationRegister.ТН_СоставВМТ</registerRecords>
+  <attributes uuid="0fa15cda-4dc0-48fe-94b2-e53a5d4cb67e" extendedConfigurationObject="0ceb1d31-872c-4736-a3e8-8f6a8b0c0e48">
+    <name>ТипПриказа</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ТН_ТипыПриказов</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="af7cc8ae-052a-487f-8a57-0bb619106f09" extendedConfigurationObject="68072180-0a2b-4886-9a0b-ec09ae417286">
+    <name>Ответственный</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Пользователи</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="8f1c262d-65e4-4156-ae98-7d07beab5d59" extendedConfigurationObject="a8712926-3d64-4a63-af4d-377d769ab221">
+    <name>Комментарий</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers/>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="995f0bf6-0c4b-433f-b81a-1deb177e186c" extendedConfigurationObject="6c50f0a3-f9dc-44e1-9a10-ff9ca675799c">
+    <name>Корзина</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ТН_Корзины</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <tabularSections uuid="0846196f-a1f6-4481-aff3-0f17dbfe7e4b" extendedConfigurationObject="d19bff71-cafe-4a0c-bdc3-2bae4e72b518">
+    <producedTypes>
+      <objectType typeId="769c50e7-6ca5-4d3b-bb21-af4eaaf4601b" valueTypeId="4beff6cf-c7b1-4b34-83f5-11310213ff62"/>
+      <rowType typeId="4193a233-2a4b-4ab7-9485-7359c49d4fc4" valueTypeId="a24d2aa8-4bdf-4ebe-b0da-965a75279963"/>
+    </producedTypes>
+    <name>Товары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="dfffdfb2-4338-458f-b5a7-81502cca0436" extendedConfigurationObject="f1be6e0f-23d3-4706-b711-d79c29a3558b">
+      <name>Номенклатура</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.Номенклатура</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="003d0a93-460d-4886-b9ff-f072b225ffc5" extendedConfigurationObject="eae285fe-79a3-4d70-a64b-ccacfcabc3fb">
+  <producedTypes>
+    <objectType typeId="2af3b345-638c-46a8-80fc-5daf78c024ff" valueTypeId="91e745e8-51eb-4a57-9530-90976b139715"/>
+    <refType typeId="04d6ef6d-b55e-4470-83f3-3d8ae86cb72f" valueTypeId="1b2754fd-37db-4bd6-a8a8-b18d46f66928"/>
+    <selectionType typeId="bd1b522a-af38-485a-ad04-48031cd68b42" valueTypeId="2130fa9c-5cf4-456e-938e-7e626156d812"/>
+    <listType typeId="dd8e80dd-cc4d-444f-9b44-bf7e75d93d10" valueTypeId="803a375c-df65-4af9-aa2b-7c185c349462"/>
+    <managerType typeId="ed616f88-fac6-4076-a7e3-8bd5a234d430" valueTypeId="e64d4fdf-ccad-4c79-8127-4389e84068ed"/>
+  </producedTypes>
+  <name>РасходныйКассовыйОрдер</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <forms uuid="e6015340-8402-4283-b616-c8a4ddfcdcdf" extendedConfigurationObject="dfe16db0-8dcf-4807-9f95-c1022f0c1bbe">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <commands uuid="dc1c4a38-1b5b-4b5c-8d52-f269fba9009e" extendedConfigurationObject="b171f322-835e-4fd3-93b3-8764a9e488ff">
+    <name>РасходныеКассовыеОрдера</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicCommandExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <group>Checked</group>
+      <commandParameterTypeExtension/>
+    </extension>
+    <group>NavigationPanelImportant</group>
+  </commands>
+</mdclass:Document>

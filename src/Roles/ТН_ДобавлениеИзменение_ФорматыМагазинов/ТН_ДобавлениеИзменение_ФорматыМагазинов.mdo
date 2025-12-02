@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21c60644-2161-4a38-8e46-c891524eb978">
+  <name>ТН_ДобавлениеИзменение_ФорматыМагазинов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Права на добавление/изменение данных справочника Форматы магазинов</value>
+  </synonym>
+</mdclass:Role>

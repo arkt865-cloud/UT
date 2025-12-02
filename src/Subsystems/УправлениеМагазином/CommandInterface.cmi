@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <subsystemsOrder>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.Номенклатура</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.ИзменениеЦен</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.ПриемкаТоваров</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.ПриходныеИРасходныеДокументы</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.ЗаказыНаВывозТовара</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.Инвентаризация</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.ПеремещениеВнутриТТ</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.СписаниеИУценка</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.РаботаСТестерами</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.Продажи</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.Ценообразование</subsystems>
+    <subsystems>Subsystem.УправлениеМагазином.Subsystem.УчетВремени</subsystems>
+  </subsystemsOrder>
+</cmi:CommandInterface>

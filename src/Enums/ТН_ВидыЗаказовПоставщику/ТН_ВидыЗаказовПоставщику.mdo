@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2db1a091-dc53-4d44-8e76-c6131f89da07" extendedConfigurationObject="749edc65-46f1-4fd3-b63d-e4eb5a03d373">
+  <producedTypes>
+    <refType typeId="059a34fc-4f89-4195-bd85-135c08cc426c" valueTypeId="8e622c32-ebc3-417b-b6fd-ff507e5f43dd"/>
+    <listType typeId="34912550-ba11-437c-ade0-5fabce120fef" valueTypeId="e32e1399-8c89-4056-adeb-89bc283d3e09"/>
+    <managerType typeId="191dfc0d-8a93-44e3-8815-23dadae0f427" valueTypeId="5e787d6e-f57e-4a71-9209-f00416a77d42"/>
+  </producedTypes>
+  <name>ТН_ВидыЗаказовПоставщику</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="fc0a27a5-6c9d-4617-a326-01578dbea7e2" extendedConfigurationObject="4da610d2-d807-421d-9c5d-7779d653cf81">
+    <name>РЦПоставщику</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="0902a04c-eecf-4c18-908b-0919128a48f5" extendedConfigurationObject="0b78f66c-c5c3-42fe-a898-b233a54421cd">
+    <name>ТТРЦ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8a7b3e4f-356e-42d3-a8ea-b2b65337330c" extendedConfigurationObject="1f80691d-a262-43cd-8b15-e8cf503a9e0a">
+  <producedTypes>
+    <objectType typeId="b14d641a-bcf7-4158-8181-20063eee3403" valueTypeId="4ed096d5-666b-44e2-9735-402a2ef2569b"/>
+    <refType typeId="e8e6ada8-900e-456f-92c8-92049d7e6954" valueTypeId="b344c7dc-1740-4f69-905c-886378cbb2ef"/>
+    <selectionType typeId="6fc67423-d949-4750-b628-5ba0fa9ac2bc" valueTypeId="23c8f91c-c139-4b48-bfa4-3a5ae05aa17d"/>
+    <listType typeId="0dadc708-8845-443f-946a-5d98dba282b8" valueTypeId="69a63eac-eede-493a-bf20-62b8ea847f61"/>
+    <managerType typeId="b863075a-782f-4d83-8790-0bde8b0897d1" valueTypeId="3f32167a-f4b7-4781-850c-744769acc877"/>
+  </producedTypes>
+  <name>СерииНоменклатурыДляЦенообразования</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

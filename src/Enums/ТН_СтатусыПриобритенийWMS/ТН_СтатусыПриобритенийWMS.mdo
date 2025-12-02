@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="dc1a3322-c6f9-44db-a508-3556536ee467" extendedConfigurationObject="e45f0988-451b-437a-a285-b5c07ef91769">
+  <producedTypes>
+    <refType typeId="fd0e931b-a484-4aa6-9de1-7c1db01b3837" valueTypeId="64303d0a-6cf6-4988-add9-c5c78611aa7a"/>
+    <listType typeId="c523c718-fdd2-435b-b86f-f085a954ba39" valueTypeId="a7deeed5-fa7e-4e77-98e3-c6a7ee5f2654"/>
+    <managerType typeId="a876bb27-6f5e-433f-b251-2908ba3f7f17" valueTypeId="6c0c21a3-5ef5-4a8b-940d-a74b67d96f4b"/>
+  </producedTypes>
+  <name>ТН_СтатусыПриобритенийWMS</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="984764b4-3a9e-491c-b5c3-8694b321c398" extendedConfigurationObject="de0b352e-289e-48d8-93cf-c69cc18fba90">
+    <name>Принят</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

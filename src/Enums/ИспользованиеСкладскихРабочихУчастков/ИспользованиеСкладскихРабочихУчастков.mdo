@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c278e0ca-9e36-486f-b0dc-54fc2f61cb8a" extendedConfigurationObject="99acb177-461e-4f89-aea3-0fffd1ca2f23">
+  <producedTypes>
+    <refType typeId="cd69bb2e-ba48-4c00-ad37-7e49f1a09540" valueTypeId="0a9581dd-55bc-474c-85aa-f84741577562"/>
+    <listType typeId="0caa01d3-71d7-48fb-b2d1-8a5595e2686c" valueTypeId="2013bb36-d690-4aeb-89b3-0923360ac95a"/>
+    <managerType typeId="0cb918ff-b7fa-4e61-b2d1-fba28cb1f28d" valueTypeId="79c19367-c3aa-449f-8f31-0f1c054e1077"/>
+  </producedTypes>
+  <name>ИспользованиеСкладскихРабочихУчастков</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

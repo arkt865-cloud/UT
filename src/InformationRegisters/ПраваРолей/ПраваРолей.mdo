@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ce2ed204-50cd-430b-894b-1f782668f479" extendedConfigurationObject="52ab6aea-e6a0-43f0-9cc8-f7c9126635cc">
+  <producedTypes>
+    <selectionType typeId="9948c715-5a16-41aa-8511-af1ba5b06055" valueTypeId="ee2f194f-b583-4afc-b0cb-65109184772c"/>
+    <listType typeId="803ec43e-dd70-4581-a042-bc9d3cb2f7ab" valueTypeId="0c2f9d27-86ff-40a6-bf38-1325865d91b3"/>
+    <managerType typeId="c0570fca-09f3-4a2a-9f59-53e8633e3833" valueTypeId="72426acf-8880-4f46-8e61-763263c15fba"/>
+    <recordSetType typeId="eef2b9b2-5b74-4c75-92aa-4dc2ebd05970" valueTypeId="bcaf68a5-8396-4485-add4-03ad61ec6073"/>
+    <recordKeyType typeId="a0013238-a502-4771-8ccc-c32690a6bed7" valueTypeId="01791b22-0c8a-4d8f-90fe-f94b2da6231b"/>
+    <recordType typeId="a18dc2dc-a05b-4760-b2c6-168c351c1645" valueTypeId="9d9a5737-4ca7-4a2d-bfd6-1261f42b90af"/>
+    <recordManagerType typeId="df624154-8560-4354-8f8d-3c14fea9e3fb" valueTypeId="2947c177-0881-49df-8f5e-81f763d2754a"/>
+  </producedTypes>
+  <name>ПраваРолей</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:InformationRegister>

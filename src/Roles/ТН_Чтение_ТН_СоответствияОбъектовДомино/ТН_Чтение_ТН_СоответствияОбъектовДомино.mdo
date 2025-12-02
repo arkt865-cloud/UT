@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ab7a74cd-9fe5-43c1-aa4b-35ffeb8038c7">
+  <name>ТН_Чтение_ТН_СоответствияОбъектовДомино</name>
+  <synonym>
+    <key>ru</key>
+    <value>ТН чтение соответствия объектов домино</value>
+  </synonym>
+</mdclass:Role>

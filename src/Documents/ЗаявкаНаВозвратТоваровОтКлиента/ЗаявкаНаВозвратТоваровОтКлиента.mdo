@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b296d3bb-6401-46ff-8a79-bd6809df17d2" extendedConfigurationObject="7d549218-4491-4a44-8169-b63abbfd04ee">
+  <producedTypes>
+    <objectType typeId="970e72ff-d0cf-4a89-b417-7416f7c925f6" valueTypeId="1ed3733e-b2d7-4e7e-ae63-4b1cb9e3c21d"/>
+    <refType typeId="3e0b4b99-d72a-43d3-901b-73903fec0a90" valueTypeId="2749bc57-9b61-4f22-bcc0-438924a73b09"/>
+    <selectionType typeId="072c8c41-1b2c-462b-9cea-09cbb3395ffa" valueTypeId="8b23b24b-18ae-4d54-b0dc-7b00e17d1e19"/>
+    <listType typeId="4894e42a-e742-463c-83b5-08eede4ea8f3" valueTypeId="e826b8e6-1fcc-419f-b346-221fd56ea760"/>
+    <managerType typeId="f33f0cc1-05a6-4455-9875-566c233e4051" valueTypeId="3621d34a-b164-4401-9fd9-4deeb8e37b95"/>
+  </producedTypes>
+  <name>ЗаявкаНаВозвратТоваровОтКлиента</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

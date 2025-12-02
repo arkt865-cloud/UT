@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="41c344ee-90d1-4d5e-a944-0fe1de772876" extendedConfigurationObject="e9878089-011c-4608-902f-a358fcc73d96">
+  <producedTypes>
+    <refType typeId="cc13c601-2929-44db-89dc-e64448df598a" valueTypeId="4f7b5548-8a77-4b10-a24f-3d9a2f966fd9"/>
+    <listType typeId="978e317a-78ba-4fc8-90cb-e01ca86c8309" valueTypeId="d49c4a11-cd58-4130-97f9-ece211e69f35"/>
+    <managerType typeId="b301b06f-d313-41d9-b765-7e1487fe2087" valueTypeId="10391920-2509-4ad2-b62d-1e75a4f3d993"/>
+  </producedTypes>
+  <name>ЮрФизЛицо</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="fe7c0fda-b47b-41c4-a6c1-016113414040" extendedConfigurationObject="1312f787-af91-4e9f-bb79-f968d50d327d">
+    <name>ЮрЛицо</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

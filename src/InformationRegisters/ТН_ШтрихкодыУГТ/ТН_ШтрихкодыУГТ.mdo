@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6a74b2ce-d230-4032-98ca-0956a556d8ce" extendedConfigurationObject="5d8d3bc9-165a-4ea1-8340-9e033e90dfda">
+  <producedTypes>
+    <selectionType typeId="01e1aca3-0466-468b-be8f-889f635e036d" valueTypeId="a374066c-ee33-46e7-9783-3c77335b1a1b"/>
+    <listType typeId="f72ffa7f-0364-4679-948d-7f72b5a334d4" valueTypeId="8e0969dc-45db-4e5c-931f-ae577eed126d"/>
+    <managerType typeId="44fde3ae-4878-4ef5-8728-c49e6c135580" valueTypeId="1aaa406c-d102-4231-864f-304e2064e204"/>
+    <recordSetType typeId="65d02a4a-efa7-4d39-adfa-c713ae60e214" valueTypeId="24876f85-50f2-49f0-beed-2312476e0f8a"/>
+    <recordKeyType typeId="de32e8d1-9269-4a7a-bee8-c4b44d9beab9" valueTypeId="73a3acee-545f-4769-bace-c566019ca5ee"/>
+    <recordType typeId="e5e79db9-a7d5-485e-abbb-0056e87b48db" valueTypeId="9ab2b2d6-359f-482f-881f-d5fbd6dbf044"/>
+    <recordManagerType typeId="cb0e9eb2-1371-4a92-86e9-7d87d233e22f" valueTypeId="988a6926-879a-4dcb-aea0-1ee746bd0f81"/>
+  </producedTypes>
+  <name>ТН_ШтрихкодыУГТ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <recordSetModule>Extended</recordSetModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+</mdclass:InformationRegister>

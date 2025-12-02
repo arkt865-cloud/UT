@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="5d15e5b0-acf6-4107-9d5d-77f8137a6b47" extendedConfigurationObject="a9ca2751-8948-4117-ac10-4783f81777fb">
+  <producedTypes>
+    <refType typeId="ce624e0d-45c4-4888-8c37-22614a4346f3" valueTypeId="cef90c8a-b9f4-4f51-811a-a6026edfbd72"/>
+    <listType typeId="4d0e2c59-61ef-4fe9-99bd-f310e420e261" valueTypeId="60da6cfe-b6c2-4e7d-98d7-2351b5a52752"/>
+    <managerType typeId="0c885009-f504-456d-8d24-1a7e38a8719e" valueTypeId="0c65bd2e-6fbb-42ba-ad45-eb554e4e3569"/>
+  </producedTypes>
+  <name>НазначенияВидовЦен</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="2bf47143-85e1-4c2c-a2f0-fad09bc1b9c4" extendedConfigurationObject="18f357ad-6bc6-4712-b061-9ce5e4856974">
+    <name>ИндивидуальныйДляСклада</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="30baf8c0-f889-46c2-a129-654fdf7e0226" extendedConfigurationObject="2fa9e530-b9af-4e6e-b5f4-671091fb92e3">
+    <name>ИндивидуальныйДляПартнера</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="938685ba-b8e5-421f-a8a9-4fc9dec43a1c" extendedConfigurationObject="9b30f3a2-995f-4e35-8586-5c4d42bcc318">
+    <name>ИндивидуальныйДляСоглашения</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="d8a347c5-c234-4b89-af00-b6884231f1dc" extendedConfigurationObject="dfbf5ed2-8323-46a6-9956-6d290d87e428">
+    <name>Общий</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="ed5c29d4-0850-413e-9741-c07762d9ba2f" extendedConfigurationObject="64bccfc6-47c4-44f4-be0b-5763cdb15f9a">
+    <name>ИндивидуальныйДляФорматаМагазинов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

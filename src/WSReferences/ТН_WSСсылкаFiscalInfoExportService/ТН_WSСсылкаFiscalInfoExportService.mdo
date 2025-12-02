@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:WSReference xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1cd57079-3a6c-4ead-8052-20e6f57907f7">
+  <producedTypes>
+    <managerType typeId="b2b25204-7b1f-43c8-825f-50b143a11ff2" valueTypeId="8eef9f70-ed61-4709-9d25-1be0ce4108d9"/>
+  </producedTypes>
+  <name>ТН_WSСсылкаFiscalInfoExportService</name>
+  <synonym>
+    <key>ru</key>
+    <value>ТН_WSСсылка_FiscalInfoExportService</value>
+  </synonym>
+  <locationURL>http://192.168.2.2:8090/SET-ERPIntegration/FiscalInfoExport?wsdl</locationURL>
+</mdclass:WSReference>

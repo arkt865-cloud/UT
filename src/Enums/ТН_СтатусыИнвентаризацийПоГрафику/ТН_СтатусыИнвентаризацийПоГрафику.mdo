@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2a8c9f86-64b3-4081-917f-2c9921ec5bed" extendedConfigurationObject="31925198-eb65-417e-bab9-5bfb2a42bdc8">
+  <producedTypes>
+    <refType typeId="ca87684e-f5b5-493e-a6b9-318803f6d29c" valueTypeId="5c0e5e5c-2084-43b9-be40-cac580526a31"/>
+    <listType typeId="fa305fcd-b7f2-4b14-9f0e-d48f499c5fc9" valueTypeId="8c33cf09-a781-46df-afa8-dbec6956aebe"/>
+    <managerType typeId="481eae2f-07b4-451a-8dfc-905945604a5b" valueTypeId="900081b3-c8e2-49b4-8be0-37c60d6da42c"/>
+  </producedTypes>
+  <name>ТН_СтатусыИнвентаризацийПоГрафику</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="6be29ddb-2a93-4e0b-8052-e953226423f4" extendedConfigurationObject="edcdaa2d-e440-4d1c-be2c-8fe124ad5820">
+    <name>Подготовлено</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="209bfd88-ca9f-42d7-ba2e-80d9e6c6651a" extendedConfigurationObject="d0e22ba7-b04e-4752-8093-4dac21d97ba7">
+    <name>ВРаботе</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="160b7762-f73d-430f-b2d3-cc9c17a65c1b" extendedConfigurationObject="e4ec089c-ae7b-441a-8c74-157eebff10fa">
+    <name>Выполнено</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="98eb98f2-a0f6-4cb4-9fbf-8dcab1b61f90" extendedConfigurationObject="be312e76-a3f2-4e57-9fc4-97ed9bb432ab">
+    <name>НеВыполнено</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe7ccc0c-d5b6-42d5-a1d9-bafc3e2b54cd">
+  <name>ПеремещениеВнутриТТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перемещение внутри ТТ</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ТН_ОперацияПеремещение</content>
+  <parentSubsystem>Subsystem.УправлениеМагазином</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="4822ddd5-62a8-4782-94fb-2cef6df6d4f7" extendedConfigurationObject="e35ed3a1-2051-4f4b-8e36-36bb46591b25">
+  <producedTypes>
+    <objectType typeId="5c6db72e-5725-4d7a-88d8-5c19124fc798" valueTypeId="b4cf940b-5628-4352-baec-dbb1adcf78ca"/>
+    <refType typeId="7d917899-e931-46ef-ba4a-bea27c86ed9a" valueTypeId="3b36a405-dd79-4df2-ab40-b878cb965e16"/>
+    <selectionType typeId="369a61e6-3ea1-4dee-9399-f904ecf1be74" valueTypeId="6acc5408-7a8f-437e-b88d-546388d8ef12"/>
+    <listType typeId="e4b91783-53df-48f5-bf5c-e1ca8a5963e0" valueTypeId="8af4d5e2-eb76-45fa-a4a7-f29f78641172"/>
+    <managerType typeId="beb1f1ca-f6e4-48dd-bf60-16c614c54869" valueTypeId="b435b378-27c3-4176-83f9-28c4d5f0eb0e"/>
+  </producedTypes>
+  <name>ШтрихкодыУпаковокТоваров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

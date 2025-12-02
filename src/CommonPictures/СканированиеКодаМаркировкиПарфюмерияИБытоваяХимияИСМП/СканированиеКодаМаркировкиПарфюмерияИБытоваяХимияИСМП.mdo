@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="88bee0a9-1bbb-4c0e-8c74-f4d967b1de0f">
+  <name>СканированиеКодаМаркировкиПарфюмерияИБытоваяХимияИСМП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сканирование кода маркировки парфюмерия и бытовая химия ИС МП</value>
+  </synonym>
+</mdclass:CommonPicture>

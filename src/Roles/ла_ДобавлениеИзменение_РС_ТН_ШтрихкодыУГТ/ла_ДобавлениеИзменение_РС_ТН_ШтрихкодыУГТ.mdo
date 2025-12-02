@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8ed15da3-ef93-4415-b8af-3b376bcfec1b">
+  <name>ла_ДобавлениеИзменение_РС_ТН_ШтрихкодыУГТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление изменение регистра сведений Штрихкоды УГТ</value>
+  </synonym>
+</mdclass:Role>

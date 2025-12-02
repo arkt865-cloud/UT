@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="5ae2730c-604d-4300-8dab-118fd118f3f0" extendedConfigurationObject="983d2ea1-5ffd-4872-9507-50a4dff00444">
+  <producedTypes>
+    <managerType typeId="9e16f823-72a1-4670-9328-1fe9dc6f7cc7" valueTypeId="97f4ce0b-7945-4f58-a8e2-6ab76f47010b"/>
+    <valueManagerType typeId="be382cdd-e399-4fc3-8c44-db3e878b1067" valueTypeId="a824bbc6-7866-446e-bd17-35272f449f57"/>
+    <valueKeyType typeId="9ebbd625-f58f-4da4-b021-a1a93c92d4c3" valueTypeId="1382f0ca-719e-474d-bc4e-c6368d78e294"/>
+  </producedTypes>
+  <name>std_ПодразделениеДляПриобретенияУслугИПрочихАктивов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConstantExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension>
+      <types>
+        <state>Checked</state>
+        <type>CatalogRef.СтруктураПредприятия</type>
+      </types>
+    </typeExtension>
+  </extension>
+</mdclass:Constant>

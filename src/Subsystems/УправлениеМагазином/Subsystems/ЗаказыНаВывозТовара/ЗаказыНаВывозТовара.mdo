@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="19fae4a8-6908-4717-9d28-8809e09b2c52">
+  <name>ЗаказыНаВывозТовара</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заказы на вывоз товара</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ЗаказНаПеремещение</content>
+  <parentSubsystem>Subsystem.УправлениеМагазином</parentSubsystem>
+</mdclass:Subsystem>

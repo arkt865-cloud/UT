@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0652416b-3f82-4e78-9f0b-7716c5dd1c1d" extendedConfigurationObject="cae8a6f2-bbe9-4b73-b839-9bf8e5e2818d">
+  <producedTypes>
+    <objectType typeId="a44da613-3dc3-4906-90f9-d5d85717d173" valueTypeId="43b72d2f-b065-4e1f-806b-e199c9d8bcc3"/>
+    <managerType typeId="ad9c318a-1972-488e-bf5b-2950fa0062b9" valueTypeId="0a971976-5d10-402c-96e8-2f2bb0461dca"/>
+  </producedTypes>
+  <name>КонвертацияОбъектовИнформационныхБаз</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+</mdclass:DataProcessor>

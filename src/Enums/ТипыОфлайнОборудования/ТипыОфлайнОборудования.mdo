@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0d431e0d-24d8-4392-a3cf-48f419eb79db" extendedConfigurationObject="95b22887-314f-4fb5-92c3-82debf3e2b07">
+  <producedTypes>
+    <refType typeId="00c56d25-1081-4920-b432-9d3dc88651b4" valueTypeId="02f05095-a022-4591-b856-8f62baa6916f"/>
+    <listType typeId="664181f5-9882-46d2-8883-d8b1a1e3285e" valueTypeId="98952236-818d-4a0e-ad33-66d93bf9ab1e"/>
+    <managerType typeId="8ad0872b-b96f-45ea-8933-cd0cd5b8ade1" valueTypeId="08cedc7d-8c24-4ea2-b06b-68ea9fb99241"/>
+  </producedTypes>
+  <name>ТипыОфлайнОборудования</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="44404c96-a903-4bcd-8d63-aaee402949af" extendedConfigurationObject="dc346556-5095-4f43-81ce-beb312751edf">
+    <name>ККМ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

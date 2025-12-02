@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8a62035f-dddc-4fb9-a71f-3c6d8d507bfd" extendedConfigurationObject="d88a58e0-b758-4159-bc6e-62e79253fcad">
+  <name>ТН_Добавлено</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SubsystemExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <content>Extended</content>
+  </extension>
+  <content>Catalog.ТН_ЦветаОформления</content>
+  <content>InformationRegister.ТН_ЦветовоеОформлениеНоменклатуры</content>
+  <content>DataProcessor.ТН_УстановкаЦветовогоОформленияНоменклатуры</content>
+  <content>DataProcessor.ТН_УстановкаТекстовогоПризнака</content>
+  <content>DataProcessor.ТН_УправлениеАссортиментымиМатрицами</content>
+  <content>Catalog.ТН_Вложения</content>
+  <content>Catalog.ТН_ГруппыАнализа</content>
+  <content>Catalog.ТН_Категории</content>
+  <content>Catalog.ТН_КубыГруппыАнализа</content>
+  <content>Catalog.ТН_ЛинейкиТоваров</content>
+  <content>Catalog.ТН_Назначения</content>
+  <content>Catalog.ТН_ОборудованиеМагазинов</content>
+  <content>Catalog.ТН_Подбренды</content>
+  <content>Catalog.ТН_ПодкатегорииТоваров</content>
+  <content>Catalog.ТН_Подсегменты</content>
+  <content>Catalog.ТН_СвойстваГруппАнализа</content>
+  <content>Catalog.ТН_СвойстваДляЦК</content>
+  <content>Catalog.ТН_СвойстваУпаковки</content>
+  <content>Catalog.ТН_Свойство1</content>
+  <content>Catalog.ТН_Свойство2</content>
+  <content>Catalog.ТН_СегментыТоваров</content>
+  <content>Catalog.ТН_ФорматыМагазинов</content>
+  <content>Catalog.ТН_ЦеновыеСегменты</content>
+  <content>Catalog.ТН_ПравилаОкругления</content>
+  <content>HTTPService.ла_ТСД</content>
+  <content>Role.ла_Чтение_ТН_ПричиныПорчи</content>
+  <content>Role.ла_Чтение_ТН_ВидыСписаний</content>
+  <content>Role.ла_ДобавлениеИзменение_ТН_ПричиныПорчи</content>
+  <content>Role.ла_ДобавлениеИзменение_ТН_ВидыСписаний</content>
+  <content>Role.ла_Чтение_ТН_ЛокальнаяИнвентаризация</content>
+  <content>Role.ла_ДобавлениеИзменение_ТН_ЛокальнаяИнвентаризация</content>
+  <content>Role.ла_Чтение_ТН_ОперацияПеремещения</content>
+  <content>Role.ла_ДобавлениеИзменение_ТН_ОперацияПеремещения</content>
+  <content>Role.ла_Чтение_РС_ТН_ШтрихкодыУГТ</content>
+  <content>Role.ла_ДобавлениеИзменение_РС_ТН_ШтрихкодыУГТ</content>
+  <content>Report.ТН_ОтчетПоВыполнениюВремениНормативов</content>
+  <content>Report.ТН_ПеремещенияУГТСНеликвида</content>
+</mdclass:Subsystem>

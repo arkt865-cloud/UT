@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="5857f20a-e475-455f-a2a7-55c5b74ccae6" extendedConfigurationObject="16147cb5-b2fd-4e31-b481-8cc3e96b4ae0">
+  <producedTypes>
+    <objectType typeId="ed5c6083-f5f4-47f6-b9cc-e9a2fc74534f" valueTypeId="23e35194-19bf-4aa3-b687-56b371f78911"/>
+    <refType typeId="eaa19431-5135-43b3-a138-ea20b7d981dc" valueTypeId="6ad43835-999e-41cd-9afb-44b61c5df519"/>
+    <selectionType typeId="08ad6584-ce86-419e-9bac-70149fe51d54" valueTypeId="230fc78c-4ca7-4875-b0a5-8d85ecd67531"/>
+    <listType typeId="8ce8efc1-64d8-4c71-b6d8-73f54327542c" valueTypeId="9656d8eb-9c09-482b-b23d-c503d40e00a9"/>
+    <managerType typeId="4c849302-1694-41ad-a9fa-1dc0ab233749" valueTypeId="17359f44-24a1-4b5b-bd43-38a60e9d8e47"/>
+  </producedTypes>
+  <name>КлючиАналитикиУчетаНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="93d7f2b5-4db9-4b67-9b8d-416d7d154f21" extendedConfigurationObject="f131cbbf-0763-47e8-83ff-577359b8e229">
+    <name>Номенклатура</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Номенклатура</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

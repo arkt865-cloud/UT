@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1a3421d9-7798-4a31-8b8d-55b2f0d1e380" extendedConfigurationObject="c30be800-b675-43f2-a679-5aba56f0ce7e">
+  <producedTypes>
+    <refType typeId="96fef1a0-1517-4d45-9386-144902c2f20b" valueTypeId="6c43159e-6698-474f-9c32-79cc967e8805"/>
+    <listType typeId="f9a6f146-1086-4b3f-abc3-67a4523c181e" valueTypeId="d4e44ad3-f375-4bbb-a67b-2d8b80a4a30c"/>
+    <managerType typeId="95ae3a02-e1a9-4df3-b19a-4aab7cb83edd" valueTypeId="bae529d8-38a0-439c-a5cc-e1f8ab5b893a"/>
+  </producedTypes>
+  <name>СпособыПроведенияПлатежей</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="fc520dd0-6df9-40c8-bf7a-68ade7324dd6" extendedConfigurationObject="61ce4c90-7ff1-4ab5-8b3b-7ce7292689fb">
+    <name>СистемаБыстрыхПлатежей</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

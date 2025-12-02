@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b39d0132-1979-44cf-8333-30bff7cd4260">
+  <name>ТН_ЧтениеДействующихЦенПоКартеНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>(ТН) Чтение действующих цен по карте номенклатуры</value>
+  </synonym>
+</mdclass:Role>

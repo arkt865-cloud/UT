@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="59c6a5b3-ca3a-4f9f-b44e-d86997617312" extendedConfigurationObject="131935a8-3658-4855-867d-6b40325430d7">
+  <producedTypes>
+    <objectType typeId="69834777-6cad-4143-adb8-84cf5abc76c6" valueTypeId="4ac6b598-ca9c-41d1-b78c-b04469ba46cc"/>
+    <refType typeId="c571e726-0b71-4aca-98e0-9f310edc8321" valueTypeId="ea9729f9-80b7-4f6f-afb0-31312ff99131"/>
+    <selectionType typeId="fa8fcd7d-f013-45d2-90d2-d93d657b3be4" valueTypeId="9816e2c2-4295-4e61-aa3b-d07b065b964f"/>
+    <listType typeId="7b023a20-4d27-4600-ba37-a53590f697c3" valueTypeId="1e3d7557-5bb8-493b-822d-26070de5330e"/>
+    <managerType typeId="5c319803-4dec-4040-8335-aca45e8c9c0a" valueTypeId="d8d5360d-4c38-475c-ba09-54cc318278f8"/>
+  </producedTypes>
+  <name>КлючиАналитикиУчетаПартий</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6637db07-629c-4d70-87e3-97c4b7bd6167">
+  <name>ТН_ДобавлениеИзменение_ТН_ПриказНаИсключение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление и изменение документов приказ на исключение</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1da67326-5a5b-4c58-bfa8-26396b104402" extendedConfigurationObject="fb378302-d95b-4135-bffd-6239a0199221">
+  <producedTypes>
+    <refType typeId="89cfb35f-ee93-42c3-afb1-729c81ec1e14" valueTypeId="b0a76473-667d-4bb5-acb1-4299f4ad68b9"/>
+    <listType typeId="ba303586-c68a-4768-a639-96a195f5e28a" valueTypeId="418388f3-8bb2-4d7d-a9a9-84b4da49a9fe"/>
+    <managerType typeId="d482183c-09bd-4743-8134-eb66e49643e5" valueTypeId="3e2df325-8e24-4faa-815d-2fe2893bf0f0"/>
+  </producedTypes>
+  <name>ТипыИсполнителейЗаданийНаПеревозку</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="cbcc1795-5e60-45c6-8288-cc52d00381dc" extendedConfigurationObject="a8905e3a-939f-4248-8255-c2c1f39d3143">
+    <name>НашаТранспортнаяСлужба</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="f459c9cf-1e75-44fc-a434-18559f1a7eb2" extendedConfigurationObject="d5f011ed-9752-4da4-989a-fbf936cffbff">
+    <name>Перевозчик</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

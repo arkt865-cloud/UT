@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e7af9c19-a045-4629-a9d9-f5dc0700d7fa" extendedConfigurationObject="5934b9f0-0c25-4a6e-99ba-48f2573c4b53">
+  <producedTypes>
+    <objectType typeId="8377f22b-9902-4d82-b8d1-f31cabb700e9" valueTypeId="55c94da4-7f96-4281-a225-364e86b19801"/>
+    <refType typeId="23fcba34-406d-4cb4-aaf3-9f73b455c23b" valueTypeId="b189eb5b-c1da-4ce9-b83a-6d0f414fba58"/>
+    <selectionType typeId="61d33545-9c03-4925-8619-a3934b57f108" valueTypeId="f757eabb-2e66-43b7-95b1-406c3a2f3181"/>
+    <listType typeId="c6df0949-3325-4f41-9c02-bc32978bd5d0" valueTypeId="ef4a5629-d5a9-4081-9580-044eabc96e93"/>
+    <managerType typeId="aa1306f3-2f6b-484c-9ae0-fd14e6a71356" valueTypeId="7fd34e72-4ddc-4001-8b31-fec367bbdc92"/>
+  </producedTypes>
+  <name>ТН_Подсегменты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="24cb4f50-d66b-4071-bece-89de07d4d8eb" extendedConfigurationObject="f50314c8-5c85-4d24-a57a-5ff3bc2b06c9">
+  <producedTypes>
+    <refType typeId="a88cd7ed-8b24-4792-93f7-7fd904948d63" valueTypeId="b996abca-caf7-4314-ae84-8e511271c9a7"/>
+    <listType typeId="2f2e725f-ca17-40ee-a7b9-38858e6eed91" valueTypeId="f3ec7f6c-3aea-4d2c-8e5b-0aa74ac820be"/>
+    <managerType typeId="15979bfd-9c22-4aa9-9756-f60ceeee0316" valueTypeId="a2cbaca7-5309-40fd-abbb-9ba5e0c9446e"/>
+  </producedTypes>
+  <name>СпособыПолученияИзготовленныхКИЗГИСМ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="2e90c669-3f69-4d64-96ca-5bf49a48a773" extendedConfigurationObject="93d9c980-aab1-4163-b729-c0acd1b74021">
+    <name>СамостоятельноеПолучениеУЭмитента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="3e84c6c7-f467-4b4f-b2cc-0faefa8cc805" extendedConfigurationObject="bf373f2f-e048-4815-a978-c2eb13df326e">
+    <name>ДоставкаЭмитентомДоУказанногоМеста</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

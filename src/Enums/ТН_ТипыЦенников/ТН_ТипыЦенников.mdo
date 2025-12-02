@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="14ebed86-d121-4d9b-82cb-25f78cb9d3ec" extendedConfigurationObject="d89ac98b-78fa-44ff-8045-27db72f6ccea">
+  <producedTypes>
+    <refType typeId="1fc51fb5-f324-446d-967e-43f8cadee87e" valueTypeId="f0887bdb-416a-4c4e-bd1f-52a54d4fab00"/>
+    <listType typeId="2a53d0fa-86a7-48fd-b814-3546b010f047" valueTypeId="d40f834a-57a5-46d1-9d00-c35618fc09c5"/>
+    <managerType typeId="22b9df28-5afe-4f14-91eb-c224119717b7" valueTypeId="2d7442ac-15e0-4052-a3df-fb75f53eebdf"/>
+  </producedTypes>
+  <name>ТН_ТипыЦенников</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="3a39a6a7-5fb5-488b-aeae-3053b57a157f" extendedConfigurationObject="55096fd0-3620-45c9-b56d-56ba74ac25b7">
+    <name>ЦенаПоКарте</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

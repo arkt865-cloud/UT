@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="360f6b1b-e3a7-466f-bac2-9c48a79608de" extendedConfigurationObject="bf2156e7-b02c-499b-b96a-d573d7bd8336">
+  <producedTypes>
+    <objectType typeId="26f31ae9-dd71-498f-8cf3-4e67f9ddb0ff" valueTypeId="3c53210c-4e2b-4140-8030-d3fbcef47953"/>
+    <refType typeId="a9360b61-fb24-4f28-acae-0a63150ca7a3" valueTypeId="e8392c70-1e31-4682-a24c-2edb69ea2bd4"/>
+    <selectionType typeId="2a6f1e45-de5a-4dc4-8d35-2e8660ce4613" valueTypeId="43d396cb-6cc0-463b-8c11-52d82640f5f5"/>
+    <listType typeId="ee5c214a-3b40-4e7e-9c35-0633ac653ea9" valueTypeId="dac60c49-25b3-47c0-b1fe-f1f49db8d24d"/>
+    <managerType typeId="30a47628-177f-4348-83c6-61f7f882adc5" valueTypeId="369e1b43-8a6f-4bc0-bc66-db9bfeb6ba4d"/>
+  </producedTypes>
+  <name>ВидыПодарочныхСертификатов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="af92711a-8419-40d4-89b6-d390523797ee" extendedConfigurationObject="8ffd4687-efb5-474d-9126-33c019176c0f">
+    <name>Номинал</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.ДенежнаяСуммаНеотрицательная</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="83081e91-4c69-414b-96d3-0fe136a2d171" extendedConfigurationObject="66664988-b912-4c0e-9868-4d67bbf9c65f">
+    <name>Валюта</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Валюты</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="c9c84e44-43e2-462d-aef7-94dcf77dddf7" extendedConfigurationObject="93ff587e-3277-45c2-97aa-aa9675496807">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

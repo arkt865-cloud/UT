@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c8c150e9-6533-43ad-8ee3-b0d90c6e27f2" extendedConfigurationObject="46bd86cd-8521-46c5-b121-55593ccd011f">
+  <producedTypes>
+    <objectType typeId="e42d9f5b-07a4-464d-9493-8c1390bd3db3" valueTypeId="0043accd-63cb-4f75-ae6c-5a3ad90df517"/>
+    <refType typeId="1e83e5d3-928e-41dc-b1ea-5788eec80c0d" valueTypeId="5cd7aed0-99db-4476-ba09-80f0c22123cf"/>
+    <selectionType typeId="d1fdccca-f841-40fd-a25c-d9b7b79822d6" valueTypeId="e9436b8a-c865-420b-9ff6-08bbe620f8dd"/>
+    <listType typeId="62494d7d-4919-4e76-b76f-c2cb48f1e270" valueTypeId="069880b4-6e67-48f5-b70c-0b56b95f1c00"/>
+    <managerType typeId="39e52ed5-2430-4907-8a07-18fcf28dde0f" valueTypeId="33b07245-15e0-4f95-bf44-8b3c558599cf"/>
+  </producedTypes>
+  <name>ПересортицаТоваров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="04e3bc0f-5c51-4af7-be21-20cf9e9316f6" extendedConfigurationObject="2c9c36f1-7d55-4fa3-91c7-9f23c3c2c295">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="69cb9521-2cbb-413f-82eb-8c7463e36ea6" extendedConfigurationObject="0fcd3f18-c54a-46de-b781-b140c05f0cde">
+  <producedTypes>
+    <objectType typeId="7031a1ad-11b5-4d7b-896c-7a8cda7bfe0f" valueTypeId="16d407fa-1873-4568-9551-21ce54a52509"/>
+    <refType typeId="81df11d5-9366-4222-9100-62ff854abcaf" valueTypeId="6be02ad0-f443-49a3-9266-6237fe6ca9fc"/>
+    <selectionType typeId="1b11e5db-849b-4ac1-a861-b6f86d03ee19" valueTypeId="aef8cc2a-2e66-4991-bd9e-dec043492caa"/>
+    <listType typeId="0172d8e1-8066-4ede-be76-5db824778043" valueTypeId="35fd9d1b-2403-47b9-98ac-0623b6b0c880"/>
+    <managerType typeId="f0eb10bd-efc0-4b94-ac43-645049e76369" valueTypeId="25fdd8e0-f7c0-4769-a4f4-5da1f80c51e4"/>
+  </producedTypes>
+  <name>БонусныеПрограммыЛояльности</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

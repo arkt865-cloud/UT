@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1dafb1bd-043b-49ba-a01f-cff516883419" extendedConfigurationObject="f185ff23-015b-42ae-8282-227ef13aadfa">
+  <producedTypes>
+    <selectionType typeId="924bd6ae-ecfa-4f22-ab79-f2a2bf365e54" valueTypeId="49c5efdf-13f6-476b-b467-efaaa2713257"/>
+    <listType typeId="f844d054-3163-4797-a28a-3cea132a21ab" valueTypeId="35659295-5c5a-4104-93b2-08535735102e"/>
+    <managerType typeId="566a9ae7-54a2-4a64-9b34-53a82c4691d1" valueTypeId="a234de35-e066-4180-bcd9-b0c86bc8c025"/>
+    <recordSetType typeId="2547be88-a31f-4d81-a231-b11f08b8b8ef" valueTypeId="09dfad3d-df6f-4979-8968-3c790a881c40"/>
+    <recordKeyType typeId="e7a0a6aa-51b5-481e-81b8-a9a45e6d5bd7" valueTypeId="99787f77-8f74-47f9-89d5-bb23a05fbee1"/>
+    <recordType typeId="2cdaea62-dc54-4472-8b01-811076f45ed2" valueTypeId="c9228902-ec53-452d-b95e-0e1aa53cf209"/>
+  </producedTypes>
+  <name>ТН_ДополнительныеМестаПродаж</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:AccumulationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <registerType>Checked</registerType>
+  </extension>
+  <resources uuid="19936c8b-5165-4833-a42e-101a85782d94" extendedConfigurationObject="e069e219-4057-4106-98d1-7aca831f1625">
+    <name>Количество</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>10</precision>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="83d96425-b8de-49a7-a087-4305d212e7de" extendedConfigurationObject="d5eac1ee-1a45-4e4b-abf6-c8c55edd03f5">
+    <name>Магазин</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Склады</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="9a2dd1e9-1512-4d1a-806c-c969c3cdfa98" extendedConfigurationObject="cfbed733-eb54-490b-8087-dc708648bc2f">
+    <name>Номенклатура</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Номенклатура</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:AccumulationRegister>

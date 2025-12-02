@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ca90d2c5-2ad1-4848-a938-c4a69d0b15b7" extendedConfigurationObject="176dc5e2-f346-4554-87e7-87bb3df55013">
+  <producedTypes>
+    <selectionType typeId="5e129711-bfcb-4434-9dcd-6ee9caa80758" valueTypeId="dfc16882-980f-4091-88e6-49e8d1f215b9"/>
+    <listType typeId="85c53f2f-1443-481c-ad55-320a2eba3760" valueTypeId="2a970dff-22e1-4530-85ed-043f96cd0ce3"/>
+    <managerType typeId="fa143e2b-714a-439f-b419-979f84abcca5" valueTypeId="e41fbb95-ad45-417c-9c78-7bd281dcde3d"/>
+    <recordSetType typeId="b5603387-c5f4-4362-8c46-49b6cb4a3a9e" valueTypeId="5a561cab-0ad6-4697-b3d0-1eaeba6f4aa4"/>
+    <recordKeyType typeId="23120bf5-db30-4fbd-9ada-7f99d39ea4e4" valueTypeId="a0d7832b-4fc3-4e4f-8e30-524dd02de5c6"/>
+    <recordType typeId="281a07d5-3736-46cf-ba9a-a16569dab655" valueTypeId="15dd0bdc-122c-4637-9db8-9bf438ce4572"/>
+    <recordManagerType typeId="cdd3e6a6-23e5-4a63-bf77-2d95d52446e1" valueTypeId="891ceeba-a6e8-46d4-9aa9-331f919a6d10"/>
+  </producedTypes>
+  <name>ТН_СтатусыТоваровДомино</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <resources uuid="68282114-d70a-4028-8fd4-b5ebd53e3d8c" extendedConfigurationObject="234177cf-4200-4f41-9c9f-99c8f2c15dae">
+    <name>СтатусТовара</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ТН_СтатусыТоваров</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="bbd90daa-7fca-43f1-ac55-47f592ca9a00" extendedConfigurationObject="36fd0bdc-4c14-4aa2-8b12-2342c9ed8e49">
+    <name>Номенклатура</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Номенклатура</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

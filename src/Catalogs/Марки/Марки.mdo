@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d4580f61-7407-4e15-99e3-ed0374a6ecad" extendedConfigurationObject="57813633-ea44-4a29-ae64-92480e006e0d">
+  <producedTypes>
+    <objectType typeId="d3579a81-87e2-4f52-812e-eb72962d4186" valueTypeId="f98b5925-0bb3-41f8-a7f6-b815b4951cae"/>
+    <refType typeId="80d78955-d6a6-41c5-be0d-bbfed08ae49c" valueTypeId="1e476d23-a4f9-4163-8e06-e90317d4365b"/>
+    <selectionType typeId="4e8a9eb6-e704-49dc-8f67-e9d3c8360210" valueTypeId="84944cb5-efbb-432d-883b-5ca903dc88b8"/>
+    <listType typeId="bfa2474e-96a4-40ab-900a-fad7846c45a4" valueTypeId="07b84fa7-f9e1-4cdf-a8e0-8aef6e57d329"/>
+    <managerType typeId="6797a52f-2176-479e-8697-615096aa9d7a" valueTypeId="f82a1332-faa4-43fc-9397-719443984027"/>
+  </producedTypes>
+  <name>Марки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="42dbfd03-fc3b-42e5-a145-db9e705e0e3a" extendedConfigurationObject="995f4e03-133c-46c6-b5b2-0d48c38990de">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="055d9046-4a92-46b7-9937-350f71be3880" extendedConfigurationObject="7d0bd6bd-f195-457c-94e1-fd99e755ddba">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="c2b6dc51-b143-415e-ab24-b17bb2f82f8b" extendedConfigurationObject="3aa36a13-e46f-4573-99cc-d962c4ee988d">
+    <name>ФормаВыбора</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

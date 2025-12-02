@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d7264d83-c1a3-4208-a912-f7b47cacc1d1" extendedConfigurationObject="f4a340b7-fe4b-45b4-8ffa-e0da4057a661">
+  <producedTypes>
+    <refType typeId="d1fa1914-35bf-4f96-8de6-7fa21778bd4c" valueTypeId="36db784b-b3c7-44d5-b0e2-2ab8bcf4f7df"/>
+    <listType typeId="eef431e9-c05a-49d7-8bf1-42dd377e1d7a" valueTypeId="f2bd8f27-bfda-470f-aeff-1733383b92b5"/>
+    <managerType typeId="decc7df2-a283-4a1d-94dc-fefaddf35639" valueTypeId="b38e88d1-6bed-4a81-9303-95a3ce9a0961"/>
+  </producedTypes>
+  <name>ВидыПродукцииИС</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="fe958006-2323-47b9-8c71-839d6d4cac10">
+    <name>ПарфюмерныеИКосметическиеСредстваИБытоваяХимия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Парфюмерные и косметические средства и бытовая химия</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+  <enumValues uuid="846e0c8d-c161-4cb4-ab7e-df54fb30bddf">
+    <name>КормаДляЖивотныхВлажныеБезВЕТИС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Корма для животных влажные без ВЕТИС</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+  <enumValues uuid="890a6b54-5ed5-4605-8961-0f47ce9a6815">
+    <name>КормаДляЖивотныхВлажныеПодконтрольныеВЕТИС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Корма для животных влажные подконтрольные ВЕТИС</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+  <enumValues uuid="3b81c905-6cc9-4c2f-b30a-21b7c274e7f7">
+    <name>КормаДляЖивотныхПодконтрольныеВЕТИС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Корма для животных подконтрольные ВЕТИС</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+  <enumValues uuid="cc0a45b4-c842-45be-b513-fd5505c93c1d">
+    <name>Бакалея</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бакалея</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+  <enumValues uuid="d6228c66-9a93-4e48-be13-17198111c4d7">
+    <name>КормаДляЖивотныхБезВЕТИС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Корма для животных - сухие (без ВетИС)</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+  <enumValues uuid="d1c76d96-60f0-49c2-8b59-d18d8eb34ef6">
+    <name>ИгрыИИгрушкиДляДетей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игры и игрушки для детей</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

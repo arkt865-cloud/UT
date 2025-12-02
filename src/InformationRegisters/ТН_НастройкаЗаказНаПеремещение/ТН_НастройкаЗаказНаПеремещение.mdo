@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="41633ce6-1d9f-48bd-8f2d-33e284075946" extendedConfigurationObject="2e6747d5-c899-47be-b80f-d2ad0af86ecd">
+  <producedTypes>
+    <selectionType typeId="68a3d9df-8ac1-4972-bb34-c51cb414c5b5" valueTypeId="3aa852ce-979b-4a59-a405-769c331715d0"/>
+    <listType typeId="034a3ac5-5df7-4a75-9243-57b7d8898b61" valueTypeId="b94f03c4-dada-4ccf-a91b-24890c2cf362"/>
+    <managerType typeId="eb97f298-0084-4c3d-b73b-f34141260cba" valueTypeId="52d40a5b-4fbb-4bcd-b161-5881ddac14b2"/>
+    <recordSetType typeId="51c4ea80-e6bc-4f70-9dc3-0d31f5f3d124" valueTypeId="f41d6e35-bff7-4c1d-a831-4f1369eb3b5a"/>
+    <recordKeyType typeId="3988db4b-303f-4bd5-bca3-868932b53d0e" valueTypeId="16f46beb-f5a3-4ac1-994e-8de35f3f5aa5"/>
+    <recordType typeId="30a6ddf4-1bd1-4cd9-8d25-093d5304ef6c" valueTypeId="29e8a4ed-497e-45cb-8b88-bd6603f25b49"/>
+    <recordManagerType typeId="45e97583-d724-4877-9972-48c578de38f2" valueTypeId="2682bc55-3e0e-4d74-91f4-1311117d96f7"/>
+  </producedTypes>
+  <name>ТН_НастройкаЗаказНаПеремещение</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+</mdclass:InformationRegister>

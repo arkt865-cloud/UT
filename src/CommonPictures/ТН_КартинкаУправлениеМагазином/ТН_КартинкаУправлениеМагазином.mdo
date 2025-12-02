@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0d0eee60-f773-46b4-b412-d9bde64f7a18">
+  <name>ТН_КартинкаУправлениеМагазином</name>
+  <synonym>
+    <key>ru</key>
+    <value>Управление магазином</value>
+  </synonym>
+  <availabilityForChoice>true</availabilityForChoice>
+</mdclass:CommonPicture>

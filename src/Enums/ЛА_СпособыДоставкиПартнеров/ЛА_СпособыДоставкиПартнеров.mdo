@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="531a7731-e400-4a30-8fdb-b6dae31c7ce2" extendedConfigurationObject="0d67262d-c712-4012-9ebc-e6713d565f3c">
+  <producedTypes>
+    <refType typeId="0490b4c1-9a5d-405f-a308-c52ff4fae3b3" valueTypeId="74f53c2f-6212-4a3e-8794-0b4f47b23bcf"/>
+    <listType typeId="eddfc836-d5c3-4c07-b3cf-b96567fb9f4f" valueTypeId="9556509f-7796-49f8-8472-27daa334466e"/>
+    <managerType typeId="de163bc2-909c-4fb9-b44e-fb91fb961ad7" valueTypeId="a134100a-bfae-4a7f-9c36-9cc96543557a"/>
+  </producedTypes>
+  <name>ЛА_СпособыДоставкиПартнеров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="82bc6ec3-cf7e-42c7-ab70-3d79817203a9" extendedConfigurationObject="593cef3d-b1f7-4cb7-8c89-a38363e43166">
+    <name>ТКПоставщика</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="05ca70e8-b139-42be-928b-ce73a4808516" extendedConfigurationObject="e95d76b1-6655-4f25-8c96-2d4b88d05d1e">
+    <name>СамовывозМСК</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="26f5227b-0fc9-4ce1-9139-96af528912b1" extendedConfigurationObject="0313757e-b04c-4ef6-8a4e-ee67be47fc0c">
+    <name>СамовывозСПБ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="8097d732-06a2-4d00-baf2-4d0056beadf3" extendedConfigurationObject="7928343f-bd97-4395-8cda-07b4c36a0a2a">
+    <name>СамовывозЕК</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="7c10de19-3852-41fd-af0d-9f82b7045756" extendedConfigurationObject="4d470523-6a8e-43a6-b067-95c5cfe1a6cb">
+    <name>СамовывозСоСкладаПоставщика</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

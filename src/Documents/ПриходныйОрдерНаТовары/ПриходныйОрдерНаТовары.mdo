@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ab27734f-479a-4ea2-9e66-930eb30d15b0" extendedConfigurationObject="6a90e124-5af0-4a37-8ff7-14481b8cb2dd">
+  <producedTypes>
+    <objectType typeId="b6b6d7c3-3fe4-4387-bcbe-ce59af7099c5" valueTypeId="44e817a0-38e7-4fad-b299-795669a18a76"/>
+    <refType typeId="6a5b8306-4260-4eba-ad2f-fb1711f4176a" valueTypeId="90da6f49-2f50-4073-85a4-c3941402cc85"/>
+    <selectionType typeId="5bf6314f-f6e5-4416-85d3-4c50fc6810bd" valueTypeId="19e33347-c93a-448a-8594-4bf464904612"/>
+    <listType typeId="8cd7c5a4-4e65-4d93-af44-3654e1f91eae" valueTypeId="6c5fa3d1-039f-4083-a2b7-a95ce2a958fe"/>
+    <managerType typeId="a877a598-9f90-4941-b3db-cf24838c0110" valueTypeId="6a6eb818-fb9a-4b7b-bbea-e79c0f8729f1"/>
+  </producedTypes>
+  <name>ПриходныйОрдерНаТовары</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <attributes uuid="0e35cc32-d039-4452-bf7e-5ecc1de99993" extendedConfigurationObject="5dcdee8c-9444-4bd3-ae94-e55f618ed216">
+    <name>Распоряжение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.РаспоряжениеНаПоступление</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Document>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DocumentJournal xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="11fe6006-fd86-44e9-acc7-3563c1d1b4a6" extendedConfigurationObject="e74da0ac-e120-40b5-8d6a-bb34b7539214">
+  <producedTypes>
+    <selectionType typeId="ab65bda9-3008-45a0-93b1-d7bfa96a5d64" valueTypeId="90403dc7-2c83-435d-b13e-cb584d317676"/>
+    <listType typeId="d2aead7d-bb39-4342-8a20-f4924a619f23" valueTypeId="ccdf942b-fc52-4827-a925-5bbc8d4da5ea"/>
+    <managerType typeId="371241ff-9c0b-461e-9f5e-bb1b04aae02d" valueTypeId="0031d409-a1d5-4a3b-a0bb-73249298ac5e"/>
+  </producedTypes>
+  <name>ЧекиККМ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentJournalExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:DocumentJournal>

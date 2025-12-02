@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2a585f7c-2c87-4c39-9ce6-9be7fcba04db" extendedConfigurationObject="b59e5efa-b8c1-4060-a698-21551c94423c">
+  <producedTypes>
+    <objectType typeId="214dbbfc-bf43-4caa-b4e8-f7bd117cad02" valueTypeId="4330d8ed-380d-494d-91f2-086b147e19ce"/>
+    <refType typeId="6f3cefa4-b7e9-4de2-a744-3eacbb3d9cfa" valueTypeId="4257d0f5-eb94-4c0c-ba51-f3c588b52647"/>
+    <selectionType typeId="b0759703-f55c-4966-8ccc-a7036660650a" valueTypeId="4e0e17fe-c3d9-477d-ab6f-ef40b2d16ec7"/>
+    <listType typeId="45da230a-99fb-4fed-a8af-d37081eb9ced" valueTypeId="39574366-8383-4a32-8cb1-3afd2b779148"/>
+    <managerType typeId="a00d4e5c-027b-4ba9-a88b-d8f66df0c94f" valueTypeId="4074ce70-4dad-46c5-b4fd-740e0be0643c"/>
+  </producedTypes>
+  <name>ТН_ЦветаОформления</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <defaultObjectForm>Extended</defaultObjectForm>
+    <defaultListForm>Extended</defaultListForm>
+  </extension>
+  <defaultObjectForm>Catalog.ТН_ЦветаОформления.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.ТН_ЦветаОформления.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="04c378fb-1e1b-447d-b6e2-5dcf535cb248" extendedConfigurationObject="92e20a40-ce97-49ba-8dde-2dc11dd6c48f">
+    <name>Красный</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="3c68705d-9b26-427e-88cb-351fec71c0a7" extendedConfigurationObject="3d7f7f09-3863-4b0d-8dc5-7f1e565ca8cc">
+    <name>Синий</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="d369d2e3-6b27-46a0-aa7a-19da53bbd6a2" extendedConfigurationObject="37500a61-3549-4371-b363-db68df2e79e0">
+    <name>Зеленый</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="9520a03e-2773-4385-84de-a68230b1a9b3">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="34d6890d-7afe-4d57-bffd-25d1ffd997c5">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:Catalog>

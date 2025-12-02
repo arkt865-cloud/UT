@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4f298655-893f-4030-8140-b21a340e26a4">
+  <name>ла_РегистрацияДокументовДляКХД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрация документов для КХД</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ТН_ПереоценкаТоваров</types>
+    <types>DocumentObject.ТН_ПриказНаНазначениеЗакупочныхАкций</types>
+    <types>DocumentObject.УстановкаЦенНоменклатуры</types>
+    <types>DocumentObject.ТН_ПриказНаДобавлениеТоваровВСоглашение</types>
+    <types>DocumentObject.ТН_ПриказНаИсключениеТоваровИзСоглашение</types>
+    <types>DocumentObject.ТН_УстановкаКрасныхЦен</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.ла_РегистрацияДокументовКОбменам.РегистрацияДокументовДляКХДПриЗаписи</handler>
+</mdclass:EventSubscription>

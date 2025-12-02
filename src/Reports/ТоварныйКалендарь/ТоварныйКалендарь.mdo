@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bc9dad1a-6ad7-40c4-8285-9a2b553a9908" extendedConfigurationObject="0f8fcc79-9a49-4be0-b244-43c64dfffb05">
+  <producedTypes>
+    <objectType typeId="e3796329-2d06-4370-a33a-7d9c9f43b53c" valueTypeId="4cb007fa-d47a-41aa-bd12-a33e38b3b078"/>
+    <managerType typeId="46a6ad0d-9471-4223-b07c-387fe390b8d3" valueTypeId="4ce9ffb0-7280-4773-b516-b36f6673417b"/>
+  </producedTypes>
+  <name>ТоварныйКалендарь</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ReportExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Report>

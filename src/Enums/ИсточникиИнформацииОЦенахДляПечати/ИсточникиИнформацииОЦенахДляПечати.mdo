@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6edc21ac-cf72-4146-be78-99578244ae5a" extendedConfigurationObject="15c49219-70e2-4b3b-90a4-2409146ff9a7">
+  <producedTypes>
+    <refType typeId="0602d581-6a63-4ba3-8176-8b30b03a248a" valueTypeId="49c02bf6-6746-4c00-9f83-32b4771195ad"/>
+    <listType typeId="ed3bb896-aea8-45f1-9dfd-8334e9b9e239" valueTypeId="6c33d367-af74-460c-8d66-54274bb6f7d6"/>
+    <managerType typeId="c88d0302-c4c3-417d-b608-3d7270972b42" valueTypeId="5300a41d-f372-4aa9-8b3f-61762f163294"/>
+  </producedTypes>
+  <name>ИсточникиИнформацииОЦенахДляПечати</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="2062e469-bbb8-49f2-b59f-9d13c2fa83d3" extendedConfigurationObject="acb04105-ec79-4260-ba77-8b08715be0f8">
+    <name>ПоСебестоимости</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="ac7ae55e-421c-4aee-b6d3-c297f9ef7ce6" extendedConfigurationObject="7e432713-4800-4ef6-aa09-dd6027fc12d6">
+    <name>ПоВидуЦен</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7301e54e-dac2-4207-a512-19298d0faa14">
+  <producedTypes>
+    <objectType typeId="327f348f-bd55-4dde-895b-32936cc6dbea" valueTypeId="eec2b572-a05d-493d-970c-3a8a21655518"/>
+    <managerType typeId="d9903eeb-ad9e-4e0f-b0a0-a3b22c594cf3" valueTypeId="72c82494-1192-45e1-8532-1d0cc4e67c01"/>
+  </producedTypes>
+  <name>ТН_ПереносОстатковКарточкиНоменклатуры</name>
+  <synonym>
+    <key>ru</key>
+    <value>Перенос остатков карточки номенклатуры(ТН)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ТН_ПереносОстатковКарточкиНоменклатуры.Form.Форма</defaultForm>
+  <attributes uuid="af45a25d-04dc-483e-beab-80609708f839">
+    <name>Склады</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склады</value>
+    </synonym>
+    <type>
+      <types>ValueList</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="0b0f9bcf-7b8a-45bd-8db1-8e42c46f354b">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="05b04b3e-1025-4d02-b99e-bdfec6e289c9">
+    <producedTypes>
+      <objectType typeId="bcfc9aad-81ce-4bdf-b65d-8bb21d0b4bf4" valueTypeId="febddf7c-0d24-4c27-a93e-83034726d50c"/>
+      <rowType typeId="a382ed30-83b7-4f62-ad62-406ef4ee758d" valueTypeId="bac1dfad-ef2c-4136-91b7-b499ba85a009"/>
+    </producedTypes>
+    <name>КарточкиНоменклатуры</name>
+    <synonym>
+      <key>ru</key>
+      <value>Карточки номенклатуры</value>
+    </synonym>
+    <standardAttributes>
+      <dataHistory>Use</dataHistory>
+      <name>LineNumber</name>
+      <fillValue xsi:type="core:UndefinedValue"/>
+      <fullTextSearch>Use</fullTextSearch>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </standardAttributes>
+    <attributes uuid="650741d3-3b47-4bbd-8f35-424a752cf476">
+      <name>НоменклатураИсточникКодДомино</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура источник код домино</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="1603b87d-9787-43e1-ad5f-3784ab89a7ed">
+      <name>НоменклатураИсточник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура источник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="52ab7a7d-9253-442e-b335-554502fd939a">
+      <name>НоменклатураПриемникКодДомино</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура приемник код домино</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="76b96265-9900-4578-a6dc-6e66fe87bd27">
+      <name>НоменклатураПриемник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура приемник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="3969e2c1-814c-4cbf-9c75-b0f44336b100">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="6ddb2bb9-2805-42af-a923-c76905a882e6">
+      <name>КоличествоОстаток</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество остаток</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="d9d22417-f910-48f1-b39e-fcc5430e28ca">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

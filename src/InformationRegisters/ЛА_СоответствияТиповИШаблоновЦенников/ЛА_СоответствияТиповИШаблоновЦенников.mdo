@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="83e3f23e-87ae-43ea-aa69-358ad2ef4b04" extendedConfigurationObject="d68a6f69-d8dc-4408-bf35-491623271289">
+  <producedTypes>
+    <selectionType typeId="45389082-3da0-458c-bde3-2aa25b922598" valueTypeId="1951ca6b-d587-4197-804d-cb2c50c117dd"/>
+    <listType typeId="1b040395-2bfa-4fc5-95ae-3943ea7138cb" valueTypeId="a1389f5f-494a-4d93-8839-0d57384daac1"/>
+    <managerType typeId="82d88c1f-beed-465e-aeb6-2b4f67700bb5" valueTypeId="74afae2d-2396-416b-95e4-441153f48b15"/>
+    <recordSetType typeId="b2a83efd-72da-401a-9984-4692f7d80ff1" valueTypeId="80e32095-c405-48f5-838e-bfac21438c5b"/>
+    <recordKeyType typeId="c0eb594f-72ec-464e-afd6-b8f81d3a1e97" valueTypeId="79dabee4-6641-4893-a3cc-cae10ac16504"/>
+    <recordType typeId="aefd4bad-e3f5-47d0-82b3-f4e904080e46" valueTypeId="424554d9-4ced-4f72-8027-51ad1ae08403"/>
+    <recordManagerType typeId="04c72e3b-0d8b-4f87-9fe9-18c704bb7ebf" valueTypeId="11b486f2-2693-466d-8f49-ddbd4ab9aad4"/>
+  </producedTypes>
+  <name>ЛА_СоответствияТиповИШаблоновЦенников</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+</mdclass:InformationRegister>

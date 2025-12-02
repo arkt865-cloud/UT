@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="09412945-673c-4a41-82cd-4acaddfd1905" extendedConfigurationObject="f31f3dab-5796-47ac-a54d-3081f8cad817">
+  <producedTypes>
+    <objectType typeId="38b7f9ba-fe54-4376-a550-82f5a9dc9c71" valueTypeId="2eebfc88-80bc-4379-9a04-c2bb9a0d53bb"/>
+    <refType typeId="80d1843b-682a-4d38-8911-b2c78ec31b04" valueTypeId="0cf0dba6-78a3-4425-8d1a-f5d8a2c7853e"/>
+    <selectionType typeId="37e8cb91-af81-4d89-9c68-52c247a874c7" valueTypeId="db3a412a-1c37-4e8e-a62c-b5c342a002f3"/>
+    <listType typeId="8edca666-bd3c-4f2f-a48a-8e3fdba883d7" valueTypeId="d051fdd7-7cf9-47c4-9a29-3d9c28c2fdb3"/>
+    <managerType typeId="2fc8ec5c-44e0-4d2b-b642-0434e9ed41a1" valueTypeId="bde9fdcd-c5f7-4ffe-bf61-30d6d79ac76d"/>
+  </producedTypes>
+  <name>ПрофилиГруппДоступа</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

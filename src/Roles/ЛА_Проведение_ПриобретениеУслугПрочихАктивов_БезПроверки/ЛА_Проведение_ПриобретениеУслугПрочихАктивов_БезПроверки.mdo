@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4a874997-7528-40b9-b348-bacf81fae5eb">
+  <name>ЛА_Проведение_ПриобретениеУслугПрочихАктивов_БезПроверки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проведение приобретение услуг прочих активов без проверки наличия в других документах</value>
+  </synonym>
+  <comment>Проведение приобретение услуг прочих активов без проверки наличия в других документах</comment>
+</mdclass:Role>

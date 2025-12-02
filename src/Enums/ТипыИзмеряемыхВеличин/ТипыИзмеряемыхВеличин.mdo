@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1694b083-6e94-406b-92a4-f236f8fdf4d5" extendedConfigurationObject="8e08535f-af2b-4701-a9ab-64360193f01d">
+  <producedTypes>
+    <refType typeId="d28a929f-95d3-453d-837a-545d04c7339d" valueTypeId="ea361c1f-bbea-4e71-83e0-d1728f8afb75"/>
+    <listType typeId="7c313682-12eb-4d40-a5e4-090dba14fa8c" valueTypeId="b51e459d-607a-4582-a3bb-65a446f1c1e3"/>
+    <managerType typeId="be91f6e1-b4a6-41b1-8480-15789e78f14b" valueTypeId="67d5b2ed-b7f8-4de1-9620-72066437feed"/>
+  </producedTypes>
+  <name>ТипыИзмеряемыхВеличин</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="b812293a-5203-42cb-bcfe-bba971937c30" extendedConfigurationObject="9fe5bd6a-0dc3-492a-8124-5d8374b7dc0f">
+    <name>Вес</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="39a4f92c-667f-4def-a002-f4d63f0a0e1c" extendedConfigurationObject="ae31522b-14d7-4a69-9cc9-ccad6a27391d">
+    <name>Объем</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="25280d6c-4c66-4d4a-b840-7af73b6c08bf" extendedConfigurationObject="03b65f12-3868-4b16-a177-ed2ec292ca2c">
+    <name>Площадь</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="9d91017d-a9ff-46c4-a3d5-dfd95cc28c9b" extendedConfigurationObject="654bd14d-c881-4925-beea-5643856794e3">
+    <name>Длина</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="1f62af11-c6c8-45f3-b321-f3062b3dfc0f" extendedConfigurationObject="166d8d12-5edc-4ab3-859d-fbfc26f1f783">
+    <name>КоличествоШтук</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="45e37938-d9a6-4fd8-a29f-15673fba4dcb" extendedConfigurationObject="3a95e8f6-42cc-4c7f-bf41-2e886e0c7d0f">
+    <name>Упаковка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="99687911-fe49-48e4-ab30-a0a6e3d7c47b" extendedConfigurationObject="755c3036-63aa-4cd7-bb48-ea6719b0f5f1">
+    <name>Мощность</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="484c15d7-480b-4104-8d00-6ad089332b29" extendedConfigurationObject="39bca12a-73d8-4f63-b175-8d09e27f1889">
+    <name>Энергия</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="b0a452b3-fe97-49dd-b817-f8519475a43a" extendedConfigurationObject="63b8d3ae-e98a-46bc-9820-21ca637b2ea5">
+    <name>ЭлектрическийЗаряд</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="8e336251-e05f-4ff2-b9f2-8af28bc27473" extendedConfigurationObject="99ce385b-b097-477a-9cb5-30caba0dd9e5">
+    <name>Время</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

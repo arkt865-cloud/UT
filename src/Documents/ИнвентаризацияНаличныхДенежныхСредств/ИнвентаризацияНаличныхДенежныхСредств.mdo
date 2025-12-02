@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0836a9a8-a64e-44fd-9487-9f0de29fe401" extendedConfigurationObject="783b801e-6f0d-4cbb-88e8-f165a94ff6e6">
+  <producedTypes>
+    <objectType typeId="bbf7386b-42e9-4760-a51b-50aa64c05d46" valueTypeId="c2d46c7b-084e-4df5-81b6-c22b2114a224"/>
+    <refType typeId="64917aae-4c98-4d23-b7dc-12f120977615" valueTypeId="513f2d32-28ef-4533-80e9-1135df5bc50d"/>
+    <selectionType typeId="97d3e781-228e-4260-9250-c7e81d635be5" valueTypeId="6fa81801-c6a0-4bf2-8a05-23e67576f056"/>
+    <listType typeId="2b81e5b9-90b9-4475-83b9-9f020edcc021" valueTypeId="34e239e2-402d-4b36-a68d-3388c0ef0968"/>
+    <managerType typeId="ad80e61d-4167-4d13-a4e5-6a757cc698b3" valueTypeId="a72ae2b6-724c-47e2-88f7-27a5660e4d95"/>
+  </producedTypes>
+  <name>ИнвентаризацияНаличныхДенежныхСредств</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <forms uuid="6134f451-2e8a-471d-8bee-deb7e2974d4a" extendedConfigurationObject="82ede579-9d8f-47cf-995f-c54109bf44ca">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

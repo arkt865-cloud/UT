@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="13b29fe3-fade-42e7-8483-3443e42d04f2">
+  <name>ТН_УсловноеОформлениеСервер</name>
+  <synonym>
+    <key>ru</key>
+    <value>Условное оформление сервер</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

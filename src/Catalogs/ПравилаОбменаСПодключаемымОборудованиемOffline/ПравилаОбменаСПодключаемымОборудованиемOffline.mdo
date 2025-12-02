@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bbec613a-f37e-483a-874c-7951f6654809" extendedConfigurationObject="27363ec4-6822-4db6-ae2e-c161bd247ae9">
+  <producedTypes>
+    <objectType typeId="33334188-e747-4c9a-8db9-74eabae10f8c" valueTypeId="fc9b53bd-ba9c-46b6-baa7-48fb4340ba5e"/>
+    <refType typeId="85fd8889-4fe8-49ae-bbd4-101ef4d3b962" valueTypeId="ec3f4940-4528-4213-a15c-fcab226ea1da"/>
+    <selectionType typeId="4262330a-be3f-4fb2-b10e-e38887ea47c1" valueTypeId="4c1db2ec-418f-41e0-be3f-62e6ffdcd96a"/>
+    <listType typeId="2f90a254-d861-471b-82f7-797bfe2484e6" valueTypeId="b3232b79-6130-49fd-8c41-0b048d19157a"/>
+    <managerType typeId="6c1d5cda-2a5f-4380-84c6-f1d3c067aca0" valueTypeId="ed89eee1-ec9f-4231-b73b-a251c41c6e72"/>
+  </producedTypes>
+  <name>ПравилаОбменаСПодключаемымОборудованиемOffline</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

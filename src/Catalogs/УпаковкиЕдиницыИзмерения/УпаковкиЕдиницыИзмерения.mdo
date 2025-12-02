@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ef8be2e0-5037-4533-9637-f3230f9870fc" extendedConfigurationObject="c9cda7a7-da6f-4830-800a-70e77e3f6e9d">
+  <producedTypes>
+    <objectType typeId="47df71c3-b301-4cbf-81c8-bf2ca78f792b" valueTypeId="4f0bdacb-0f72-433f-865c-6ad9c07ee7c7"/>
+    <refType typeId="42b486f3-489d-4d48-aab9-2dff6f3f5f1d" valueTypeId="e58daa10-a182-4801-9c20-848c9b3e3018"/>
+    <selectionType typeId="22d1b0ef-f9c0-4a06-aee4-5e547033865c" valueTypeId="a60a2999-2e34-418c-9809-24bfd7cd0c42"/>
+    <listType typeId="a11413cc-c2e4-4f41-a78f-977c85188c2d" valueTypeId="9705dd5f-2e81-454f-972d-1df0ea4d5dae"/>
+    <managerType typeId="e563172c-dbce-4f27-8001-18b79e853c06" valueTypeId="a3a50134-47f6-44bd-b48a-1bd979608116"/>
+  </producedTypes>
+  <name>УпаковкиЕдиницыИзмерения</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <owners>Checked</owners>
+  </extension>
+  <owners>Catalog.Номенклатура</owners>
+  <owners>Catalog.НаборыУпаковок</owners>
+  <attributes uuid="cbb99140-bc44-4049-8b65-254cd8eb351d" extendedConfigurationObject="e0d07478-37ac-42f6-a26a-04f4fa4c4743">
+    <name>ЕдиницаИзмерения</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.УпаковкиЕдиницыИзмерения</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="6ac4d23c-c9b7-4255-a0ed-a3d37b108e17" extendedConfigurationObject="4378e490-1e5e-4dd6-a3db-03d426ec7986">
+    <name>ТипИзмеряемойВеличины</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ТипыИзмеряемыхВеличин</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="66b505e5-f221-4212-92d7-7878d2f75716" extendedConfigurationObject="f5bf93f1-dac0-46b9-ae52-7d7553bf3141">
+    <name>ТН_КоличествоВУпаковке</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="2003c002-d488-4282-a7d8-db72f14c9bfb" extendedConfigurationObject="74e14a84-1439-4def-b856-5d52a7b25d36">
+    <name>ТН_ВесЕдиницыЗаказа</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>19</precision>
+          <scale>6</scale>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="560076c1-c45c-4255-84a8-8b2394384549" extendedConfigurationObject="9ea53039-dcb8-415d-b66d-df88acb3f03b">
+    <name>ТН_Объем</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>19</precision>
+          <scale>6</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="f2abbdb7-60a9-49af-b1e6-aedcc17b0b77" extendedConfigurationObject="ba8289fe-be8a-45a4-819c-2c2f84c4de2f">
+    <name>Вес</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="a6b7aa89-bc15-4048-b057-764728e90401" extendedConfigurationObject="993b535f-c665-4cc4-b466-d11667bec4fa">
+    <name>Объем</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>18</precision>
+          <scale>6</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="923c52b7-82ac-4a5a-bed3-65d4fc608320" extendedConfigurationObject="47408b44-a6e0-4eab-8ff9-42fe0e5b942e">
+    <name>ТН_ИспользоватьВEDI</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ТН_ПеречилениеИзДоминоДаНет</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="3a9a4b83-2f4e-4f88-b612-d0afa425ada3" extendedConfigurationObject="fc726297-c004-4a0a-affe-bb7f0bb7fa6b">
+    <name>ФормаЭлементаУпаковки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

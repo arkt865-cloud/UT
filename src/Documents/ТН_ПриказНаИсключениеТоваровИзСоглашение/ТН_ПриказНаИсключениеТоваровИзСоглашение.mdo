@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f9aafcb1-d6f4-42ee-83df-438cf6d4cdf8" extendedConfigurationObject="9e8718f2-ca76-4d57-9db9-e2ba191540c3">
+  <producedTypes>
+    <objectType typeId="ae3b0468-04f0-41a9-a252-834dfb5259eb" valueTypeId="d2a9a925-26b7-43e1-92e4-ec65985afb7f"/>
+    <refType typeId="d6b7f5f1-981f-4da4-95c3-b677bdec6e65" valueTypeId="8a5d054c-b061-4f4e-a920-a63e556bfcc0"/>
+    <selectionType typeId="a4186935-4de5-453f-a19f-f65c46e0cef9" valueTypeId="750bdbc9-ee5e-4482-995b-d12edb88dc77"/>
+    <listType typeId="dc7ba642-a06b-44da-ac7d-3574a9a2125d" valueTypeId="edba859f-fb7c-4492-aa9e-11c99cce34ac"/>
+    <managerType typeId="5dd148ba-09b6-4e8c-9a7a-c0e9ba10c14d" valueTypeId="3f1c21a1-5644-4fed-a322-c4b636dc8ad3"/>
+  </producedTypes>
+  <name>ТН_ПриказНаИсключениеТоваровИзСоглашение</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

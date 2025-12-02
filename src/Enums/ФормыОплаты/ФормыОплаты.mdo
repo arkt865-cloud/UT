@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="53b29287-1f66-4a9b-80e4-63d558beb2ff" extendedConfigurationObject="8cd09e10-4636-4941-882a-e1d11a583f37">
+  <producedTypes>
+    <refType typeId="dc33326c-6c72-421a-a19c-d1044e18239c" valueTypeId="5587522a-9e1c-4d05-b657-ca1ca282f08b"/>
+    <listType typeId="3b6686e6-2af4-4657-b697-9c5c6ff89df7" valueTypeId="5cbaf8d0-66c4-489c-bf4b-b4384a82b8b9"/>
+    <managerType typeId="e1e210d3-8b8c-4567-8116-4f6f398de0f7" valueTypeId="5bb12a86-9672-467a-a508-6b6fe1da3e88"/>
+  </producedTypes>
+  <name>ФормыОплаты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="91a4517c-661d-42d9-becb-3320cb45df66" extendedConfigurationObject="d1e84b1a-e266-4a41-b553-0d030e40bc26">
+    <name>Безналичная</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="8f709af3-18b9-4dc3-9214-a9ab486c5f0d" extendedConfigurationObject="d450cea1-6bc0-427b-b3f6-68344c8dba57">
+    <name>Наличная</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="48601dd7-1ffb-462f-8da1-b9fa7cc508a1" extendedConfigurationObject="09285a09-9587-4f41-933d-ff6223c6983f">
+    <name>БонусныеБаллы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="35dc5965-f811-463e-8cb6-235d8e92b82d" extendedConfigurationObject="4cebd4c2-9bdf-4aab-a86b-564c5df1185e">
+    <name>ПлатежнаяКарта</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="5dfe2886-a4d6-4cf7-86fa-71078e7776d6" extendedConfigurationObject="551e55ef-70ce-48b5-bd48-20a0855bac13">
+    <name>ПодарочныйСертификат</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

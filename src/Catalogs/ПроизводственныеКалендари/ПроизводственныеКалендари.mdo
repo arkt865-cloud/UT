@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a5d6fe02-8907-476d-a343-b7d830e202aa" extendedConfigurationObject="77149f7a-8a76-4569-9487-991c41e132ef">
+  <producedTypes>
+    <objectType typeId="5fdbb472-3bd1-404e-8a83-597edfca8305" valueTypeId="ca04e6e8-f809-49c1-a58e-10dd57193be8"/>
+    <refType typeId="4adea856-1225-4e11-acdb-39c6d9c6a079" valueTypeId="10093bf1-0d16-469d-a61b-3740bdd91f5c"/>
+    <selectionType typeId="ff958c42-c410-4453-95dd-50d4aa2ce053" valueTypeId="bda625d1-f30f-4a83-8c6b-fbfdf5ca7aa9"/>
+    <listType typeId="0dc543c0-a7ed-4ac2-aaca-624aa9770729" valueTypeId="40123219-7bef-4569-bc2d-a00a7df7988a"/>
+    <managerType typeId="daac1773-96b1-4764-9071-f9191688a9ee" valueTypeId="b7be9b8f-2c82-42b3-a0f8-49a40af6418f"/>
+  </producedTypes>
+  <name>ПроизводственныеКалендари</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

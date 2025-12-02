@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="3c9dc6d7-7899-45f6-9341-c63613e5fc3e" extendedConfigurationObject="6573c190-3da4-40db-bb97-5f160948f7cc">
+  <producedTypes>
+    <objectType typeId="f58027f5-a78b-4dc2-9b5f-e8306b9e6f82" valueTypeId="89d6dc9c-1d61-4874-8c2b-856a7d5fbdd6"/>
+    <refType typeId="e3af4803-4f08-4a00-a467-fa02e624ed36" valueTypeId="6b020e53-31a7-4635-954e-d6bf602f611c"/>
+    <selectionType typeId="8133caad-1fe6-4615-adb1-c795f522dc17" valueTypeId="b33d95f5-080a-4017-a3f5-1f539d54d8ec"/>
+    <listType typeId="5241bee3-1e0d-45c8-b374-2002284adc88" valueTypeId="9d0991b7-5a8f-407d-b0fa-4c8518de1ea4"/>
+    <managerType typeId="45e38dc4-24d2-48a7-8b8f-ddc5ad78ba0e" valueTypeId="c22295f3-2575-4035-b9a7-21ecf40c081e"/>
+  </producedTypes>
+  <name>ПодарочныеСертификаты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <owners>Checked</owners>
+  </extension>
+  <owners>Catalog.ВидыПодарочныхСертификатов</owners>
+  <forms uuid="419a0017-5dc4-4e2f-98cb-4604452a30d7" extendedConfigurationObject="10ef96d4-b9b0-4938-a030-9b3b8c1e8777">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="082f4200-745b-4980-ae4d-61dc6976db3c" extendedConfigurationObject="a97bc7cd-71bc-4a54-9059-2a25f48b25d2">
+  <producedTypes>
+    <refType typeId="1938d368-c4bd-4904-bbbd-f179b3ee3ca0" valueTypeId="63701562-6ed3-4972-9740-0437341c298f"/>
+    <listType typeId="2876074b-7aa7-4b10-a4af-7170e7bb47fb" valueTypeId="1a7f4a73-787a-4184-92eb-f35849ac7c08"/>
+    <managerType typeId="e6b22ac8-1534-4448-8f3f-e02182f21175" valueTypeId="df6df859-fb54-4233-9549-442ae98badc4"/>
+  </producedTypes>
+  <name>СтатусыДоговоровКонтрагентов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="1110f24a-08ee-45a0-82e5-11e2fb6a8f32" extendedConfigurationObject="981b86f1-d7d8-466e-a92f-27fc8d2dbd51">
+    <name>Действует</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

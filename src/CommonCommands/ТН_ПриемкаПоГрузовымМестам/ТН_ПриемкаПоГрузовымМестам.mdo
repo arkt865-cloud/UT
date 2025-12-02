@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4191b2cb-cd11-404e-9ab1-545ed47e9198">
+  <name>ТН_ПриемкаПоГрузовымМестам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приемка по грузовым местам </value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <commandParameterType/>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

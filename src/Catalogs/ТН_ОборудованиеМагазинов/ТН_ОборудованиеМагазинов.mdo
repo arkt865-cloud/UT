@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c18ba1fc-76e6-487e-aed4-276d34bbaa94" extendedConfigurationObject="232596c6-18e0-4873-babd-568a2f2ee780">
+  <producedTypes>
+    <objectType typeId="11735762-6499-44be-945e-690ceabc11e1" valueTypeId="5f463729-7eea-44bf-bc98-26278053b9d9"/>
+    <refType typeId="cd8fb733-f458-434a-b66c-b6ad68940de1" valueTypeId="8c58a347-0561-49f9-ba0a-daac59de2a85"/>
+    <selectionType typeId="3caa756c-4510-478d-9bc3-8ea81c68b2f0" valueTypeId="2e66561f-0b7d-4d1b-b8b2-070ee29c8b1e"/>
+    <listType typeId="505d0a1d-543b-4e98-aa8b-eb1ff6f62c5c" valueTypeId="45d4a80a-92f2-48d9-bc70-fdab8494c09d"/>
+    <managerType typeId="11077097-cf1e-4006-a0ea-82fee63f0b3c" valueTypeId="a91e376c-617d-461a-a710-e8d4f33263f3"/>
+  </producedTypes>
+  <name>ТН_ОборудованиеМагазинов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

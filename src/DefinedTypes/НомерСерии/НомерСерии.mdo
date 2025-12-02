@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2721af1b-818c-428a-84a3-ae4f73e1d047" extendedConfigurationObject="8155e547-feab-4712-9ff3-6f0a103594b6">
+  <producedTypes>
+    <containerType typeId="3d12ff5f-2f38-4222-b770-8d7d650251a9" valueTypeId="f7a8cf9d-e31e-46d6-b0b2-840bf35e390f"/>
+  </producedTypes>
+  <name>НомерСерии</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DefinedTypeExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension/>
+  </extension>
+</mdclass:DefinedType>

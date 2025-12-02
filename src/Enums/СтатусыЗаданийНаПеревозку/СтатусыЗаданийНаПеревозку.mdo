@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="860ac540-b43e-444d-9197-6a22c6d9270a" extendedConfigurationObject="a6417505-8d0f-4026-af9c-dc1b21acaa57">
+  <producedTypes>
+    <refType typeId="d3b29b73-1e4b-42d0-8852-fcbc0d5b8d9a" valueTypeId="a459d859-6fcb-43bf-b1bd-d795b3e82f03"/>
+    <listType typeId="ee6fb4d5-b40c-43aa-845f-3c96d4cf9bcc" valueTypeId="981bd490-199f-4f94-be7d-737803b5c924"/>
+    <managerType typeId="fc9a74d7-a5e3-4a2c-8111-f42216adbdab" valueTypeId="e4d8b525-a30b-4b56-b5c2-38cb3c0b3b49"/>
+  </producedTypes>
+  <name>СтатусыЗаданийНаПеревозку</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

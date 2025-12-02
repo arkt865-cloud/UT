@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="05c5dd57-7df3-4cc9-9d16-2eb29f2167aa">
+  <name>ТН_ЧтениеИзменение_СтатусПриемки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение/Изменение регистра &quot;Статус приемки&quot;</value>
+  </synonym>
+</mdclass:Role>

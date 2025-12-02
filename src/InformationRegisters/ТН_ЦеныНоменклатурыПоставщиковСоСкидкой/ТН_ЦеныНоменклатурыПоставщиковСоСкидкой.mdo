@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1f590e50-4858-4612-90f7-82e93fa64739" extendedConfigurationObject="c507d1a0-1bad-4b36-b197-e9f7c3e43cca">
+  <producedTypes>
+    <selectionType typeId="54606908-bde8-4775-b565-bbdd176da04b" valueTypeId="e002022b-5e19-412c-9c11-77cebc29b19e"/>
+    <listType typeId="029e5870-ce8a-4345-8bda-d5e14dc06faf" valueTypeId="2ce7e245-99e0-46af-9637-efad23826033"/>
+    <managerType typeId="f7e3d590-fea4-456e-8e7f-35454bbaff93" valueTypeId="d843f977-ee7d-4b09-80de-614fe6c93122"/>
+    <recordSetType typeId="3925b754-d6f1-47ba-9818-4506e66d7815" valueTypeId="7666cadc-1c8f-482f-aa99-a05c24d77bc5"/>
+    <recordKeyType typeId="24cdee5b-9972-426e-815f-5ffdd2000690" valueTypeId="d956e7b9-281b-43e6-8978-a77f5a8408bb"/>
+    <recordType typeId="2ba9608d-0f79-43c3-9110-d9a119f55a87" valueTypeId="27242d03-5bbf-4ea2-8dd2-93a020276fc7"/>
+    <recordManagerType typeId="af104c42-e0b1-4149-aa14-01ebbdcfabb5" valueTypeId="6385fa74-5c34-4b95-9503-3c9907a6dfc8"/>
+  </producedTypes>
+  <name>ТН_ЦеныНоменклатурыПоставщиковСоСкидкой</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+</mdclass:InformationRegister>

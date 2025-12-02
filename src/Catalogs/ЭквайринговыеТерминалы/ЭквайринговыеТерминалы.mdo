@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="caceeea2-061b-43cc-97a4-983175858303" extendedConfigurationObject="f415cd97-8647-4f10-a588-50e3e159bac3">
+  <producedTypes>
+    <objectType typeId="6ca1a005-1be2-4be4-8789-a0c8b302a34a" valueTypeId="b5744be4-c3aa-4e14-bed1-f09e4e89153f"/>
+    <refType typeId="6884a865-d5ba-4f36-ad1d-db50c0947515" valueTypeId="bf40d047-1504-41a4-8a43-e49f395db5bf"/>
+    <selectionType typeId="97b8c602-a26c-4a35-ae10-017d4cf6e98b" valueTypeId="eec8c5ed-fab1-486e-82ef-56d17a42acc1"/>
+    <listType typeId="832e46c2-9c87-4c4a-8b86-2464ac6a7e57" valueTypeId="67ac5923-f23b-4b8e-9e6a-d38edc298138"/>
+    <managerType typeId="6f0387bd-7e69-47d1-a474-aa0c548f6079" valueTypeId="04a23c52-b47a-4012-93f0-1f442526d546"/>
+  </producedTypes>
+  <name>ЭквайринговыеТерминалы</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

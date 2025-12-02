@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="42389a99-02d1-4d08-8779-b78154f66432" extendedConfigurationObject="83dc8543-3a2c-4ab8-a635-1f341d89ae20">
+  <producedTypes>
+    <selectionType typeId="d22a4a89-67b2-426d-b9a9-f4a00883aafb" valueTypeId="d2c3e1f1-e9fa-49d1-b180-33c982d045a0"/>
+    <listType typeId="53720680-4fcc-4ba1-923b-1bbb7591eba1" valueTypeId="bf0a51b1-72b1-433c-9203-1295e670e7e4"/>
+    <managerType typeId="411aeccb-ed23-4747-bacb-058e02ff0d5c" valueTypeId="a6adfce9-b05d-406d-9d08-4f4367cbdaf8"/>
+    <recordSetType typeId="cb8b9409-f47c-46d7-a982-3fd6e053496e" valueTypeId="c9b37462-4bc2-45f6-8e62-fe49681db97b"/>
+    <recordKeyType typeId="deff65f9-e5de-449d-a8a5-147364494904" valueTypeId="dd2d9c80-238c-4ce8-bcbe-3a51a8260d4d"/>
+    <recordType typeId="d281c19e-a4f6-4f61-a9f3-fc5497117ddf" valueTypeId="68a11fd2-440c-4719-90f1-b345906f84ef"/>
+    <recordManagerType typeId="0e636f09-9a10-4437-a381-8ac67062a248" valueTypeId="a26ba541-2b89-4e25-8e87-f939ab5ca1ca"/>
+  </producedTypes>
+  <name>ОсновныеСтавкиНДС</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <informationRegisterPeriodicity>Month</informationRegisterPeriodicity>
+  <resources uuid="c9bf2dce-057b-4f00-82f0-df79e7238f5a" extendedConfigurationObject="0ae6f16a-bbdc-4da4-8585-c1d3d4a12ec6">
+    <name>СтавкаНДС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СтавкиНДС</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="56d10c29-6762-454a-9afb-8a2d1fc541b1" extendedConfigurationObject="59e806b1-0500-4512-8b00-72daab180cf9">
+    <name>Страна</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СтраныМира</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

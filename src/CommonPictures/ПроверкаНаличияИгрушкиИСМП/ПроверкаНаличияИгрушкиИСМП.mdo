@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="47f70547-ed97-4d4b-8728-4b2118ea8bc8">
+  <name>ПроверкаНаличияИгрушкиИСМП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Проверка наличия игрушки ИС МП</value>
+  </synonym>
+</mdclass:CommonPicture>

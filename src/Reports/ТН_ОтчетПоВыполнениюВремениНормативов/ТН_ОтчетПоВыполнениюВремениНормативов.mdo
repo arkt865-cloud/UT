@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8086ae56-ca14-44db-b9e1-91cfba026b60">
+  <producedTypes>
+    <objectType typeId="f45eec98-b74d-4391-af7d-107000b095f1" valueTypeId="f6b8c785-d4e8-4712-82a4-20e2a9dbbbd5"/>
+    <managerType typeId="0aa692d5-fd20-4b7c-b585-27470e320446" valueTypeId="93e460a3-142c-434e-922a-0f6470f854a6"/>
+  </producedTypes>
+  <name>ТН_ОтчетПоВыполнениюВремениНормативов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет по выполнению времени нормативов (ТН)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ТН_ОтчетПоВыполнениюВремениНормативов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="7eb53bc8-adb5-4afb-a30d-6b81b3874908">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

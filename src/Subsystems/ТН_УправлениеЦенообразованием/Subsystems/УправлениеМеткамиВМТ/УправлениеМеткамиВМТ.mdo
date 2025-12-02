@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9a8e6f0d-7c57-489c-9a25-b67abebf5bcb" extendedConfigurationObject="22551d95-d6b3-4c1c-9d8f-05106be60bac">
+  <name>УправлениеМеткамиВМТ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SubsystemExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <content>Extended</content>
+  </extension>
+  <content>Role.ТН_ДобавлениеИзменение_ТН_ПриказНаДобавление</content>
+  <content>Role.ТН_ДобавлениеИзменение_ТН_ПриказНаИсключение</content>
+  <content>Role.ТН_Чтение_ТН_ПриказНаДобавление</content>
+  <content>Role.ТН_Чтение_ТН_ПриказНаИсключение</content>
+  <content>Role.ТН_ЧтениеСоставаВМТ</content>
+  <content>Role.ТН_ЧтениеИзменениеСоставаВМТ</content>
+  <content>InformationRegister.ТН_СоставВМТ</content>
+  <content>Document.ТН_ПриказНаДобавление</content>
+  <content>Document.ТН_ПриказНаИсключение</content>
+  <parentSubsystem>Subsystem.ТН_УправлениеЦенообразованием</parentSubsystem>
+</mdclass:Subsystem>

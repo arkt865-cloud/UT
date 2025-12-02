@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6a6125a-52b8-4ff9-8f46-7e9111f8f9aa">
+  <name>ТН_Чтение_ПодкатегорииТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Права на чтение данных справочника Подкатегории товаров</value>
+  </synonym>
+</mdclass:Role>

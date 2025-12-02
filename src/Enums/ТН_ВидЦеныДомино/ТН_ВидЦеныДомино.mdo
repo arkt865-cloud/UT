@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="29bb9c27-3b3d-4d99-aa66-ceabb769c04e" extendedConfigurationObject="6c86cc8c-619d-4413-b579-4d40e44a5576">
+  <producedTypes>
+    <refType typeId="ec440c03-6f13-4105-b84a-5ccda06601fd" valueTypeId="658694aa-3f66-4b3f-af17-a7edddf3a0df"/>
+    <listType typeId="34daeac0-9489-4e8e-a1e4-679e928f95f3" valueTypeId="baf6432f-9952-4c82-a446-6a2806e28c32"/>
+    <managerType typeId="da5a7051-c31b-41a2-8ec7-7f65758a342c" valueTypeId="a0f5b211-6f13-48de-8214-cbb16fbee392"/>
+  </producedTypes>
+  <name>ТН_ВидЦеныДомино</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="2a310812-9045-4494-af79-6448dd4b7fe6" extendedConfigurationObject="0eb4dedd-4cb0-4196-9eca-e9520688dbee">
+    <name>ЧернаяЦена</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="0f4fb188-597e-477c-bc52-edb0934190b9" extendedConfigurationObject="54f3022d-447d-4baa-9ea8-ceec8c2b15c8">
+    <name>КраснаяЦена</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="fdb8e36c-510b-45da-93b8-a8ac29a1024e" extendedConfigurationObject="ffadedee-c7a0-420c-8937-26f29f207b5d">
+  <producedTypes>
+    <objectType typeId="ede9f7b5-a8a4-4b84-85bc-354cabbbcfe1" valueTypeId="def8ed68-7ab7-4c64-9e31-814758f756bb"/>
+    <refType typeId="eec9fb96-9f75-40b8-bcbb-23e94875d72a" valueTypeId="d3c423cf-440f-4321-9fa6-76b79f0b34e5"/>
+    <selectionType typeId="78033f6e-b77d-40df-bd33-280c2ec947e8" valueTypeId="8bd3e8a7-3930-45c3-b0cc-0de9aef0e578"/>
+    <listType typeId="516adae5-e8c2-4713-89bf-8c8a0c6bee74" valueTypeId="4727b60c-6099-4a22-b593-ccc26184220f"/>
+    <managerType typeId="6ce7c621-a72a-4e7b-b9c6-0c3e1da8f579" valueTypeId="b2df8c4e-1fb0-4e8b-89fc-c42590f26e63"/>
+  </producedTypes>
+  <name>ла_СообщенияИзТСД</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="93f8bec2-b18e-48d1-9af2-c4ee72542a7c" extendedConfigurationObject="85cfc766-4644-4ec6-9152-d161165493b3">
+    <name>Подразделение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СтруктураПредприятия</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="ff3033c7-2b26-4df4-9887-693eb8ce3f7a" extendedConfigurationObject="778f4e43-58b0-46e2-9f0f-0c5b345eddb1">
+    <name>ТипОперации</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ла_ТипыОперацийТСД</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="f8260bb5-b6d0-4eb2-8289-7d196365c522" extendedConfigurationObject="976346cf-7af8-4882-a47a-924457e9b646">
+    <name>XML</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers/>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Document>

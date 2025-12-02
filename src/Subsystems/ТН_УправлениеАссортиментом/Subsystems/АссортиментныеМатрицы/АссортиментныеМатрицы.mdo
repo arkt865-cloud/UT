@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="3af3dc51-c684-454e-ba80-07dfe9758be9" extendedConfigurationObject="c814407e-2f2e-42ba-b878-10f86bf75150">
+  <name>АссортиментныеМатрицы</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SubsystemExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <content>Extended</content>
+  </extension>
+  <content>Catalog.ТН_ФорматыМагазинов</content>
+  <parentSubsystem>Subsystem.ТН_УправлениеАссортиментом</parentSubsystem>
+</mdclass:Subsystem>

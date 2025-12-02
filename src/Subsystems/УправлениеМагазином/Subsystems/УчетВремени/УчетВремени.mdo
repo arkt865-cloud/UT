@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2c190e06-6637-4f4b-8452-9c6ae3be1192">
+  <name>УчетВремени</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет времени</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>InformationRegister.ТН_ДанныеПоВыполнениюВремениНормативов</content>
+  <content>InformationRegister.ТН_НормативыВремениПоПодразделениям</content>
+  <content>InformationRegister.ТН_НормативыВыкладки</content>
+  <content>InformationRegister.ТН_НормативРазгрузки</content>
+  <content>Report.ТН_ОтчетПоВыполнениюВремениНормативов</content>
+  <parentSubsystem>Subsystem.УправлениеМагазином</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="4f6d2059-e416-4150-9709-7125fa9fd52d" extendedConfigurationObject="5366ff1f-b94b-4a5c-9056-e55b5a91d77b">
+  <producedTypes>
+    <objectType typeId="19bd7bc7-b67c-4bdc-b88a-7e00ce4f1096" valueTypeId="cfd1ec0d-08d4-421d-8e87-176f112399db"/>
+    <refType typeId="4f9eed70-c96d-40db-845d-963ca2260df3" valueTypeId="6ec2cde1-d3dc-48bf-9404-dc2e92cb443d"/>
+    <selectionType typeId="ba0ad160-e358-4f12-b869-387e62e8e983" valueTypeId="f33e588e-7a9b-4e9b-888e-7640cf7fe3c5"/>
+    <listType typeId="9e4eeaed-2377-49b6-9659-270972bdce3d" valueTypeId="74d8ada1-582a-477d-b962-90618f4fdb6c"/>
+    <managerType typeId="ab86763b-ef59-4b8e-88f2-7511e36ccf75" valueTypeId="a85ec783-a85c-4c13-a81f-c82234871f3e"/>
+  </producedTypes>
+  <name>ТН_КубыГруппыАнализа</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="d5fbfd5e-4cd3-4685-89ef-58980838c9d5" extendedConfigurationObject="d7d05d71-35a3-484c-99ce-80f31b3390f7">
+    <name>ФорматОборудования</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ТН_ОборудованиеМагазинов</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="bb1879b9-8fc2-4c3c-b13a-c535e7e7e490" extendedConfigurationObject="97189c8f-afa1-4a40-9366-8200836bf9d9">
+    <name>ГруппаАнализа</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ТН_ГруппыАнализа</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

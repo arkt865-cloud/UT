@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="85a629d7-c0e1-4d43-8bda-86e4084ff598">
+  <name>ТН_РедакторФорм</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактор форм</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

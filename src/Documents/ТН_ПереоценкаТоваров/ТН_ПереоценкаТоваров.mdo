@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="81a0ff85-2763-4868-a6fe-3f90f38d9cbb" extendedConfigurationObject="97ceab83-f81a-4d08-a330-5b41bd3f7af7">
+  <producedTypes>
+    <objectType typeId="446b14be-1eb3-4e2e-a753-bf924967ac02" valueTypeId="211a7fd2-7056-4eaf-b3d2-2eab1a5a779f"/>
+    <refType typeId="ffee0148-762a-4a94-b123-a81a865e32e7" valueTypeId="bf9e6b72-81e4-4978-bb54-6d09c9ad8b2e"/>
+    <selectionType typeId="63b0d614-8767-48c5-a148-d57cb1b1416a" valueTypeId="ff5b34e2-1b11-42f2-baf2-6738583dcf2d"/>
+    <listType typeId="69c33e8a-5ce6-417f-b55f-962306198b3b" valueTypeId="8e668c62-f5b4-4b8d-b5f0-9abee7fb3d19"/>
+    <managerType typeId="a7f232ec-322b-4bd2-b944-e3327498485b" valueTypeId="2d1a1469-60f8-4c2a-a276-ab0b37b0a3d6"/>
+  </producedTypes>
+  <name>ТН_ПереоценкаТоваров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

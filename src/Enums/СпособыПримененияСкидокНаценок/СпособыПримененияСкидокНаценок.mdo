@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="4dd68daf-ca8d-4da6-aac4-8a2e81f4b113" extendedConfigurationObject="287cc55c-7e32-4afc-b4bc-14e6e849af7f">
+  <producedTypes>
+    <refType typeId="792c0347-e5b2-4cc6-b0b3-46dfacec3b55" valueTypeId="e45f9ec5-c0d7-4b0a-9203-23afc648c1d4"/>
+    <listType typeId="bac738dc-0d43-4f43-a66e-e039d7033bec" valueTypeId="c726f653-d80b-4c40-8c1f-6678b9c0926b"/>
+    <managerType typeId="0c5ff3d5-a679-4923-9ab2-68a314e2a287" valueTypeId="5b65bc58-48ef-4e0f-b5d8-76ccadb8c15a"/>
+  </producedTypes>
+  <name>СпособыПримененияСкидокНаценок</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="7b8c3030-de08-4eee-a6d7-747d6510428c" extendedConfigurationObject="f1cd8042-9a64-403d-ab51-4439f725b0fa">
+    <name>ПрименитьВМоментРасчетаСкидокНаценок</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="b3a0b804-16db-4f11-b2b7-55ac0e654b02" extendedConfigurationObject="46f0e734-861d-483a-8597-254034ec1d82">
+    <name>НачислитьБонусныеБаллы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

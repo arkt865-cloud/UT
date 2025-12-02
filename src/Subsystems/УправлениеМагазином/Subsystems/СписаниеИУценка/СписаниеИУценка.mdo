@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0d53bc98-3e5d-41c8-923a-40a06f5730ec">
+  <name>СписаниеИУценка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Списание и уценка</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ЗаказНаВнутреннееПотребление</content>
+  <content>Document.ТН_УценкаТоваров</content>
+  <content>Document.ЛА_СправкаОМатериальномУщербе</content>
+  <parentSubsystem>Subsystem.УправлениеМагазином</parentSubsystem>
+</mdclass:Subsystem>

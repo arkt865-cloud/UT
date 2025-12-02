@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="81345020-4586-44fc-8083-a08dad26020e" extendedConfigurationObject="f1d6c7cd-7eba-4e2f-b881-f9d5227cbcd0">
+  <producedTypes>
+    <objectType typeId="add432f9-d30d-450a-b887-f0a5fb3849a6" valueTypeId="7a3574f5-feef-4509-aa1a-689b9888928c"/>
+    <refType typeId="7321f08d-46c8-44ce-9b3f-28c34f57db32" valueTypeId="a0f59aea-5c46-49db-86bb-3543dc829965"/>
+    <selectionType typeId="760ca04c-1673-4beb-884f-0f7638a723dc" valueTypeId="f603597c-68b3-4257-8878-d89300e09ffc"/>
+    <listType typeId="656f2f68-01e5-4797-bf52-566aad5513e0" valueTypeId="be65c86b-067d-487f-aadb-a1c4c863d0e2"/>
+    <managerType typeId="da8b8327-938d-4e19-9836-5e2baa020b19" valueTypeId="8deaf027-e231-4ccb-8ff8-6dabb8bb292f"/>
+  </producedTypes>
+  <name>НаборыУпаковок</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <codeLength>Checked</codeLength>
+    <codeAllowedLength>Checked</codeAllowedLength>
+    <descriptionLength>Checked</descriptionLength>
+    <codeType>Checked</codeType>
+    <predefined>Extended</predefined>
+  </extension>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <predefined>
+    <items id="876e6d15-3fd0-4ded-a55b-f3907654e521">
+      <name>ИндивидуальныйДляНоменклатуры</name>
+      <description>Индивидуальный набор для номенклатуры</description>
+      <extension xsi:type="mdclassExtension:PredefinedItemExtension">
+        <state>AdoptedCheck</state>
+      </extension>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="dd169ade-f132-4979-8007-aa9021f3622f">
+      <name>БазовыеЕдиницыИзмерения</name>
+      <description>Базовые единицы измерения</description>
+      <extension xsi:type="mdclassExtension:PredefinedItemExtension">
+        <state>AdoptedCheck</state>
+      </extension>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+  </predefined>
+</mdclass:Catalog>

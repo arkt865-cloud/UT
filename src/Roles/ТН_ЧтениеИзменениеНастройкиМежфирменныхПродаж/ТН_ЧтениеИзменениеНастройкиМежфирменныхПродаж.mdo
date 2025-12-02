@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aca86965-8a9e-41d3-afba-502996e78581">
+  <name>ТН_ЧтениеИзменениеНастройкиМежфирменныхПродаж</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение/Изменение Настройки межфирменных продаж</value>
+  </synonym>
+</mdclass:Role>

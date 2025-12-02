@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="719628ef-bfa9-4964-8a79-436e5de61646" extendedConfigurationObject="9235a616-7522-46b5-a735-a395fdc80d7c">
+  <producedTypes>
+    <refType typeId="511302bc-1c13-4fd7-971b-d0dec54094a9" valueTypeId="44cdbabe-bd08-448a-9430-e1722e1a214d"/>
+    <listType typeId="68b4c0ed-2795-44af-ab3f-de0e470be9dd" valueTypeId="10a50f41-b9ad-43ff-8b26-891766e0c0ed"/>
+    <managerType typeId="32669c66-ecb3-42c3-8ca4-71128d8647a9" valueTypeId="a0f28f3f-0f71-406e-818e-37d1e11e3c8f"/>
+  </producedTypes>
+  <name>ВидыАгентскихДоговоров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

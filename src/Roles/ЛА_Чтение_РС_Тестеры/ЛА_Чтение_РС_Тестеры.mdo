@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c3a76744-0af0-4436-a8f6-35cbdbdeb129">
+  <name>ЛА_Чтение_РС_Тестеры</name>
+  <synonym>
+    <key>ru</key>
+    <value>(ЛА)Чтение РС Тестеры </value>
+  </synonym>
+</mdclass:Role>

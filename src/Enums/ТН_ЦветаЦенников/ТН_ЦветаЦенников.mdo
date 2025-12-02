@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="17065ac4-c842-41a0-877b-587d9ef33f6a" extendedConfigurationObject="4723f9d8-4941-45a8-9ed4-576c5fe81300">
+  <producedTypes>
+    <refType typeId="148d88c3-666a-451b-bfc6-bd292ed34195" valueTypeId="e5e83a28-a0be-4f3a-b5a3-5e3f99971903"/>
+    <listType typeId="d7748af8-7d68-49fc-92fe-e72837d7e7bb" valueTypeId="3777a75e-6d95-448e-aea3-a90fa30e6915"/>
+    <managerType typeId="c2154139-866b-4ad6-aa2c-4bb110caf4e3" valueTypeId="1e06f5a8-bd20-4eed-b0f8-5b2aa2fd1ba6"/>
+  </producedTypes>
+  <name>ТН_ЦветаЦенников</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="34fc9a1e-51d4-457e-8c8a-66a51b56e343" extendedConfigurationObject="492e832b-cd6a-412e-a849-631ab8d32976">
+    <name>Белый</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="fc957c82-d548-424e-805d-60432419612f" extendedConfigurationObject="cdd0a229-4b28-4e3a-8cbe-775c437dc839">
+    <name>Жёлтый</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c007a1a9-8784-477f-8c13-ad3d1b004927" extendedConfigurationObject="b3eb969e-692a-4c6d-b8fc-1efd711b4339">
+  <producedTypes>
+    <objectType typeId="896499ad-bee3-4a75-b746-ff85f2cb7ad4" valueTypeId="21a6058b-3724-4af1-b85d-e7be7ae8cc8a"/>
+    <refType typeId="fef1cda4-5586-42f3-ae7c-97714c843367" valueTypeId="a3694114-bef9-4ada-a3e6-8ad8fdb814b8"/>
+    <selectionType typeId="878f8f79-a853-48ae-803f-8b6e768d5008" valueTypeId="14ce90cd-16d4-4f1c-8954-4791726dcbf1"/>
+    <listType typeId="b6110668-78cf-4ef5-9305-c8a687dc504f" valueTypeId="041643f5-fe82-4219-8f2a-a873202d3087"/>
+    <managerType typeId="2eed7b96-fccf-4a67-a8f7-85e3587af37e" valueTypeId="1c26c6ed-439d-4ef3-bad9-763becbc5fa8"/>
+  </producedTypes>
+  <name>РегистрацияЦенНоменклатурыПоставщика</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+</mdclass:Document>

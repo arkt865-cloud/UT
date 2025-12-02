@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d9ea1d9b-a401-4612-a43c-a8d5446e12ae" extendedConfigurationObject="1ceef4a2-6b58-45a0-8a75-bb6e3004590f">
+  <producedTypes>
+    <objectType typeId="5c62e9a6-fd9b-47be-bdcb-38104e91d4a2" valueTypeId="5a7f877c-1f19-4a7d-9b22-254ed1c826ee"/>
+    <refType typeId="214850e7-2cb8-4068-afdb-1ce2ba766f08" valueTypeId="c01a193b-5833-402c-8750-6af862299137"/>
+    <selectionType typeId="739bb4d7-6f40-40a0-8ec5-904aadeab374" valueTypeId="ba3f7390-6d34-4d6c-8f39-79ca4cfc1c09"/>
+    <listType typeId="4b8efe82-6b2f-4e6c-8375-b247d992dcc7" valueTypeId="3d97df19-71f2-460a-b77a-82fb2b0b4d36"/>
+    <managerType typeId="25065ca9-98b5-46aa-a5d1-584132c8aecf" valueTypeId="756e7951-2098-4c01-8ecb-8a44a66042e0"/>
+  </producedTypes>
+  <name>ЗаказКлиента</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="97cd53e3-a76c-407a-81ab-8af14d093e56" extendedConfigurationObject="be5457cf-0707-477b-bd1d-257c85cd70d5">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <tabularSections uuid="0efa219e-a96f-4e3d-ad6f-44b63c23c5bc" extendedConfigurationObject="7b526229-3286-418a-920a-ff15a9b3ec48">
+    <producedTypes>
+      <objectType typeId="ba3b54c4-dbd1-4c75-8aca-6ba064817754" valueTypeId="89e5b2df-0400-4a60-a026-8089338c7d29"/>
+      <rowType typeId="ee251f4b-dd80-46af-9433-347bf4becffd" valueTypeId="018cb0dc-9b3a-4361-9829-4c6420593831"/>
+    </producedTypes>
+    <name>Товары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="2c6f303c-0f12-44f0-b3a9-292ea8e37758" extendedConfigurationObject="89c8c32c-ef8a-46f1-a7b4-75b2e1524d3f">
+      <name>Количество</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>Number</type>
+          </types>
+          <numberQualifiers>
+            <precision>15</precision>
+            <scale>3</scale>
+            <nonNegative>true</nonNegative>
+          </numberQualifiers>
+        </typeExtension>
+      </extension>
+    </attributes>
+    <attributes uuid="3be91b8b-1679-4773-94b1-8dc36df66fcd" extendedConfigurationObject="da473af6-1960-4683-b941-b8e3988be4fb">
+      <name>Номенклатура</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.Номенклатура</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+  </tabularSections>
+  <commands uuid="291ea414-ef0b-4f2f-abdc-eb681d0b1f1f" extendedConfigurationObject="1eda4847-d277-4f9e-9def-50906d62aa1f">
+    <name>ЗаказыКлиентов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicCommandExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <group>Checked</group>
+      <commandParameterTypeExtension/>
+    </extension>
+    <group>NavigationPanelImportant</group>
+  </commands>
+</mdclass:Document>

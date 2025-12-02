@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="59a063f5-01f1-4891-8133-c2282bbba0b3" extendedConfigurationObject="73cd2b17-8793-4849-8bd5-f6c79e9ed7f6">
+  <producedTypes>
+    <refType typeId="6b5633c6-fc5a-4d4d-8843-bd7efd9e8187" valueTypeId="27365d90-7140-4366-943c-bb8b0818973d"/>
+    <listType typeId="f32a471f-2566-4299-8423-b85798db57c8" valueTypeId="3f0d20a8-5f4e-4bf7-ba60-fbdca44a407e"/>
+    <managerType typeId="823304a9-4786-4e0e-984e-b6ec7ffcfb86" valueTypeId="3fdb476b-612e-4038-a36e-70e061fa4f56"/>
+  </producedTypes>
+  <name>СтатусыВнутреннихЗаказов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="f8243ef2-844d-4331-951b-39735b8d97f2" extendedConfigurationObject="f0fcf236-33cd-4808-9726-6ed3befab868">
+    <name>Закрыт</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

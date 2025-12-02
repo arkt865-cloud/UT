@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d3ef896e-28cd-4aff-a646-352d520cab8f" extendedConfigurationObject="47d8187f-68d0-4ab0-890a-77a4d233f9d5">
+  <producedTypes>
+    <objectType typeId="668de0d1-5469-481b-a8a3-5e946435a552" valueTypeId="b0a71674-70a8-4858-8a48-02c76150a4dd"/>
+    <refType typeId="777f89aa-46ee-45cc-ac9c-909c4bba15f8" valueTypeId="025942ca-8bfe-4952-a8a3-081ded7f4c27"/>
+    <selectionType typeId="4288f8ab-e12b-4f67-acd1-49a5d8763eed" valueTypeId="bd30806f-c9de-41cb-b33d-f7c83dd581df"/>
+    <listType typeId="38504f5f-a0b8-4d35-a500-72ecd715d323" valueTypeId="8a1b6f34-26c5-4bd7-b804-fd160e2cd776"/>
+    <managerType typeId="efc60dd9-d08a-45f4-ac80-fdf808b62173" valueTypeId="a0b6226c-65a6-43eb-93ee-a2ac335394c5"/>
+  </producedTypes>
+  <name>ТН_Корзины</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

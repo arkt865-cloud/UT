@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0ff9b5eb-2583-4437-809c-4d948c8a0b58" extendedConfigurationObject="483ff222-9808-43e2-8f8e-badd2137c299">
+  <name>ГруппыАнализа</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SubsystemExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <content>Extended</content>
+  </extension>
+  <content>Catalog.ТН_ГруппыАнализа</content>
+  <content>Catalog.ТН_СвойстваГруппАнализа</content>
+  <parentSubsystem>Subsystem.ТН_УправлениеАссортиментом</parentSubsystem>
+</mdclass:Subsystem>

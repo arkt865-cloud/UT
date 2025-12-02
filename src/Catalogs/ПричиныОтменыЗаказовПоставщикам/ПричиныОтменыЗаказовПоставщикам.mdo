@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="202bc843-c0e3-4760-b46b-8de11a03135f" extendedConfigurationObject="f80ad83e-fdd7-4c6f-8276-cf276c393e34">
+  <producedTypes>
+    <objectType typeId="a255c2da-f856-48cd-93f3-ffa51fdb3161" valueTypeId="6ff64c56-7be8-407f-b242-d2380179fd45"/>
+    <refType typeId="8d6f6926-45d8-48af-b196-18bdedde7d71" valueTypeId="d7b67c0c-7b10-482d-87cb-e9c090e3bfbc"/>
+    <selectionType typeId="449d15a2-8d1f-42f4-b544-a303e983e1ef" valueTypeId="30a85c2c-26a9-4d34-8c6b-4189676ef415"/>
+    <listType typeId="c04fe2be-b38d-4ce5-a417-548f4e74650f" valueTypeId="935fb349-474c-49b5-b78d-585ccc6ed496"/>
+    <managerType typeId="3754e53c-aace-4f07-a924-fdbffb9ff652" valueTypeId="f56137bd-984a-44fe-bad2-69ba847fc3bd"/>
+  </producedTypes>
+  <name>ПричиныОтменыЗаказовПоставщикам</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="44ab4287-dce8-4fd6-b630-271d2746daf1" extendedConfigurationObject="dd00de8b-c5c7-4ca0-b5f0-28038fc884f7">
+  <producedTypes>
+    <objectType typeId="e1a7f1c4-d63d-452f-a13f-ca6963d833ba" valueTypeId="16e7c491-7860-46df-b1d3-11dbcd6c712e"/>
+    <managerType typeId="e8ef4062-fa16-4cf7-86ba-5230656a7872" valueTypeId="0c1e0244-f0d3-4d78-bacb-cac850fe2b8e"/>
+  </producedTypes>
+  <name>ПечатьЭтикетокИЦенников2_5</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="b9eb8d90-12f8-4d94-acf8-43f9d480fd4d">
+    <name>ТН_РежимРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Режим работы</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <format>Extended</format>
+      <editFormat>Extended</editFormat>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <format>
+      <key>ru</key>
+      <value>БЛ='По старому механизму'; БИ='По новому механизму'</value>
+    </format>
+    <editFormat>
+      <key>ru</key>
+      <value>БЛ='По старому механизму'; БИ='По новому механизму'</value>
+    </editFormat>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="f1e1eb7a-db54-4495-ac90-a0ac87e8bc56">
+    <name>ТН_Переоценка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Переоценка</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <choiceForm>Extended</choiceForm>
+    </extension>
+    <type>
+      <types>ValueList</types>
+      <types>DocumentRef.ТН_ПереоценкаТоваров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="2fa16cab-d1e1-4371-a23d-2a22b40f2fde" extendedConfigurationObject="5e9b1b70-d8ab-4da6-943f-4aa03fa3cd62">
+    <producedTypes>
+      <objectType typeId="ef7bea8e-62e1-47ef-b4d0-8e610c752f4e" valueTypeId="778d8634-1582-4781-aa43-670b93826174"/>
+      <rowType typeId="8f78edc2-ef71-445f-981e-9beb19593fc5" valueTypeId="795b6b52-aaee-48bd-b3c9-18c8e335ddc9"/>
+    </producedTypes>
+    <name>Товары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </tabularSections>
+  <tabularSections uuid="7807f5f0-eff9-46c0-b940-060826bb36c3">
+    <producedTypes>
+      <objectType typeId="c5504f7b-ec61-419f-9eda-7d79cacc5ff1" valueTypeId="b5ea6c74-ddc8-4dc5-918b-7003456c61f0"/>
+      <rowType typeId="09196022-e8e1-49fb-b286-6137a7d36130" valueTypeId="a162e564-0d43-4ed3-93c2-c95937f1eb69"/>
+    </producedTypes>
+    <name>ТН_ИсходныеДанные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Исходные данные</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+    <attributes uuid="a48e229d-138f-46ee-ab3f-6ddc71258ed2">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="69e94dc0-4429-46bf-9805-51b97b4929fd">
+      <name>Характеристика</name>
+      <synonym>
+        <key>ru</key>
+        <value>Характеристика</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>CatalogRef.ХарактеристикиНоменклатуры</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="6f434192-e5ae-4b3f-afdc-433867bf74eb">
+      <name>Серия</name>
+      <synonym>
+        <key>ru</key>
+        <value>Серия</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>CatalogRef.СерииНоменклатуры</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="c8b755f8-8f23-4173-8d21-d6f826caae36">
+      <name>Упаковка</name>
+      <synonym>
+        <key>ru</key>
+        <value>Упаковка</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>CatalogRef.УпаковкиЕдиницыИзмерения</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="1e7231c9-6c55-4cdd-8b83-15f3597215c6">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="90d7c8b9-1b2a-47c8-b777-7b6c7d921cd3">
+      <name>Штрихкод</name>
+      <synonym>
+        <key>ru</key>
+        <value>Штрихкод</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>200</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="6fcf94ef-5d02-45fa-b52c-7300a33dfe63">
+      <name>Цена</name>
+      <synonym>
+        <key>ru</key>
+        <value>Цена</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>DefinedType.Цена</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="9713a931-b712-4908-8468-f9f7f7e516df">
+      <name>ЦенаПоКарте</name>
+      <synonym>
+        <key>ru</key>
+        <value>Цена по карте</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>DefinedType.Цена</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="5f1d44a8-4e83-426a-8e34-9f6f0efdcb2e">
+      <name>ТипЦенника</name>
+      <synonym>
+        <key>ru</key>
+        <value>Тип ценника</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>EnumRef.ТН_ТипыЦенников</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="5e450e46-155a-4fff-bc4d-2c1c867843b2">
+      <name>ЦветЦенника</name>
+      <synonym>
+        <key>ru</key>
+        <value>Цвет ценника</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>EnumRef.ТН_ЦветаЦенников</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="34bb59d0-fa5e-4fad-8085-74c2a7a1ec9e">
+      <name>ТекстДляЦенника</name>
+      <synonym>
+        <key>ru</key>
+        <value>Текст для ценника</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>255</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:StringValue">
+        <value></value>
+      </fillValue>
+    </attributes>
+    <attributes uuid="54e64b99-6a81-49cb-9b23-046feb456e12">
+      <name>ШаблонЦенника</name>
+      <synonym>
+        <key>ru</key>
+        <value>Шаблон ценника</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>CatalogRef.ШаблоныЭтикетокИЦенников</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="b4c69217-5121-4081-96c6-86b5c6eee29f">
+      <name>ГруппаУчета</name>
+      <synonym>
+        <key>ru</key>
+        <value>Группа учета</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>CatalogRef.ТН_Корзины</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="33e18fd5-096e-4ab6-8974-2de80be5a5c5">
+      <name>ЗначениеМеткиВМТ_KVI</name>
+      <synonym>
+        <key>ru</key>
+        <value>Значение метки ВМТ KVI</value>
+      </synonym>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <synonym>Extended</synonym>
+        <choiceForm>Extended</choiceForm>
+      </extension>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+  <forms uuid="b6e2fbd5-6605-49f8-9ebb-f224959ad20f" extendedConfigurationObject="53de4f5b-7532-409d-af7a-c4d8a87e98a6">
+    <name>ФормаТовары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <templates uuid="6b1b52d2-695d-4a16-8ce2-a7568ff350c3" extendedConfigurationObject="6283b8ca-e2fb-4a38-ad6a-bb96624e9d27">
+    <name>ПоляШаблонаПечатьТовары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="9b9f219d-cbc3-4bbd-9d9b-3b7ebf07007e" extendedConfigurationObject="d96ae945-3970-48c8-ae4a-944ef75929e5">
+    <name>ПоляШаблонаТовары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="1d393e5e-d295-4af3-b297-1e2e0a572a50">
+    <name>ТН_ПоляШаблонаПечатиТоваровНовыйМеханизм</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поля шаблона печати товаров новый механизм</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="7064108c-2570-4982-8263-a91909bd39f9">
+    <name>ТН_ПоляШаблонаТовары_НовыйМеханизм</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поля шаблона товары новый механизм</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+  <templates uuid="cf2ada22-e235-4b52-af8c-2161f663c6eb">
+    <name>ТН_ПоляШаблонаБДТовары</name>
+    <synonym>
+      <key>ru</key>
+      <value>(ТН) Поля Шаблона БД Товары</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:DataProcessor>

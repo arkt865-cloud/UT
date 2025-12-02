@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="890052e3-f1f1-4b09-9cba-3da398febb63">
+  <name>ла_ДобавлениеИзменение_ТН_ПричиныПорчи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление изменение справочника Причины порчи</value>
+  </synonym>
+</mdclass:Role>

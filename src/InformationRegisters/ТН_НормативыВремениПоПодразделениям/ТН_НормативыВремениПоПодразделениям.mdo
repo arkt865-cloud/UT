@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="001c5417-4fc4-4dd5-be4f-4f6c5b584b63" extendedConfigurationObject="b1fe0de4-80c9-41e9-8540-3f3fbab3a9ad">
+  <producedTypes>
+    <selectionType typeId="f815066e-f9c1-45b2-8f56-226bd798c7fd" valueTypeId="eda5c021-6134-4a86-a00c-49e7da2a9e13"/>
+    <listType typeId="9e195efc-c45b-4530-9a18-ca0f93e04128" valueTypeId="42dc3ab3-84ae-4871-8a0b-0b9f5b092be5"/>
+    <managerType typeId="18cc6572-985c-416b-91d6-bcba4e0e3b50" valueTypeId="56b57da8-f029-4f73-83cc-049b73ec1985"/>
+    <recordSetType typeId="781dec86-1d2e-4ed1-86be-3d4429c43ead" valueTypeId="8a913e1e-ce97-4119-8c7d-f4f7f82388ca"/>
+    <recordKeyType typeId="81d67dd6-485f-4b60-88e5-3d39199c8b86" valueTypeId="75701668-45d0-4b14-bc2f-9aecaf61c73b"/>
+    <recordType typeId="2ea84215-c55c-4bc2-ada7-efb882b4a35e" valueTypeId="784a85fe-24fe-4cc9-aeb1-df85162c0cc3"/>
+    <recordManagerType typeId="76e6efa5-9558-4992-8cb6-9d3fc0f39898" valueTypeId="359f5588-50dc-4793-8174-0dc23d57a0b1"/>
+  </producedTypes>
+  <name>ТН_НормативыВремениПоПодразделениям</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <resources uuid="91c6a26b-840f-4621-87c2-470acadfd32d" extendedConfigurationObject="b25a8a66-f7fa-4647-a501-743f8e17f266">
+    <name>ВремяПоставкиОт</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="95689e8e-c6b0-4930-a3b1-b24d2cfc20b0" extendedConfigurationObject="93e34504-97a4-4c73-8155-614ff869b5c6">
+    <name>ВремяПоставкиДо</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="7ce682a0-126b-461d-a373-7d23444696a6" extendedConfigurationObject="70cc269e-9b41-48e7-9880-5f84c36d3625">
+    <name>КоличествоШтатныхЕдиниц</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="efc38530-c299-4818-9e82-b8c1b14420a2" extendedConfigurationObject="d844ab6f-8397-4445-8c5b-bf9926b56a49">
+    <name>Магазин</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СтруктураПредприятия</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

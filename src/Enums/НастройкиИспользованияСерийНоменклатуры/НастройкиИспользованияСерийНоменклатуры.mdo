@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="4d3755ca-ca6e-4140-8b43-33b4a6fda1b5" extendedConfigurationObject="6acd3aa2-61e9-49e7-be2a-40e6ad0e4ef4">
+  <producedTypes>
+    <refType typeId="7969453f-1878-457e-b396-7fc4db4e0276" valueTypeId="81593085-c782-4055-9f49-706aa6b297e9"/>
+    <listType typeId="257da93c-89f5-42f7-94dc-35e809c91df1" valueTypeId="487cffde-8a55-4d45-8b00-d3d08af42535"/>
+    <managerType typeId="137331e2-1ecc-4b46-b5b1-d1d1b7b686c5" valueTypeId="d31ddfbb-c50d-4d40-ac54-b0f67767d7a9"/>
+  </producedTypes>
+  <name>НастройкиИспользованияСерийНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="bceaf16b-b4e2-473e-b6c2-dff0f6b64d09" extendedConfigurationObject="298969c8-8fe6-4d10-a0a3-2efc243e4439">
+    <name>ПартияТоваров</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="3bae30c7-bcfe-4237-a807-261072e71c7e" extendedConfigurationObject="b652662e-74f7-49e5-a093-a623c1c276ad">
+    <name>ЭкземплярТовара</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f8c85a31-f3de-4482-b3fa-ee93e9e52aa0">
+  <name>ла_ПометкаУдаленияСУД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ла пометка удаления СУД</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ТН_ПриказНаСменуСтатуса</types>
+    <types>DocumentObject.ТН_ПриказНаВводМП</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.РаботаСФайлами.ла_УстановитьПометкуУдаленияСУД</handler>
+</mdclass:EventSubscription>

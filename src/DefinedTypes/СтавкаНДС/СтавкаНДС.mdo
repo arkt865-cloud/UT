@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d6bc66a7-71ba-4e66-b071-7cc68d311693" extendedConfigurationObject="565eacf4-a52b-461f-af22-4ec511480db9">
+  <producedTypes>
+    <containerType typeId="15976966-ebaf-4650-920a-1a1e0c91cf11" valueTypeId="f9dee44d-094b-46b8-89a8-d72848781c09"/>
+  </producedTypes>
+  <name>СтавкаНДС</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DefinedTypeExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension/>
+  </extension>
+</mdclass:DefinedType>

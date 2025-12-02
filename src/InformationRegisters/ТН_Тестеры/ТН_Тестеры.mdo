@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="25c681fa-ea90-4f17-8926-9c8efb1c2b22" extendedConfigurationObject="1043e105-bf8f-4d40-bfd8-1a0604a3ee97">
+  <producedTypes>
+    <selectionType typeId="ed2a0d8a-7557-4af5-bd07-99e6b39e6963" valueTypeId="7baf10c3-fe45-4b33-b57d-a77bba69030c"/>
+    <listType typeId="89f84f72-f9db-4c29-91d0-e0fb3392cdbb" valueTypeId="b4626c60-1243-41c5-a0d3-367861949d90"/>
+    <managerType typeId="06d74d92-ae2e-4e05-950f-5c5594a40fb0" valueTypeId="be7680a0-38f2-4394-9e12-e151d9a8d09b"/>
+    <recordSetType typeId="2fe62334-1346-41c9-9ff6-20e36fe166f9" valueTypeId="ed9d7dfc-8904-4c62-acc7-4d2747257a80"/>
+    <recordKeyType typeId="32936e10-bf41-4f22-a6c7-fc7ed3183424" valueTypeId="c838192e-2b02-4e67-877c-48ee9dcad3d9"/>
+    <recordType typeId="8a0cb544-f831-4dd7-bf97-43527a87f9de" valueTypeId="113b1c42-8251-4519-9cf6-7de47c22818d"/>
+    <recordManagerType typeId="9e485e6a-ac73-4337-a594-5f5b30a606a9" valueTypeId="3c4c6b28-eeb8-4cd7-bf55-d0d55d3fa270"/>
+  </producedTypes>
+  <name>ТН_Тестеры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <dimensions uuid="92b948b9-cd2e-4483-9768-f62d8ab76726" extendedConfigurationObject="ff02e30b-3322-4352-bcd3-0055db963c12">
+    <name>Номенклатура</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Номенклатура</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="1cec00c0-8eab-414f-9d26-438c74088daf" extendedConfigurationObject="b75707a6-b773-4fc1-b4e0-eebd64a7d1c0">
+    <name>Тестер</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Номенклатура</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

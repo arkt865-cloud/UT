@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="fe820059-ce17-4562-a92d-8207e1eba0aa" extendedConfigurationObject="3c2681ec-fe36-49f7-90ec-94bab7a48ed7">
+  <producedTypes>
+    <objectType typeId="6334c2d2-41e3-4455-becc-3cbad1add9bd" valueTypeId="d9033c37-3370-4f61-88a2-a14d9dcb4440"/>
+    <managerType typeId="82b9e7e3-4906-45a0-a0b8-6fcdfe7539aa" valueTypeId="455b5396-6e89-4595-b1c6-5d33242d09bb"/>
+  </producedTypes>
+  <name>ТН_УправлениеАссортиментымиМатрицами</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <defaultForm>Extended</defaultForm>
+  </extension>
+  <defaultForm>DataProcessor.ТН_УправлениеАссортиментымиМатрицами.Form.ТН_Форма</defaultForm>
+  <forms uuid="d94dcfaa-6d57-478d-a956-f5afde449442">
+    <name>ТН_Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="28b6b525-390d-444c-a201-3c8dfe8f8f87">
+    <name>ТН_ФормаДобавленияФормата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма добавления формата</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

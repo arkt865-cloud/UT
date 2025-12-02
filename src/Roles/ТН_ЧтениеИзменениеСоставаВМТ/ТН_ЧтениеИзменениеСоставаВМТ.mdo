@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f91e139b-df01-44c5-9ae8-b6e848848b21">
+  <name>ТН_ЧтениеИзменениеСоставаВМТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение и изменение данных по составу ВМТ</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1cb64efd-ea39-4e58-a356-4bb0d10bd0ae" extendedConfigurationObject="3eac2839-e2a0-41a2-a196-a036463bad92">
+  <producedTypes>
+    <selectionType typeId="92b4bc07-6aa6-4cdd-bd6b-572e1abb9359" valueTypeId="88792b46-4e72-440b-848b-5fd33f19f5e1"/>
+    <listType typeId="76c63486-6ade-4de9-bd64-8f824f6e4dbf" valueTypeId="fd0458f6-6a3f-4374-8d05-46330fc2a8d3"/>
+    <managerType typeId="425fc912-086e-4daf-ace9-1ec68ae0016c" valueTypeId="4794ee2f-67b6-4b89-ab4c-d3cfa2faaaa2"/>
+    <recordSetType typeId="bd79f402-0e2b-4d8f-9e03-6f3c22f748b4" valueTypeId="4b1b20d5-7f5b-4409-925b-5ea85249cd03"/>
+    <recordKeyType typeId="3893e8b6-c170-42b9-bc18-68ccd7e12980" valueTypeId="840e98bc-828f-403f-b728-d5b33d0e8746"/>
+    <recordType typeId="e67c5236-32b5-4322-9458-b9a36790902c" valueTypeId="86996072-58b1-4317-89de-cfb3c01f59f4"/>
+    <recordManagerType typeId="0fdbc5cf-0139-46f2-9003-1d873bd8cdac" valueTypeId="c9024f7d-5a8b-4f42-9d12-a7d4abb45d82"/>
+  </producedTypes>
+  <name>ТН_НастройкаМежфирменныеПродажи</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+    <defaultRecordForm>Extended</defaultRecordForm>
+    <defaultListForm>Extended</defaultListForm>
+  </extension>
+  <defaultRecordForm>InformationRegister.ТН_НастройкаМежфирменныеПродажи.Form.ТН_ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.ТН_НастройкаМежфирменныеПродажи.Form.ТН_ФормаСписка</defaultListForm>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <resources uuid="6bf3862b-162e-41bd-bdb5-85a060f0c8cf" extendedConfigurationObject="ebd80876-38c9-4bf2-8af6-b58c468cbc7e">
+    <name>ДоговорПередачи</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ДоговорыКонтрагентов</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="f6357d51-1740-4578-9d5d-318530b01fe7" extendedConfigurationObject="d928c91f-bc93-4f6a-9ca3-21d069f8adee">
+    <name>Комиссионер</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Контрагенты</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="55feb830-0416-433b-95c0-62a306d6c6c3" extendedConfigurationObject="7374b0d4-5b5b-40e3-8e24-87632ce6ee36">
+    <name>ДоговорПоступления</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ДоговорыКонтрагентов</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="26ed4eba-3922-443a-94cb-75c46b474f81" extendedConfigurationObject="a61bfe13-81fc-4d77-b951-1ef2ee9c8ff9">
+    <name>Поставщик</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Контрагенты</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="2c6404fe-d604-4f0c-8f44-8e232f68debe" extendedConfigurationObject="bde1860a-b504-41ae-bd83-3b37a17e2575">
+    <name>СоглашениеСКлиентом</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СоглашенияСКлиентами</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="f87cd82a-13fd-4f4d-9cc1-795745552350" extendedConfigurationObject="4f0fcafa-5e74-4f8a-b2af-31cfff12b667">
+    <name>СоглашениеСПоставщиком</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СоглашенияСПоставщиками</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="4cc41e36-2def-4473-88da-907ce0b3c963" extendedConfigurationObject="098a7297-cdce-4b44-8f7e-74db1cd3ebcc">
+    <name>ОрганизацияОтправитель</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Организации</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="dfb8f6cd-12ac-499b-bbe1-1458bf4c07bb" extendedConfigurationObject="114fa3ea-3d48-41c2-8346-5d8027e4fea8">
+    <name>ОрганизацияПолучатель</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Организации</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="c1e27a5f-2783-4df3-bcd8-ad0d25ed80be" extendedConfigurationObject="fd53688d-457b-48c9-8667-85ec85a1115f">
+    <name>ТН_ВидПеремещения</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ТН_ВидыПеремещений</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <forms uuid="2ab1c7b5-61b0-4df8-9345-b1e45f41e6ec">
+    <name>ТН_ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>ТН_Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="0bce3041-29dd-42cb-9eb2-e6fb1fe55a93">
+    <name>ТН_ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>ТН_Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

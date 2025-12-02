@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="39f57568-ab70-45cd-a951-4c49df8ce038">
+  <name>ТН_ПодпискаНаСобытиеПриЗаписи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подписка на событие при записи</value>
+  </synonym>
+  <source>
+    <types>CatalogObject.ТН_ГруппыАнализа</types>
+    <types>CatalogObject.ТН_Категории</types>
+    <types>CatalogObject.Номенклатура</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.ТН_ОбработкаЗаписиСправочниковНаСервере.ПриЗаписиОбъектаСпраовчника</handler>
+</mdclass:EventSubscription>

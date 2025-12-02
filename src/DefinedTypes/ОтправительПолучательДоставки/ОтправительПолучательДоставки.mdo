@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f1ea1ece-926c-4f12-a7b0-e5a9f65b0ee4" extendedConfigurationObject="8b9cd497-c28e-46bb-863c-476b499bf906">
+  <producedTypes>
+    <containerType typeId="08b8b26b-e002-47e9-ab04-ec5e85d2c732" valueTypeId="f4e4fbcd-ad1c-4a16-b445-301bdb08f35e"/>
+  </producedTypes>
+  <name>ОтправительПолучательДоставки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DefinedTypeExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension/>
+  </extension>
+</mdclass:DefinedType>

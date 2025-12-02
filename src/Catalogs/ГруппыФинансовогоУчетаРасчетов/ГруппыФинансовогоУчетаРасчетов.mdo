@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9de8e970-6af2-4f64-9094-cc429ea6fcd8" extendedConfigurationObject="d37639c3-3483-4b4b-9d6a-6afffe0adb66">
+  <producedTypes>
+    <objectType typeId="d6c66f2b-a623-4f60-966c-0d8e7577b8be" valueTypeId="0d511a41-0ed5-4b65-8180-28720b8ae851"/>
+    <refType typeId="eafe5f19-884a-4f5d-9137-d092cb4a2900" valueTypeId="64aeb1e0-f7c5-4f07-af33-faab6e071e05"/>
+    <selectionType typeId="7ce8178f-4be0-4550-bc4f-c12b0de8e6c3" valueTypeId="a343e276-ed38-426b-b7e2-d8f48c49a459"/>
+    <listType typeId="13375fe5-b123-4ada-85d2-2c5f082ec92f" valueTypeId="c64c19d5-6353-4f84-95fe-a5446277d677"/>
+    <managerType typeId="51f170d6-64b4-4d7c-a262-c3914a0a7141" valueTypeId="7e983630-68aa-4626-a467-c7450792c267"/>
+  </producedTypes>
+  <name>ГруппыФинансовогоУчетаРасчетов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

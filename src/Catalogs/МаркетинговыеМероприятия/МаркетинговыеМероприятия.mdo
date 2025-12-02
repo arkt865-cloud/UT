@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b4d23b78-f8ec-465a-94b0-b9170b061ee8" extendedConfigurationObject="55f7f403-a6eb-48ff-915f-5a94eef9a832">
+  <producedTypes>
+    <objectType typeId="36aa6804-a2a6-4590-85e6-d1326acd8e1f" valueTypeId="9f710a73-55fe-4d70-98bc-ffb4e499fada"/>
+    <refType typeId="91411dc8-44bb-41a8-a986-e730feac504b" valueTypeId="67efe91b-98b9-4e3f-b941-0f8760a958ce"/>
+    <selectionType typeId="1fab8478-de6c-4665-bef8-5f03d1e5fd32" valueTypeId="0c33e953-45df-42f9-ba93-0e68a86a76a6"/>
+    <listType typeId="b484d424-018f-4de3-a6b7-7f9f311b97fd" valueTypeId="12966a79-3ae3-482c-97fd-cdb7c6963122"/>
+    <managerType typeId="7bcc73f6-1d81-41b3-8493-86744a69db67" valueTypeId="9d011d89-8337-440e-bfb5-35fa1100b51e"/>
+  </producedTypes>
+  <name>МаркетинговыеМероприятия</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

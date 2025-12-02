@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c7eff845-0dcf-47f7-96f8-c47713d2b9d4" extendedConfigurationObject="36a54f22-0929-4b08-aba4-4863a3046220">
+  <producedTypes>
+    <objectType typeId="17167f4d-6d5d-4916-9a3b-aa0003f1b7cd" valueTypeId="95605955-fc02-4026-b9c8-5fca18119328"/>
+    <refType typeId="0757d11e-e772-4564-a7fa-79d36d42fe3d" valueTypeId="0b1b9add-d479-4268-bbde-270731ad479a"/>
+    <selectionType typeId="b9557488-13bf-429d-825d-000658b14bc4" valueTypeId="1d95fa71-160a-45b4-9e83-608f2506c35a"/>
+    <listType typeId="fa04bf2c-2a14-4237-b53e-586a75fc18a8" valueTypeId="5ec23d5a-b5ae-4d94-8027-c37b1b3afb8f"/>
+    <managerType typeId="291916ff-ad43-4612-b8ab-b9e51551308d" valueTypeId="7ad536ca-6aab-4ea5-bce8-2ca567f08e40"/>
+  </producedTypes>
+  <name>ДоговорыЭквайринга</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

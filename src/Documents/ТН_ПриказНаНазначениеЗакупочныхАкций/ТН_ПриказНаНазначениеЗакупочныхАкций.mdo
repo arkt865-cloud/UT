@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="cdca8207-cd20-4bd8-ac4a-0837137fb226" extendedConfigurationObject="ac1215c2-1243-4902-a800-8f40394c8584">
+  <producedTypes>
+    <objectType typeId="610f4a4c-c0b1-44bf-9f5c-4d619b8d7750" valueTypeId="a63e6d7c-083e-4fc3-a6a6-deb8d9117017"/>
+    <refType typeId="b27dbeeb-57fd-4b3b-bbc0-61ec23b81bb4" valueTypeId="9e62ff59-1bcd-4be4-8654-3152b521b0b8"/>
+    <selectionType typeId="52dbbfe6-9343-4899-bc57-a4d0c895f333" valueTypeId="73e0bb06-a6c6-4630-9bdf-58ee12909d2c"/>
+    <listType typeId="b240f8b5-debb-4d3e-a5b7-861c3d206295" valueTypeId="342d3272-3eee-4a4e-bb61-ecf256108537"/>
+    <managerType typeId="29288e00-9e2f-4ffa-a68c-7ad539693113" valueTypeId="4b7961b3-f0e6-4ca6-adc1-17925ed81005"/>
+  </producedTypes>
+  <name>ТН_ПриказНаНазначениеЗакупочныхАкций</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

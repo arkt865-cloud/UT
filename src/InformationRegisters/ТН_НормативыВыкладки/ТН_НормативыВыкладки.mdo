@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="794c30cd-96e0-43b2-8e95-a692822ed1a9" extendedConfigurationObject="3572ec6d-2307-46e0-b54e-7b95e5251104">
+  <producedTypes>
+    <selectionType typeId="9f4eeb85-3ef2-4ed8-bfbf-b11781ac7f2e" valueTypeId="580e52db-1582-4bcc-9231-91cf719fbee5"/>
+    <listType typeId="d0b53b39-3e7d-4a21-9d7b-299818e7e0df" valueTypeId="e2e6fb56-1407-4019-a51b-f10399401ff8"/>
+    <managerType typeId="7107c2b4-9518-4dad-909f-a1e10b6d7604" valueTypeId="a1fc36fe-3620-44c7-9173-f576e6e56470"/>
+    <recordSetType typeId="63a6e741-45a9-4164-9815-46539c08f8e7" valueTypeId="63a51170-ed3c-4c29-b371-ff1a44b748c3"/>
+    <recordKeyType typeId="5aae971d-e9cc-409c-8a33-039928370fa3" valueTypeId="2de8e06e-4ed6-454c-89da-84fd81bb633d"/>
+    <recordType typeId="2b47d46e-4766-48c8-8631-6a6e35376d83" valueTypeId="715ebfc4-387a-481a-98b5-c305d7e41e66"/>
+    <recordManagerType typeId="47018101-be51-4d8e-810f-2e902f04d040" valueTypeId="effab215-e6fe-45b7-814d-31b782cb3100"/>
+  </producedTypes>
+  <name>ТН_НормативыВыкладки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <resources uuid="594e239c-ac83-43bd-bff6-4b54970df34f" extendedConfigurationObject="a8b24640-ae86-45cf-a248-90daa82c8256">
+    <name>НормативВремениМеньше1000</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="aca9d993-b3f0-4ea4-a1be-25b3d8c01d61" extendedConfigurationObject="e93bf57e-fe49-44ae-a8f1-774be8489f69">
+    <name>НормативВремениМеньше2000</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="7778586d-a37e-45e3-96b2-a253e4e3e414" extendedConfigurationObject="fe33c0b6-49bf-4386-a1be-1b7c90e6a8df">
+    <name>НормативВремениМеньше3000</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="837a7e8e-2d3c-4498-814a-c68a58923765" extendedConfigurationObject="a20720d9-883f-45d8-a6af-ef5e95f72d35">
+    <name>НормативВремениМеньше3001</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Time</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="00ef20bf-4e5c-489a-8621-e9d9f3659317" extendedConfigurationObject="7b537caa-f463-495e-ac97-14f52b7ab36c">
+    <name>КоличествоШтатныхЕдиницОт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество штатных единиц от</value>
+    </synonym>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <synonym>Extended</synonym>
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="d9d51312-869a-4934-a7bc-d163f163b62a" extendedConfigurationObject="a754cc05-0418-4807-9a3b-b36a9afa0ef1">
+    <name>КоличествоШтатныхЕдиницДо</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

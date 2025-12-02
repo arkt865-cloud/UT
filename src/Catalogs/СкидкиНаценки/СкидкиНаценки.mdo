@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="351c615e-9840-49b7-9ebd-990c03d90e2e" extendedConfigurationObject="25600f00-5a0f-4302-95ea-d20a98b8212d">
+  <producedTypes>
+    <objectType typeId="496dc03c-45a5-4a79-a796-af8b5bb788b3" valueTypeId="00e7ce32-7874-468b-955f-61fc8d8689a7"/>
+    <refType typeId="41d51174-6b85-4b8b-aeb0-692e185a27ac" valueTypeId="988b20aa-4882-4d3a-b77c-cabf4fce5099"/>
+    <selectionType typeId="32b33819-4855-4d29-88fc-07c6bd632ce5" valueTypeId="5c5be266-f41c-4f13-b257-1139a268b402"/>
+    <listType typeId="aa6c7060-5120-4569-8e19-de706bb1beb6" valueTypeId="0a9a43cc-2516-40e2-ba47-fcba7c7c2161"/>
+    <managerType typeId="57e566d2-8fa1-4ce3-af6d-6c0efe911c79" valueTypeId="68067dcd-0b2c-4712-a5d8-c03940b6970d"/>
+  </producedTypes>
+  <name>СкидкиНаценки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="af02524c-ebd9-420a-9fb3-f662c411ce6c" extendedConfigurationObject="34ba6fb8-4394-480e-84ba-c5f14d6e2ec9">
+    <name>ТН_ДокументОснование</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DocumentRef.УстановкаЦенНоменклатуры</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="84051b35-711b-4118-acd7-83d4e582f01a" extendedConfigurationObject="6b4ba499-1981-4f98-8f6e-d1371d3b39b8">
+    <name>СпособПредоставления</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>AnyRef</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="96972e4b-3f7d-4cf4-a38a-34ccd4ffcf69" extendedConfigurationObject="c5b88ed1-13ba-4dba-8224-c522cbcd1676">
+    <name>ВидЦены</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ВидыЦен</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="48e8cbc0-5726-48de-a1bc-ab555f6ce501" extendedConfigurationObject="8fc52cbd-c9cb-4288-a66d-1f50ebf6dc37">
+    <name>Управляемая</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="f473f507-0c19-4203-afae-1ba0a738b1f6" extendedConfigurationObject="04452e13-a780-4ef4-8d0b-a9eb1266acc6">
+    <name>СпособПримененияСкидки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.СпособыПримененияСкидокНаценок</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="de24f78a-31b5-4641-8aa4-0ecaf5b0e01c" extendedConfigurationObject="9fa5525c-a92a-4bcb-9e90-f4c062cb6e29">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

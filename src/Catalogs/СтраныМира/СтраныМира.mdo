@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c4ccb4de-ad2b-464a-9548-c88b9bfc86fb" extendedConfigurationObject="794f5fb5-3b8f-4f45-9250-7a3b9d1db383">
+  <producedTypes>
+    <objectType typeId="e82e3b11-f459-4edc-b08b-5b2ee327e46d" valueTypeId="4479265d-6ba2-45f6-bd0f-34a9022ac4c9"/>
+    <refType typeId="e0767b3e-76c5-440e-85cd-4215c483feb1" valueTypeId="34e84450-0341-46e1-b452-b5b7c0ba5f13"/>
+    <selectionType typeId="be8fec17-c7bc-42e0-8220-8aa1d3bc539c" valueTypeId="98c5dabf-46bc-48e9-9904-75e0fc4a253d"/>
+    <listType typeId="a322a753-065e-4a5f-a2cd-737ed98501b2" valueTypeId="e7ad8754-5e22-47ef-9fde-c3226d7a0c72"/>
+    <managerType typeId="7f18fd22-c293-41ad-875d-b53cdcaecfff" valueTypeId="fa1d57c5-7c04-4a4f-bf96-7a3bf0c3f40a"/>
+  </producedTypes>
+  <name>СтраныМира</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

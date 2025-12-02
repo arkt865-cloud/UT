@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f7abaa0b-005e-4f91-94c3-e975497327f5" extendedConfigurationObject="5b423a4c-a0c8-4bc8-bb01-9e33da861e37">
+  <producedTypes>
+    <selectionType typeId="39def0ea-c1c2-4366-8deb-f31da4949ffd" valueTypeId="24545ce8-d177-436f-889a-b0027bae166e"/>
+    <listType typeId="b40233ef-29e6-4337-a035-b880086a9ff7" valueTypeId="751ab49b-de97-45d6-b72f-f63774c94e23"/>
+    <managerType typeId="e9a5c74a-2dc0-40c1-9c37-53aab3de7884" valueTypeId="bca84ca6-a476-419d-aa92-c94c19e8b456"/>
+    <recordSetType typeId="eb96dec7-6883-42ff-b964-4c8dc8177f47" valueTypeId="43650d89-2cf5-46fe-9775-d7bb6f2ac7f6"/>
+    <recordKeyType typeId="cb32da06-4f6d-4655-b3d9-2826bd4eb6f5" valueTypeId="10361491-81e2-44db-8c5b-4cebb38c9e46"/>
+    <recordType typeId="3276a693-db38-469a-802f-07bbff99f92e" valueTypeId="31459ca6-fb58-45a1-8900-d1430b67356f"/>
+    <recordManagerType typeId="e3b04c84-0c72-468e-b417-255d39c0d5fa" valueTypeId="d0ffb9a7-a246-4c6b-8901-ff7b072b137a"/>
+  </producedTypes>
+  <name>НастройкиУчетаМаркируемойПродукцииИСМП</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:InformationRegister>

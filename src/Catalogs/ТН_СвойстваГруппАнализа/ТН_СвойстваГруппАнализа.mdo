@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ae1938aa-0a53-4286-92f7-1c3cbcba7e44" extendedConfigurationObject="8a987a94-74fe-4920-a3a9-b55d6a83e4ed">
+  <producedTypes>
+    <objectType typeId="8f88ca86-b6ec-4e54-b015-826c598f6a05" valueTypeId="1e391143-a2ce-4a87-8316-de398fa88994"/>
+    <refType typeId="c4d54d83-3c12-4d74-955d-65f7e3ec1d16" valueTypeId="cb942f05-febe-4fe0-bcd6-9768452597ab"/>
+    <selectionType typeId="da71b9f5-534f-441d-bee2-fa8e9641c19a" valueTypeId="1ce9de54-a150-4c21-a5b7-de1763ec9a44"/>
+    <listType typeId="2594af38-c191-498f-8b1a-5408e9a9775b" valueTypeId="085e06a7-3e67-432a-b0af-55d70a9cd24d"/>
+    <managerType typeId="e2c79643-10fc-441f-828c-669807b5e316" valueTypeId="9bef9e07-ef73-49c2-9411-d56f5e501bd9"/>
+  </producedTypes>
+  <name>ТН_СвойстваГруппАнализа</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

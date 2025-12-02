@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="81449f8f-f3de-4cbc-b5c8-b20e7e1cf767" extendedConfigurationObject="19c63914-92ce-4573-9a35-c1ea61e7a23d">
+  <producedTypes>
+    <objectType typeId="933a5a8c-9ec2-472b-a4eb-ad3489c8738d" valueTypeId="c699d63d-b287-4212-8c21-9172f015ee52"/>
+    <refType typeId="00b7de12-016b-4eeb-86ef-0f44ccaf716d" valueTypeId="220cc808-f726-4b30-b4b1-46faa0d42617"/>
+    <selectionType typeId="ea4dca16-91a3-483b-acf2-1aaaa4a7e1a2" valueTypeId="f4b0e697-ef6e-486a-8527-426d3457e7f7"/>
+    <listType typeId="eed658cd-f6d4-47d7-97b0-9611b6a54b68" valueTypeId="20587b10-5c23-44ce-95d2-981e1882b28e"/>
+    <managerType typeId="983e91e3-1f15-459e-8638-9f62ea1c8a9b" valueTypeId="b46ff7ae-3bf3-4b96-82b9-d91d8a706668"/>
+  </producedTypes>
+  <name>ЧекККМВозврат</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <attributes uuid="58175566-2747-4972-b078-aaaf465c5890" extendedConfigurationObject="aec83743-1559-4ce8-8e4f-f390204bdde9">
+    <name>ТН_НомерЧека</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="726cc758-4761-45f0-9da2-cf711a763f11" extendedConfigurationObject="d9023927-205b-4841-a074-f1a8d3e8eafe">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

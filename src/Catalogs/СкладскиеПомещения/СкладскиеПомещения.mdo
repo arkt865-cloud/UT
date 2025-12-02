@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8fcfe96a-809c-4c88-8118-c4c0412b8996" extendedConfigurationObject="d185d3dc-369f-4bdf-962e-8954f89dadce">
+  <producedTypes>
+    <objectType typeId="bef2a58a-affc-4abd-b69e-358a9954b55b" valueTypeId="3767e58f-c377-428e-8993-297567eba7e0"/>
+    <refType typeId="c2b4f368-e633-4919-a223-94555e7a3dca" valueTypeId="225101ce-3ead-41ca-b09c-e64dbbd650c6"/>
+    <selectionType typeId="840fbc26-8513-42ea-b318-7eb4a11d5da0" valueTypeId="6a60eb38-6833-4ac3-9dc2-24bea57131a0"/>
+    <listType typeId="d83fb8f9-8b1d-4b3c-90bc-c24776496e07" valueTypeId="b68aab57-b160-4190-8949-0a38bb7f17ca"/>
+    <managerType typeId="c810adb1-188a-49cb-a7b0-ee807561fb2f" valueTypeId="546172de-d9fe-4c8a-9a5a-4bdcd5c50229"/>
+  </producedTypes>
+  <name>СкладскиеПомещения</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

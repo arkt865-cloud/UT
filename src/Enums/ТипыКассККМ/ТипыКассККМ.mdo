@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f2b1b764-5b62-40e2-a6ef-5f883a2c24c3" extendedConfigurationObject="0b05aed8-fa7c-4007-8440-588c8264cdf3">
+  <producedTypes>
+    <refType typeId="ed5d9ed7-c199-4a1b-9a44-290867089ce1" valueTypeId="e3636e20-dffb-403d-b60f-a8fef6382f19"/>
+    <listType typeId="d96271b4-235e-4067-9217-940ff6c3c67f" valueTypeId="02981076-6596-49d8-84f6-96605af9dff7"/>
+    <managerType typeId="3deaf440-3463-4e7f-9746-9f5835b2f8a7" valueTypeId="d578a7d6-064c-451a-af7d-160531cef279"/>
+  </producedTypes>
+  <name>ТипыКассККМ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="e55c0461-d9d9-45d8-a62d-e4e4ebcc4842" extendedConfigurationObject="cda1af7f-a79b-4660-ba19-734ff8c9744c">
+    <name>АвтономнаяККМ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

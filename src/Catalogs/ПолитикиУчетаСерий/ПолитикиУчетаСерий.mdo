@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ee99534c-fc13-4002-af84-cdad2412d831" extendedConfigurationObject="7eacf257-079b-44c1-9ffb-45e01a080706">
+  <producedTypes>
+    <objectType typeId="489616fb-6c2e-4b1b-bb7e-43377b907619" valueTypeId="d29cf8d8-9380-4336-9b96-cbbe143aa5c1"/>
+    <refType typeId="13b4a3af-ae35-47ac-a4c4-d3e30135196d" valueTypeId="0a79b305-db46-4a4e-95a8-d8aa243c24b1"/>
+    <selectionType typeId="ab89a35e-6c83-48ab-80de-35744ec415c4" valueTypeId="6fbe54fa-2cc7-4e36-b964-1a7fe8d6d617"/>
+    <listType typeId="38bf1673-066e-4eb0-b640-1e9226231dc3" valueTypeId="7e3302e7-b101-4336-b732-acb845e655ac"/>
+    <managerType typeId="146dff0c-40f8-42bb-8970-54534f6a3e35" valueTypeId="f4be065f-d955-4729-937c-147b338cfecd"/>
+  </producedTypes>
+  <name>ПолитикиУчетаСерий</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="82ce6589-26dd-4bff-9608-296d75b16849" extendedConfigurationObject="820fa8bd-d3f2-49bf-8b38-e77ee6ddc171">
+    <name>УчитыватьОстаткиСерий</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

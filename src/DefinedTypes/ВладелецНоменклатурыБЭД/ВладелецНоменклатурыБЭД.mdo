@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="59c9b3e6-4011-4ee2-a231-b0c883d054df" extendedConfigurationObject="b0d054cd-68af-4d28-a299-47996faa7f2c">
+  <producedTypes>
+    <containerType typeId="5f5f281d-3300-437d-ba06-a3cfac826107" valueTypeId="2388caea-00d3-4d60-92dd-01c87986176d"/>
+  </producedTypes>
+  <name>ВладелецНоменклатурыБЭД</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DefinedTypeExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension/>
+  </extension>
+</mdclass:DefinedType>

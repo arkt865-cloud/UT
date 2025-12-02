@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe823a9d-a69d-42b2-985a-eab91b0bfe5a">
+  <name>ЛА_Чтение_лаСообщенияТСД</name>
+  <synonym>
+    <key>ru</key>
+    <value>(ЛА)Чтение сообщения ТСД</value>
+  </synonym>
+</mdclass:Role>

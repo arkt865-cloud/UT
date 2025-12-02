@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="601b63e1-f9e9-4347-8f97-946d59071bea" extendedConfigurationObject="45fc64e2-aecd-481a-bcbe-307fcba05f97">
+  <producedTypes>
+    <objectType typeId="19dddae9-51e2-4e94-8c85-c7d5e193da75" valueTypeId="3572af29-f67e-4061-a9aa-cd661233551a"/>
+    <refType typeId="7e2d78c6-bd1c-432a-8d5b-a58e89da7076" valueTypeId="f0251ce2-960e-4343-8dc2-0765e20e9b20"/>
+    <selectionType typeId="b1fd0f16-c6ee-40ca-89be-191a63a9e83a" valueTypeId="80c88dee-58f0-46f8-9e5d-b1855d8ad1f8"/>
+    <listType typeId="3c523f7e-b4e7-4ed9-977c-d43963c9275f" valueTypeId="608a345b-b8f5-432f-8e65-a7ffc2565b60"/>
+    <managerType typeId="a20d0678-2af4-4ec8-bb4e-ed77c8de521c" valueTypeId="468fcfdc-ba7e-4e09-88d3-d38e4152ab95"/>
+  </producedTypes>
+  <name>СкладскиеЯчейки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

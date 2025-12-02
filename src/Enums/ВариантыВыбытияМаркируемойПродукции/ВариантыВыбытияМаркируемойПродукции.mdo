@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ef510a4c-68dc-4942-91e1-e1252efbd71a" extendedConfigurationObject="01b157d9-0897-49f2-a89b-c27365c56990">
+  <producedTypes>
+    <refType typeId="eb996fd8-c2c1-4120-a50c-ed699a93e26d" valueTypeId="bc6d6d31-e755-4ad3-a285-b5737c53177f"/>
+    <listType typeId="dbcbe7a0-2d33-4461-87ce-e2949cdec0e2" valueTypeId="1dd54bb5-2551-4cc8-8617-4d3c4f303a7e"/>
+    <managerType typeId="4543d849-9106-4449-8d9a-21b654501712" valueTypeId="d68875b4-e2e1-4fe5-8dd5-777e4c447d50"/>
+  </producedTypes>
+  <name>ВариантыВыбытияМаркируемойПродукции</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="b54272fc-a138-4d5b-be92-98053dc44e63" extendedConfigurationObject="1f9b6892-b743-44eb-80c1-32334ddf8fc5">
+    <name>ИспользованиеПокупателемДляСобственныхНужд</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

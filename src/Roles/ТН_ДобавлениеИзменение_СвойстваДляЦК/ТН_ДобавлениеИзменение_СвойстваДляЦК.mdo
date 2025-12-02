@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a5797fbc-4818-48e8-b1db-d3d9cf3ce87c">
+  <name>ТН_ДобавлениеИзменение_СвойстваДляЦК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Права на добавление/изменение данных справочника Свойства для ЦК</value>
+  </synonym>
+</mdclass:Role>

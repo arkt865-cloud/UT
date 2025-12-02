@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="df9c42b9-42f6-4d81-bf88-088fcebb42df" extendedConfigurationObject="456d2210-afaf-41e0-b77f-cec228d062cf">
+  <producedTypes>
+    <refType typeId="6f726b61-18bc-4cff-be98-8e169fe8921c" valueTypeId="ff3b3552-2b41-4156-b50f-cf2838b02803"/>
+    <listType typeId="ce841fcf-fac2-479a-a83a-b44460de4a60" valueTypeId="f76cd89a-8ed9-492b-a22c-b9eb43a314b1"/>
+    <managerType typeId="b2486df3-a8f4-46ae-af86-f3e2f0011c10" valueTypeId="2d1eaece-83f5-41f6-a954-cd9c23ada5f9"/>
+  </producedTypes>
+  <name>ПричиныПеремаркировкиТоваровИСМП</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

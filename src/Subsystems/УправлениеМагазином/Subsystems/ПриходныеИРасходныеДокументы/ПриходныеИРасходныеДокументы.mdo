@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ac69977c-0a81-444f-b13a-aa9514b08bd5">
+  <name>ПриходныеИРасходныеДокументы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приходные и расходные документы</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>DataProcessor.ЖурналДокументовПродажи</content>
+  <content>CommonCommand.ТН_ДокументыЗакупки</content>
+  <parentSubsystem>Subsystem.УправлениеМагазином</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ab781061-6277-459c-93e8-eb35c7c09de4" extendedConfigurationObject="3758dc73-67cc-49eb-bd5a-ce236427eb9e">
+  <producedTypes>
+    <objectType typeId="705db9bf-f4e1-48c1-bbff-4b7aae58b8d6" valueTypeId="0b24de37-1e67-4dac-bb21-d092c811320b"/>
+    <refType typeId="509d249a-4aac-44aa-8ac5-964be53b4179" valueTypeId="be86a311-1f28-43de-a499-e74d6f7f9073"/>
+    <selectionType typeId="87edb08e-49b5-4572-a7e0-a415f5bf906c" valueTypeId="26e1c63b-581c-4eef-82ae-1208069ce9c2"/>
+    <listType typeId="baf4f9d9-e248-494c-bf1a-9b6d2e531828" valueTypeId="60594039-e842-4920-b8c1-0ba61f9ecaba"/>
+    <managerType typeId="1e5ff5d0-a5a8-432f-bcaf-8890a7c3526c" valueTypeId="124c147a-43ce-4a93-acf6-5aaed780f567"/>
+  </producedTypes>
+  <name>ВидыЗапасов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7e38f39d-ef97-4a63-878f-31aa09c3425d" extendedConfigurationObject="f78e8e72-b662-4774-b0c8-768f502439d6">
+  <producedTypes>
+    <objectType typeId="4eac22bb-48ad-46d0-8ae7-c715eafe19f8" valueTypeId="43a335aa-0804-4750-bdb4-5cb107cf247e"/>
+    <managerType typeId="bff8a3a9-0ef1-49d9-89e5-4a833dc10daf" valueTypeId="72aa9509-a6a4-4d11-8c21-a9640438fc44"/>
+  </producedTypes>
+  <name>ТН_УстановкаТекстовогоПризнака</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <defaultForm>Extended</defaultForm>
+  </extension>
+  <defaultForm>DataProcessor.ТН_УстановкаТекстовогоПризнака.Form.ТН_Форма</defaultForm>
+  <attributes uuid="2e9cef32-ac8f-4df7-815b-f9e067a37441" extendedConfigurationObject="3388dfa8-9dc6-4406-8e81-451b7835c407">
+    <name>Комментарий</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers/>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="dac78ff3-7db0-4073-b3b5-68234617a656" extendedConfigurationObject="17612c0c-299b-4a3d-ae17-918feb20389a">
+    <name>Период</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>StandardPeriod</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <tabularSections uuid="8790cc0d-8edd-4b18-823c-c647ed03fe63" extendedConfigurationObject="26d74271-bcdd-4255-ace2-f1acc280b0c9">
+    <producedTypes>
+      <objectType typeId="ce848628-dbd8-4062-bdbe-96489573c1ea" valueTypeId="8ff76c7f-f3c7-4866-b01e-ceb7028a9b74"/>
+      <rowType typeId="c11e28ce-ad82-44c7-90f5-553fcba728e0" valueTypeId="c6eaef52-9210-431e-83bb-78f1d7e62e17"/>
+    </producedTypes>
+    <name>СписокНоменклатуры</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="8e7928ee-a0c1-458e-9197-6055ed23c1fa" extendedConfigurationObject="4fdc86e6-d0fd-4e18-a58e-442fc756d9c0">
+      <name>Номенклатура</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.Номенклатура</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+    <attributes uuid="53fe9682-2865-4cc7-ba77-483185e99dd2" extendedConfigurationObject="303481cd-150c-4083-bd72-617c4cabe2c9">
+      <name>Комментарий</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>String</type>
+          </types>
+          <stringQualifiers/>
+        </typeExtension>
+      </extension>
+    </attributes>
+  </tabularSections>
+  <forms uuid="5b7498ee-7234-461c-8294-ee46ea5726f2">
+    <name>ТН_Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

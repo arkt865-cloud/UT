@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ea44a477-aa9f-405a-b1b9-8e70660f25d9" extendedConfigurationObject="0dd69096-cd68-4da4-a4ac-7cfb9151395b">
+  <producedTypes>
+    <selectionType typeId="0370ecad-e48b-4232-807e-4eeed41f76e9" valueTypeId="4cd153f7-604e-4593-8fab-96ec51e565cf"/>
+    <listType typeId="896b79fc-e373-45fc-8899-f5c721beaae6" valueTypeId="f2b7c86a-c105-446c-ad30-bcebba302595"/>
+    <managerType typeId="00933325-0af3-4cf8-bb1c-372a95ceb3fa" valueTypeId="8bc2f2a5-378b-4054-8740-584b712c65cc"/>
+    <recordSetType typeId="3e472a9d-e646-4cec-acf1-20da59a3ad93" valueTypeId="0f142437-6ae2-49c5-bb4e-002af3e56bba"/>
+    <recordKeyType typeId="4cdda042-2b12-4e38-89f8-b0b22fdcff1f" valueTypeId="a5476705-4750-4bc8-ab9b-206b041ae188"/>
+    <recordType typeId="247c3df9-4794-48e6-b085-b515a607bdb4" valueTypeId="206e9a4d-26ad-47f9-906d-d0866cbf7a40"/>
+    <recordManagerType typeId="48c9a647-cdf3-4c46-8db3-38dff1f5e00d" valueTypeId="2ac2fdb6-4ece-4f09-ae97-0fff98262096"/>
+  </producedTypes>
+  <name>ЛА_ФорматыМагазинов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+</mdclass:InformationRegister>

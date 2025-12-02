@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="20bd4d97-c1d7-4534-b82e-d6acbbebfc30" extendedConfigurationObject="02099b91-35d0-4f06-b7c0-499f14322775">
+  <producedTypes>
+    <objectType typeId="43f2110b-ed35-4422-800c-34753c74c7b0" valueTypeId="e93a67f6-ae37-49fa-a918-d1006f1fbdde"/>
+    <refType typeId="dfe75fb1-016a-4a51-848c-8bc9a42443ac" valueTypeId="6f31669f-9d08-4903-805f-bdc02dccc4f2"/>
+    <selectionType typeId="d0d2ce5f-6447-4fee-81a4-cd1a6fe0f307" valueTypeId="3e624af2-c622-4ff0-9517-7482af12c8ff"/>
+    <listType typeId="86246371-9a26-4ef3-adff-8a182d20239b" valueTypeId="979eedf1-8dbc-40bf-9446-88198a0a4098"/>
+    <managerType typeId="a6f9ad1e-6f97-4c0a-9c49-ea61922b2241" valueTypeId="3329dd41-cdd8-454d-a5c1-5d70f75f34ba"/>
+  </producedTypes>
+  <name>ТранспортныеСредства</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="0e5c0d26-1f0f-4403-b769-404dc8fafb2e" extendedConfigurationObject="bd479c08-9525-46e8-bc97-00493ca223d4">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="beb86c98-3900-4b43-8faf-87ea889041fc">
+  <name>ТН_ОбработкаЗаписиСправочниковНаСервере</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка записи справочников на сервере</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

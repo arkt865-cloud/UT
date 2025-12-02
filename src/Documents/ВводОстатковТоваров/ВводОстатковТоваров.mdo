@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="956fe9f3-9c32-48ed-8812-1578b4d4a9f1" extendedConfigurationObject="66c3293d-14ec-4a51-8b6b-ac5b70921345">
+  <producedTypes>
+    <objectType typeId="fc6edafc-20aa-4c12-a1ad-4edbed46f921" valueTypeId="a234c379-46d7-4c57-ade1-6ba11869e31c"/>
+    <refType typeId="b4ba5e10-5f0c-481f-8f37-f530ca48217f" valueTypeId="b5142928-ad8b-4e23-a202-46c43d0c3cca"/>
+    <selectionType typeId="397b8815-7abd-40bd-97b1-7ae21d14a7ac" valueTypeId="eba6770b-6d11-4477-829f-c60ac986c82e"/>
+    <listType typeId="ed1778a6-17a6-4180-8b4c-08179898f8e1" valueTypeId="679433e7-b054-4905-8f4b-02b5790cbb3c"/>
+    <managerType typeId="5ad3ab1b-7006-4235-ab23-2d2d58528b8b" valueTypeId="09c325d1-a25e-49ae-8adc-4927c8d504f3"/>
+  </producedTypes>
+  <name>ВводОстатковТоваров</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="671e6fdc-e9ce-4048-8560-8d8eb1d50850" extendedConfigurationObject="ae2ee962-502e-46b9-a8b3-da0d0733b065">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="e39bcaea-be7e-4165-9625-fd51e70a72d0" extendedConfigurationObject="602db51b-4294-49bb-a25b-250915472c8c">
+    <name>ФормаТовары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2330aaba-264d-4869-aba4-5314e7509281">
+  <name>ТН_ДобавлениеИзменение_ТН_ПриказНаВвод</name>
+  <synonym>
+    <key>ru</key>
+    <value>ТН Добавление Изменение приказ на ввод (SKU)</value>
+  </synonym>
+</mdclass:Role>

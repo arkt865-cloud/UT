@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="06f38b79-c233-427f-b62c-93a5a082d9ee" extendedConfigurationObject="44c937c8-266d-4ead-ba9b-7edb337e173e">
+  <producedTypes>
+    <objectType typeId="0b19c563-dd6e-4dfa-849c-79bf4589b2b5" valueTypeId="6831205c-833b-47bf-a6f4-cce5974c7a17"/>
+    <refType typeId="5348209e-47e4-4d8b-8bf9-3025c1ef222b" valueTypeId="7af7411f-506e-4ad7-a4e0-3f0b62b5efa5"/>
+    <selectionType typeId="42cda72c-b03c-4944-827f-e61dba41b4d4" valueTypeId="06dbd894-f7e5-45e1-a8ec-3b11ff34f8f0"/>
+    <listType typeId="4df38573-a6b1-49c1-82ae-81588e264eb6" valueTypeId="9997ad1d-5b74-4abd-bf3a-a175b9fe27d7"/>
+    <managerType typeId="ac9b9b91-19be-4b70-a6fb-98c9eb26faf1" valueTypeId="a6544b45-f4c6-4bbc-9cc3-642dbcfb93ff"/>
+  </producedTypes>
+  <name>ЗаказНаЭмиссиюКодовМаркировкиСУЗ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <forms uuid="68af14df-29f7-4f6b-a19c-dbaff65d9664" extendedConfigurationObject="1ce0d857-a56a-4200-9618-fa1b4d20ccdd">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <tabularSections uuid="677885ed-70dc-411d-bbbf-6d527bc2cce6" extendedConfigurationObject="190085e6-d3e0-412d-a598-3040b72ca40d">
+    <producedTypes>
+      <objectType typeId="ed2c1bca-dd02-4ae9-ab62-029ec1018565" valueTypeId="57c3309e-211e-4fc4-8d56-a482d4cb491a"/>
+      <rowType typeId="259f8e5f-e7fb-429e-9cb5-0ef4b9ce59c7" valueTypeId="5945c4ba-fd62-4e66-8832-55b3f03c3a01"/>
+    </producedTypes>
+    <name>Товары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </tabularSections>
+</mdclass:Document>

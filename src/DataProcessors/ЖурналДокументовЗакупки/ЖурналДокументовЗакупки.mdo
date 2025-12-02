@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2ad2dcbf-8f15-45d2-bdc9-b5fd7596a16f" extendedConfigurationObject="be6c7627-3a81-434a-bccf-007a451c8959">
+  <producedTypes>
+    <objectType typeId="2aca6d67-41b3-4676-9d3b-45450c75d731" valueTypeId="31a5e9cb-92ce-41d4-ab98-1f76f0444de5"/>
+    <managerType typeId="c25133be-f21d-400c-819c-5317e27ab5b1" valueTypeId="9b52fa33-b69b-440b-b242-3543f48beb72"/>
+  </producedTypes>
+  <name>ЖурналДокументовЗакупки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="5288fe06-fbab-4ff5-b35b-211e10b758b8" extendedConfigurationObject="6f52e38b-c9a9-4811-97bd-dea8e49cb184">
+    <name>СписокДокументов</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:DataProcessor>

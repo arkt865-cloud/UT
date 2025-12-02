@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b23860ff-6e23-4c71-b4bc-93fd8dc19d18" extendedConfigurationObject="2914af3c-ad8f-4719-8871-98d1a256b3fb">
+  <producedTypes>
+    <objectType typeId="83496ab1-47e1-45de-b511-42245ee81b4e" valueTypeId="23504010-f150-46a0-9f47-d81c23ead4a5"/>
+    <refType typeId="15a7aef9-c238-416f-8332-4210498e436f" valueTypeId="e894bfdd-550b-44a9-ae4c-4f5811b73bd1"/>
+    <selectionType typeId="3d54168c-2912-4e5b-9904-853aa16059a5" valueTypeId="d52d481c-0517-4bb3-b517-e35de61a2b8b"/>
+    <listType typeId="7065a4f7-1c35-41fe-a830-ba05b849d30b" valueTypeId="3ddc32a4-4b33-45cc-ba28-dc3fe32fe2d9"/>
+    <managerType typeId="08456a4d-a5af-41fd-b3d0-7f84ab693932" valueTypeId="4d2ab1f5-c7f2-4da7-bcaf-5e07e2ffe4e1"/>
+  </producedTypes>
+  <name>СтруктураПредприятия</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="705b4cd4-1a86-486b-8918-9be8ec659d16" extendedConfigurationObject="e0022315-75d5-4cae-9a9f-033bafed7db6">
+    <name>ла_НомерМагазина</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>3</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="bb947414-2840-44ef-b41d-6bccd5e1de7f" extendedConfigurationObject="ca96cd59-3219-4a07-86d2-7d0f10d6008c">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

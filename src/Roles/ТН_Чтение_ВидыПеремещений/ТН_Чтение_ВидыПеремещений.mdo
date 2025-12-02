@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aac33628-bf9c-4ec3-80dc-0ed49bc58f72">
+  <name>ТН_Чтение_ВидыПеремещений</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение справочника виды перемещений</value>
+  </synonym>
+</mdclass:Role>

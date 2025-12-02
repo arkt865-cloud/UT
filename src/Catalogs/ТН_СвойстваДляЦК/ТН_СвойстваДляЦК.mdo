@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="49178abb-2500-4d8d-8074-9874117a7a3a" extendedConfigurationObject="dc9ad8a3-fbc8-4c87-8e72-627a384f9d82">
+  <producedTypes>
+    <objectType typeId="964159a5-e268-4b66-a7a9-62427e522bd4" valueTypeId="592aaf7e-e45a-413d-b738-c40103aedd87"/>
+    <refType typeId="eaf92cda-8a84-4c1f-a63c-4a5aa8090ca0" valueTypeId="c6b1f095-7c91-4f41-a50b-ebd34ac17715"/>
+    <selectionType typeId="e8cb0939-fb50-4804-85aa-da434847df4d" valueTypeId="990587ef-f8da-45e3-aaec-b8442748c596"/>
+    <listType typeId="190b7e07-7514-4559-8abd-257c6676fc0f" valueTypeId="e9f47fe4-8cee-4ec3-adc6-9e129693c69d"/>
+    <managerType typeId="01c0db79-767d-4e74-a56a-9fe2135be0a6" valueTypeId="0dcb45d2-36ec-47ff-a26b-e0b95aa0df95"/>
+  </producedTypes>
+  <name>ТН_СвойстваДляЦК</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1c45a000-18b2-454a-b131-7ef025278112" extendedConfigurationObject="9e4f3ca4-37d8-11e3-8b99-0800278af313">
+  <producedTypes>
+    <objectType typeId="2427ba09-2ccf-4ecb-b1c6-13220cf9d0ec" valueTypeId="ad5029cd-858f-4797-946e-de5103bb93c3"/>
+    <refType typeId="c5f70ef9-3ad4-4f33-9cec-18ae380cdf7a" valueTypeId="d7d8ffae-597f-45a5-8d40-eaaca38e8533"/>
+    <selectionType typeId="1bb387e5-b7db-4867-b636-d806a2961806" valueTypeId="ec0c56f2-e6fa-450d-81eb-673a6295c3e5"/>
+    <listType typeId="f02fd326-dba6-431e-adc1-29c00f3c751d" valueTypeId="61cc9be2-eff0-4518-9055-17a8482c0682"/>
+    <managerType typeId="5d4937b3-6f3e-4271-8ead-67e8e0626cd7" valueTypeId="c0c5c263-0a2d-454c-8b61-b0d4338d68bc"/>
+  </producedTypes>
+  <name>Приоритеты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="1ad77a79-91ab-4924-b5f5-dc11b2b4fc98" extendedConfigurationObject="7df12f56-37da-11e3-8b99-0800278af313">
+    <name>РеквизитДопУпорядочивания</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>5</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

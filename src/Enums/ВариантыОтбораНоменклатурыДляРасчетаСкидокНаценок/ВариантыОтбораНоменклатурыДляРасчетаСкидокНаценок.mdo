@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f7e4e9ea-6e70-48b9-a277-51af8cae80b0" extendedConfigurationObject="d06e04fd-6b77-4254-9526-e5263c398d68">
+  <producedTypes>
+    <refType typeId="81bbecee-c421-4b04-a087-21a5d7365009" valueTypeId="92932978-7f9a-4e38-ac07-7c2d7ed44005"/>
+    <listType typeId="e0777662-4121-447e-b43a-92a5202fe96d" valueTypeId="6e6875c5-00d3-46e4-a126-40d938c5d94a"/>
+    <managerType typeId="18420e63-b0d2-4104-9d05-85041f32993e" valueTypeId="ab984069-eb0f-4f74-aaa1-751871ecc3a8"/>
+  </producedTypes>
+  <name>ВариантыОтбораНоменклатурыДляРасчетаСкидокНаценок</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="7a061544-8f7d-4cb2-b7b1-a6735dad4277" extendedConfigurationObject="51df3442-3b2e-41d6-903b-e34e8eb5020a">
+    <name>СписокНоменклатуры</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="29e8da69-576f-4d8e-89ff-78184ca01d6c" extendedConfigurationObject="fb58dd3d-6803-403c-a669-606f7f70dccf">
+    <name>БезОграничений</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="05af2989-4d91-42b7-8ea9-b5703dad153a" extendedConfigurationObject="40ecf1b7-63c4-4b53-84b5-6c1d30fa8a45">
+    <name>СегментНоменклатуры</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="be468a09-336b-4116-aa97-249cde1558d3" extendedConfigurationObject="577eb713-76d3-4370-a49c-037400d6e67e">
+    <name>НеСегментНоменклатуры</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="0e98fa53-66bf-4ee1-a526-00c868d26474" extendedConfigurationObject="edb3f00a-b471-4cd5-bb3c-c7ea09544efe">
+    <name>ОтборКомпоновкиДанных</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="98bb14d4-eb76-41c2-86ca-4c7f3150863b" extendedConfigurationObject="cf382c90-63f7-4150-9853-4c1d98bcb146">
+  <producedTypes>
+    <objectType typeId="f5c955ec-c874-430e-8b9f-9ed63af7d890" valueTypeId="26d923e9-0672-4ec2-926e-80b4c647326b"/>
+    <refType typeId="cee071f8-cf93-4953-ad49-e5594c5efe7d" valueTypeId="6b51adf7-5cdb-4b0a-961c-c4133aa17f9f"/>
+    <selectionType typeId="c401f1d6-569c-4c29-8721-2c7fef9beb92" valueTypeId="d7f5d2f0-01f8-4524-9648-d8537c15354e"/>
+    <listType typeId="4cc5caca-764c-4a38-9124-d7bef785f998" valueTypeId="249f59e1-9ec1-4b1d-8044-3619b470463f"/>
+    <managerType typeId="8b6083b0-02f1-4b74-a43c-c55b4484c38e" valueTypeId="626c55a4-6a23-4140-9b03-1f441085291e"/>
+  </producedTypes>
+  <name>ПоступлениеТоваровНаСклад</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8000540f-6396-47e2-9488-00fda5c2cf87" extendedConfigurationObject="f7fad79a-c439-4b9f-ad4d-fe7211cbb96c">
+  <producedTypes>
+    <refType typeId="a592449f-616d-4c38-9b83-b294c786cb54" valueTypeId="dde5d371-a4b0-42a8-a0a2-fed009c32157"/>
+    <listType typeId="a5a8820f-0ade-413c-ba2f-d6aaeceb3594" valueTypeId="7cbd0451-51b4-4229-a249-358c99976cff"/>
+    <managerType typeId="7e52fce8-2d79-46c9-ac50-df8230eace9c" valueTypeId="65b0b57a-5a0d-461a-b1a3-8a2566a24f7f"/>
+  </producedTypes>
+  <name>ВидыМаркированнойПродукцииБПО</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="975aeb75-a5f9-45d2-b548-6fcaf01f6f58">
+    <name>ПарфюмерныеИКосметическиеСредстваИБытоваяХимия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Парфюмерные и косметические средства и бытовая химия</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+  <enumValues uuid="052ca47a-756d-4a50-b60a-3ff220169d05">
+    <name>Бакалея</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бакалея</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+  <enumValues uuid="f5ca0e2c-b730-419e-bf1a-791de95c39b5">
+    <name>ИгрыИИгрушкиДляДетей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Игры и игрушки для детей</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+  <enumValues uuid="cfb3c22d-3950-44e2-aaa6-a3790cc44394">
+    <name>КормаДляЖивотных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Корма для животных</value>
+    </synonym>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <synonym>Extended</synonym>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

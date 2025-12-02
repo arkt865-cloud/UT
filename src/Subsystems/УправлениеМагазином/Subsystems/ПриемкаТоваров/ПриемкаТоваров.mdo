@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bf8944e8-1f50-488a-b25e-7db3d03fe686">
+  <name>ПриемкаТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приемка товаров</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Document.ПеремещениеТоваров</content>
+  <content>CommonCommand.ТН_ПриемкаПоГрузовымМестам</content>
+  <content>CommonCommand.ТН_ПриемкаПоштучно</content>
+  <parentSubsystem>Subsystem.УправлениеМагазином</parentSubsystem>
+</mdclass:Subsystem>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="a297691f-724b-4d73-aa48-49f9652b0657" extendedConfigurationObject="df3e0116-5822-4555-b4b9-d7afa1ae337d">
+  <producedTypes>
+    <refType typeId="68a89826-9c4d-4a45-b66a-2a9542322c47" valueTypeId="3c6fe622-fa75-4a5b-b819-cdefd327e663"/>
+    <listType typeId="974a8574-4e41-409e-8057-d3ba8c2ad11d" valueTypeId="3db2a436-968a-467f-9bf3-cb425050619e"/>
+    <managerType typeId="86d1f251-d063-49b4-bfe9-0aa07d07802a" valueTypeId="a7839493-3e25-49bc-8704-8e588b7753e4"/>
+  </producedTypes>
+  <name>СостоянияДокументовЭДО</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

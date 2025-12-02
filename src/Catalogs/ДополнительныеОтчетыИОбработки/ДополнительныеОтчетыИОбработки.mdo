@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7784d021-d6a8-43bb-97f2-0a5be65e58ea" extendedConfigurationObject="92707138-5004-4378-8477-f909166d319d">
+  <producedTypes>
+    <objectType typeId="2fcac68e-a8d5-4b11-8c62-9a985e65687f" valueTypeId="fc2faa6a-36bd-4206-9fab-69c6831bedcf"/>
+    <refType typeId="db257a9e-0e8f-43ff-9d0e-711e14f03ee6" valueTypeId="15a0e46a-86b9-48f5-bba9-72cf03fa7024"/>
+    <selectionType typeId="7abf4ee6-ad93-4455-b88a-9cf9264dccad" valueTypeId="2559bd6a-48a9-4c11-8e62-418aabad8843"/>
+    <listType typeId="ac367e5b-131d-40e4-b326-c094ba6b0c42" valueTypeId="6ed9e054-5087-4b4d-8dac-5ff420806ec6"/>
+    <managerType typeId="a1b7ad00-e0e3-44ba-bb2b-65d556bf758c" valueTypeId="3f1749c8-f61e-4a2b-8fc5-cba41ead54dd"/>
+  </producedTypes>
+  <name>ДополнительныеОтчетыИОбработки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <tabularSections uuid="a60c32d8-d348-44fb-acf4-f10b755c2d2f" extendedConfigurationObject="86c22871-6d1c-44e0-8ade-ce4bdeb23321">
+    <producedTypes>
+      <objectType typeId="c32cc457-331a-47c5-957b-f019d38b1292" valueTypeId="b3f22554-c6be-4c60-a05b-acc3b5ea0e9d"/>
+      <rowType typeId="ef1b74cb-689a-42e0-ab4e-e94376534fdd" valueTypeId="5bf3ba30-72f3-4f00-af0c-04871e6fa3d5"/>
+    </producedTypes>
+    <name>Разделы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="16db8788-c0f0-4189-810b-ba483f738d9a" extendedConfigurationObject="da51de81-4d4f-46b5-a308-7b50db6c45a7">
+      <name>Раздел</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.ИдентификаторыОбъектовМетаданных</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+  </tabularSections>
+  <forms uuid="4ce45883-216f-4fd4-a262-c4606c9cb95a" extendedConfigurationObject="eafaec9c-030b-4e5f-8fa8-e17dad2feec9">
+    <name>РазмещениеВРазделах</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

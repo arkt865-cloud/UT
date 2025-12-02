@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="fc6a71f5-c1b2-498b-b8e7-658893a8eaa8" extendedConfigurationObject="d6a83bda-d03d-407a-930c-8e75450a8bab">
+  <producedTypes>
+    <selectionType typeId="60ac42e3-f1c3-42e9-bf53-78c69e0bbafe" valueTypeId="31642b89-eebb-4ee3-a1ea-57bbbbd392da"/>
+    <listType typeId="c8487202-c216-4669-a9a6-cb21d8e0fbe5" valueTypeId="a855fd03-feeb-45a7-a524-679c524ea7f6"/>
+    <managerType typeId="05c4b4db-570c-4be4-aa22-73e4538d6583" valueTypeId="cf0bc136-2508-4e14-abe4-e229512b32f5"/>
+    <recordSetType typeId="10d315ee-e899-4f07-949a-4baf6e4b2508" valueTypeId="5dd517ce-5201-461b-9d1e-46db8a5ac749"/>
+    <recordKeyType typeId="5c234071-d8b5-4068-afea-2bc233156b95" valueTypeId="b5719e15-aa29-4d00-ac0d-d5dfbca2ceb2"/>
+    <recordType typeId="c046fc4b-ac9f-4b40-af9d-0505614f3eb5" valueTypeId="8d275252-ec64-4052-8986-10e4fa20e5c0"/>
+    <recordManagerType typeId="ceced536-b2b7-495c-a730-24262cd0eb63" valueTypeId="93ea7948-c43b-4eb1-8d6c-3f3678a7db35"/>
+  </producedTypes>
+  <name>ТН_ЦветовоеОформлениеНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+</mdclass:InformationRegister>

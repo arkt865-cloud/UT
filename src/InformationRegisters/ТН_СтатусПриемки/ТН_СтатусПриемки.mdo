@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="06dd9ac4-a644-4aad-99e2-68bd916977c4" extendedConfigurationObject="842d32eb-0744-40fd-bda3-4919fdf92fc7">
+  <producedTypes>
+    <selectionType typeId="46a894f2-573a-4313-be52-53dc4ccf3cbd" valueTypeId="c3868a82-5f5b-4a87-9690-157a7b3651c0"/>
+    <listType typeId="60a5d7ff-5b1e-44ac-b777-c2a9e403ce10" valueTypeId="bcda90ab-f231-42c3-9310-24389a0461a8"/>
+    <managerType typeId="e389cfff-8577-4486-86a1-1dc34c794f9c" valueTypeId="58084716-2f9d-4865-9645-963bac669499"/>
+    <recordSetType typeId="f76de7c0-64d3-487d-b747-944f66e3e0fe" valueTypeId="5fba0881-a32b-4f41-af40-cdc2282a0d99"/>
+    <recordKeyType typeId="89805488-2721-4045-8a86-69a0ddcdc85f" valueTypeId="72e21569-db03-4189-9a57-f56f06ae3725"/>
+    <recordType typeId="d1b41d84-ba04-43ee-a577-774b5bd31cd3" valueTypeId="63c9c9f0-ebd0-4510-a1ad-c871df7501d3"/>
+    <recordManagerType typeId="07d408f6-b187-4bdb-9c5c-fe9a5cc3c429" valueTypeId="f541394d-6152-4718-a8a6-b31fc3215fea"/>
+  </producedTypes>
+  <name>ТН_СтатусПриемки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <resources uuid="5bd14f12-6434-4567-a98d-a47a1b89202f" extendedConfigurationObject="e5ba08e4-07b5-48d1-acad-37a065f1cf84">
+    <name>СтатусСкладскойОперации</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ТН_СтатусыСкладскихОпераций</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="a8b1a66f-7a6b-466b-b6ae-4485978d43db" extendedConfigurationObject="37cf4715-4f3e-4be8-8b85-ae00331270eb">
+    <name>ВремяНачалаВыкладки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers/>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="121ee3f0-de46-45e3-b4c7-ce8966a5e6cd" extendedConfigurationObject="f34aeb6d-e521-42c8-9258-98056771916c">
+    <name>ВремяДоставки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers/>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="45f08a50-5e38-45cc-b133-e3894d5185e2" extendedConfigurationObject="bfa49fb9-13cc-4c6d-908c-a4a84b78f23c">
+    <name>ВремяОкончанияВыкладки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers/>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="a117455e-3c02-4c66-b48e-be7b6931df24" extendedConfigurationObject="c45209f0-5add-445d-a110-748bc4064fa9">
+    <name>НомерМагазина</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Number</type>
+        </types>
+        <numberQualifiers>
+          <precision>15</precision>
+        </numberQualifiers>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="65acc98e-bd6c-486c-887f-010f070cc900" extendedConfigurationObject="80b5b9a2-19c4-4daa-8212-ad08f7772ff5">
+    <name>ЗаказКлиента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DocumentRef.ЗаказПоставщику</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="0f7c6aec-7643-4ac1-9e68-3dc34b7e2d72" extendedConfigurationObject="708e2698-37e5-4c6b-8b3a-73e2ccf8b84c">
+    <name>НомерЗаказаДомино</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="d907f853-23cc-45b5-9624-799c8e906aee" extendedConfigurationObject="5bb51e6d-1c0a-4a96-b27b-bfe8a9d54fb2">
+    <name>НомерМаршрутногоЛиста</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

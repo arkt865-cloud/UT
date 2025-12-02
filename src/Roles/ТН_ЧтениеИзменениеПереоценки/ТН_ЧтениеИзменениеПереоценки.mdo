@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="150382f2-e1f7-4720-a641-9ec52998939d">
+  <name>ТН_ЧтениеИзменениеПереоценки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение/Изменение документа Переоценка</value>
+  </synonym>
+</mdclass:Role>

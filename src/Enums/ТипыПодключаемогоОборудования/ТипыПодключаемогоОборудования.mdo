@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e89f5c99-8741-4436-ad28-6976d155cae7" extendedConfigurationObject="e6919888-090e-444a-b674-039f79814fe6">
+  <producedTypes>
+    <refType typeId="3dcc923b-ed76-4869-8b32-6248f9c30d06" valueTypeId="a024608c-8e1e-441d-a9fe-691c47241806"/>
+    <listType typeId="6821b767-215d-487d-a004-a4549cdacb39" valueTypeId="48faddb8-39ac-4932-8e6b-e05a5aed3a4f"/>
+    <managerType typeId="b5deb4b5-6573-48c2-9819-56f27d065daa" valueTypeId="fe653e79-26db-41f1-a65f-411f6f7a0a15"/>
+  </producedTypes>
+  <name>ТипыПодключаемогоОборудования</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="b9d9019a-d72f-42cb-a713-ddcf3163c976" extendedConfigurationObject="faf25fcb-0835-4e6c-baed-69603a753312">
+    <name>ККТ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="bef6ef88-e6e6-404b-9657-b8bd178e96cd" extendedConfigurationObject="84507e6c-8d81-4499-a6b8-57ebb963db3d">
+    <name>ПринтерЧеков</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

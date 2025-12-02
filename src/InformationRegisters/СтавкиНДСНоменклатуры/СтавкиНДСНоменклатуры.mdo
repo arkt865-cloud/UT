@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7343032f-6f06-4ef4-ac14-324d282cf3b2" extendedConfigurationObject="12798d99-42e0-4eb6-9005-a7e4d1d47ac0">
+  <producedTypes>
+    <selectionType typeId="8aff9074-7b66-46be-9b16-3375e3e8b91f" valueTypeId="6732b942-455d-47c3-9c5c-442a6d551a1f"/>
+    <listType typeId="6dfee8fc-27bb-41ab-96ce-c6109e998f47" valueTypeId="c86f99e6-c114-4cee-9d6d-ecc5bb976b04"/>
+    <managerType typeId="422b2d58-7e40-492c-8470-e1567e2c86f6" valueTypeId="25cff140-0b29-400b-9da9-befe4399f50d"/>
+    <recordSetType typeId="47e48580-d454-42f6-8c45-c352a87def61" valueTypeId="f1c5cffc-fd58-4f4f-88e6-0d7be8b0cc2c"/>
+    <recordKeyType typeId="7fbdd8e9-7270-49a7-a163-c945321e1c01" valueTypeId="f219197e-db67-4202-96f6-676d45f7a1ad"/>
+    <recordType typeId="0fbea5da-32ac-46ae-ac79-7d61dff464ef" valueTypeId="9e20230d-37c8-495c-b786-31ab2f31feea"/>
+    <recordManagerType typeId="fd2ce168-7a84-4fa5-8b26-e16fc19e2e52" valueTypeId="2f7f4af9-63ae-4c42-87a5-28ec9cd62777"/>
+  </producedTypes>
+  <name>СтавкиНДСНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <forms uuid="45e4ebea-ee7d-4782-939c-bf51e488af78" extendedConfigurationObject="1aa1c051-cf7d-47c7-9880-348d89ca3ce2">
+    <name>ФормаНоменклатуры</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="7e1734ad-36f7-46ad-ac68-6a7dad67957c" extendedConfigurationObject="34b165da-f021-452b-a34d-fbaf23c63fa2">
+    <name>ФормаЗаписи</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:InformationRegister>

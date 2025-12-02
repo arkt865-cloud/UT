@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="eb6507ab-c042-4cb6-b7a7-612f8a8e2982" extendedConfigurationObject="b5ed99b2-7924-4203-a775-513d82ad12f3">
+  <producedTypes>
+    <refType typeId="64eda81d-6e9d-4f9f-8663-651959d34168" valueTypeId="c087738e-c336-494b-a831-e99c0c7a3239"/>
+    <listType typeId="35f8935c-9d4f-4499-9d0c-4ba9cd9aa31c" valueTypeId="2bdddbdf-9df2-471a-949b-90f37e149d5a"/>
+    <managerType typeId="2ebdec6a-c875-4e05-b1f9-d92ae3c0342a" valueTypeId="068bf245-4a26-423e-a17e-48ac8c76cf81"/>
+  </producedTypes>
+  <name>ВидыДоставки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="e573e87d-0fc8-49d4-a561-5670d7ca38a5" extendedConfigurationObject="7d4255ab-af6b-402e-a3ad-e6d0703bb735">
+    <name>НаСклад</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="00946456-576f-4153-bd6b-e133c4da96b0" extendedConfigurationObject="5d97dd16-48c2-4724-8773-9b2adf8c2fa5">
+    <name>СоСклада</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

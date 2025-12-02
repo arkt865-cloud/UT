@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0007d2ac-5492-4ffb-8b5b-ba46eb231cf3" extendedConfigurationObject="78907e89-0bb3-4427-90fe-3b501fbdd16a">
+  <producedTypes>
+    <selectionType typeId="6a9cc464-4776-487d-94d9-7a33c782cdb5" valueTypeId="6cbd7c91-901c-44df-af27-ac0e62236815"/>
+    <listType typeId="5f38f210-2b51-4b7a-b861-deb8aef73733" valueTypeId="0d4d7255-ae62-42b2-a191-1f6a1d214ecb"/>
+    <managerType typeId="0b0135aa-46d5-4288-a380-dec70cf6a2c5" valueTypeId="d55be126-4e3a-4077-9110-fac381222475"/>
+    <recordSetType typeId="5f3be25c-43a0-4cc6-9e17-e8a7c837ac9e" valueTypeId="1fa3bc92-4cf6-47f7-bc80-e99fd2acd268"/>
+    <recordKeyType typeId="36c65391-1741-4e10-aed0-bd962bfe5de2" valueTypeId="b70aa1dd-80dd-42cf-b801-eb59ec91a2e7"/>
+    <recordType typeId="9d539cc3-9609-46da-9606-ab9268e9c907" valueTypeId="8ec3904e-db28-4a20-b60f-2a9809a4b565"/>
+    <recordManagerType typeId="705f9fbc-ab43-4bbe-8ba8-066052494759" valueTypeId="5320342e-28b4-4d23-8b51-5840586f00f2"/>
+  </producedTypes>
+  <name>ТН_НоменклатураПоСоглашению</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <resources uuid="4fa85583-989e-4f05-bd4f-03248de3c4b4" extendedConfigurationObject="6d170192-e2be-4ac6-a793-34ac60f4faf7">
+    <name>Номенклатура</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Номенклатура</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="ab9ac89c-c85f-4d67-9074-8b07c6fa4d94" extendedConfigurationObject="2b0ddbf6-1ee7-48ee-8fad-d9ecc1e46ab3">
+    <name>Поставщик</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.Партнеры</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="03e38c33-0b32-4875-ab0d-c17154c60379" extendedConfigurationObject="02a0ceb5-5934-4822-8905-f1395bf444d4">
+    <name>Соглашение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СоглашенияСПоставщиками</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

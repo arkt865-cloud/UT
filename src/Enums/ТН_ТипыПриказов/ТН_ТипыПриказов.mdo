@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="72816c71-be06-4af4-bd3e-3478b6423bc1" extendedConfigurationObject="048703db-c32e-4fcf-a399-63ae0a92cfb5">
+  <producedTypes>
+    <refType typeId="e2006a63-f38a-44c1-b6e0-a78b47650995" valueTypeId="6aecf269-df06-49a7-9118-9ee2e3f6851b"/>
+    <listType typeId="a2936ea1-abe6-47c3-b6f5-a0ed933d74aa" valueTypeId="d35c4e7b-e263-41e3-92f5-5fa332539283"/>
+    <managerType typeId="0196c933-eb64-4916-a9d3-39a88fb8b587" valueTypeId="a0c41fcf-2b73-4362-be2a-d409ca19e93e"/>
+  </producedTypes>
+  <name>ТН_ТипыПриказов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="8203f73f-e1cc-4656-ac7b-dc7574453da7" extendedConfigurationObject="47c02ac6-ad9a-410a-83a4-131ac0082bf1">
+    <name>ВМТ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

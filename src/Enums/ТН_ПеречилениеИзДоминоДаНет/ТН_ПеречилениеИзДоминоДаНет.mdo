@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6023fe23-856f-4ec8-aa1c-34cc20620c08" extendedConfigurationObject="c191a6b6-2577-4f24-99ca-52e8a01afcb6">
+  <producedTypes>
+    <refType typeId="3b150193-e50c-4717-8f14-ba65ecab25c2" valueTypeId="b7135963-a51f-4d19-bd1a-9af5a146f55f"/>
+    <listType typeId="972f5d95-31f9-49ea-ad85-9c66a6a7cc67" valueTypeId="56c6e566-eee2-4a1c-9d85-4819d0e07c7d"/>
+    <managerType typeId="430eb6a5-7e34-4fa0-820a-5dfebb9ed24b" valueTypeId="49d61420-892d-470b-956a-618037ac1193"/>
+  </producedTypes>
+  <name>ТН_ПеречилениеИзДоминоДаНет</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="f64d9c3c-e379-4cee-a1f3-efaaafb2382c" extendedConfigurationObject="a89ff676-92e8-4d62-9d2e-443a3a5c10f0">
+    <name>Нет</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="90ccc16a-f248-4db3-a26a-880704c9b1ff" extendedConfigurationObject="a126cfb9-0b24-4fcf-bc6a-aa3bb0add7b8">
+    <name>Да</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

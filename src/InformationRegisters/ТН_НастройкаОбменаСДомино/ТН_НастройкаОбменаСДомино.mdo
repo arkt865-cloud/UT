@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6884e54a-db24-40c2-a411-5bef049d474b" extendedConfigurationObject="8f8ea3dd-2eb3-46e0-8323-67abe0d907ce">
+  <producedTypes>
+    <selectionType typeId="3bf28664-03cc-4e6b-b659-97735c6205ca" valueTypeId="8cdb690d-27b8-47e0-8432-4adff3790b48"/>
+    <listType typeId="f4a9bbc8-1268-4fc4-b603-ff168c2722b7" valueTypeId="4e0c0dc9-fee8-48e9-addb-ec8c8f39e73d"/>
+    <managerType typeId="e9337bb4-ef30-4443-908e-a1b0dc002a92" valueTypeId="d7adaf17-3f0f-46d2-84aa-856a0e34ce36"/>
+    <recordSetType typeId="35022a8a-4e3d-4c61-829f-27cf7f260106" valueTypeId="0d51ecf5-7cc8-4192-ad16-6d519bf1f4d8"/>
+    <recordKeyType typeId="dc69c9de-19d6-4b27-af7c-c275a479fd70" valueTypeId="8c615d5d-39ce-4bbf-9284-1e1da7a2007a"/>
+    <recordType typeId="ba20521d-13ac-4fa7-acca-4c70a8f0cae1" valueTypeId="4b9083d5-75c3-4781-a4fb-3098a2afcd5b"/>
+    <recordManagerType typeId="dee604fe-39fd-4a84-8c71-da8fd0f9bb38" valueTypeId="328d3df5-efc2-4254-9340-72628c38a361"/>
+  </producedTypes>
+  <name>ТН_НастройкаОбменаСДомино</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <resources uuid="7762bce6-fae6-4e84-bfc4-bbd2044aeb13" extendedConfigurationObject="1d8d7802-5969-4b16-a495-1697856ca1a9">
+    <name>ПланОбмена</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>ExchangePlanRef</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="790c37c0-4f80-4470-bc09-de90db8560c6" extendedConfigurationObject="4bfbc3ae-2b92-404f-85b9-9d0fc3f2f21d">
+    <name>ИмяОбмена</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

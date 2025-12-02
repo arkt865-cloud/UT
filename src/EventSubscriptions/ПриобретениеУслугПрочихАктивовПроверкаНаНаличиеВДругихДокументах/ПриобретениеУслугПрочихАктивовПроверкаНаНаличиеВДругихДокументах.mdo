@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b41387e4-b80f-4396-89cf-570e696521f7">
+  <name>ПриобретениеУслугПрочихАктивовПроверкаНаНаличиеВДругихДокументах</name>
+  <synonym>
+    <key>ru</key>
+    <value>Приобретение услуг прочих активов проверка на наличие в других документах</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.ПриобретениеУслугПрочихАктивов</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.ЛА_ПодпискиНаСобытия.ЛА_ПриобретениеУслугПрочихАктивовПередЗаписью</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="4c29b8af-894d-42aa-8d29-b8a87278d3de" extendedConfigurationObject="41416354-758a-49f8-9426-aaec266ec3b9">
+  <producedTypes>
+    <objectType typeId="ff819ec5-8fa9-453b-9f54-35a5226d9f8b" valueTypeId="321a13b4-7a15-4770-99c5-023bff6ea34c"/>
+    <refType typeId="23681c0c-c663-4d3f-98f2-aaad0079f8bb" valueTypeId="4fde0dc3-2819-4762-9888-cd20ccc4740f"/>
+    <selectionType typeId="e3faf2fc-c8f4-45ce-a1bf-7a111097c924" valueTypeId="95793d19-97a4-49ae-a326-ab3f1b78eedd"/>
+    <listType typeId="168eac59-51e4-46d8-8778-dfa8e868a58c" valueTypeId="54037510-42ab-4b99-9703-e5e366b4e51e"/>
+    <managerType typeId="676cf34d-5f17-43c2-bcbe-2bb23026d31a" valueTypeId="b4f0ad26-7669-4602-bb26-1cbbb1b8353b"/>
+  </producedTypes>
+  <name>КартыЛояльности</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

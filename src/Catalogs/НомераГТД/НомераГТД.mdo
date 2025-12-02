@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="5b7920a3-f616-4c0c-995a-0b08bb6e5583" extendedConfigurationObject="72ca17a9-10df-4067-a958-2977ca513486">
+  <producedTypes>
+    <objectType typeId="9532c178-e072-423c-b40b-4697f59a4cd1" valueTypeId="5b4ff2a9-0339-48cc-b2c6-7b13a711b5b6"/>
+    <refType typeId="410c8803-6610-4a6b-8d4e-95393e1bb156" valueTypeId="a77c3927-9270-4faa-81b2-5a3463341c91"/>
+    <selectionType typeId="921dc7ab-dc16-4bfb-9783-3c9eb615db45" valueTypeId="f5a8054c-c3d9-4238-9137-53c7053c6b7f"/>
+    <listType typeId="5fdf9c51-4a0e-4c78-8bcf-5850d6a1c686" valueTypeId="2b9e76e1-d1cd-4196-bbfe-5c9a9ea76ee2"/>
+    <managerType typeId="8032eaab-3ab0-4572-92f5-8724926fbe63" valueTypeId="fa057fc4-8d46-46d2-ae37-afb3373864ab"/>
+  </producedTypes>
+  <name>НомераГТД</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

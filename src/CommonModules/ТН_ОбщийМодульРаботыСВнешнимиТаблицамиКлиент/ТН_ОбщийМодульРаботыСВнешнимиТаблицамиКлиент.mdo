@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e22f03ea-8357-4774-a9e0-2e6355972b82">
+  <name>ТН_ОбщийМодульРаботыСВнешнимиТаблицамиКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Общий модуль работы с внешними таблицами клиент</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+</mdclass:CommonModule>

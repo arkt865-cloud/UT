@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9bcfde60-79fe-449c-b8aa-abfb3e6acc48">
+  <name>ла_ДобавлениеИзменение_ТН_ЛокальнаяИнвентаризация</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавление изменение документа Локальная инвентаризация</value>
+  </synonym>
+</mdclass:Role>

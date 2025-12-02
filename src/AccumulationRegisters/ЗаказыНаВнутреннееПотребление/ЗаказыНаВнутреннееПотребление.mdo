@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="40a297dc-25aa-478f-8fcf-09d963aa75cb" extendedConfigurationObject="f8e3cf62-a29a-4eb6-a0cd-e005b9df98cc">
+  <producedTypes>
+    <selectionType typeId="8051e289-ff32-4982-b9ed-eec83f35e28b" valueTypeId="c8cbd318-e2f3-4157-aad2-483eb309d8cf"/>
+    <listType typeId="04163486-a3ae-4d6c-b2c8-8490aa9a43c2" valueTypeId="2c43805c-a930-4c31-8391-2fb52d8fbb5d"/>
+    <managerType typeId="c14e72bb-6b64-44eb-8819-018fe5090d1a" valueTypeId="39432e2e-6cae-44c0-be08-7d204650b3e9"/>
+    <recordSetType typeId="cd74737c-691a-4cde-b23b-e0f09e3eb945" valueTypeId="108864f8-fdfd-4ff8-85c7-993e5e32e7de"/>
+    <recordKeyType typeId="f406ffe1-3b3f-4d79-b95f-4721747676f5" valueTypeId="622b1608-6227-4021-b852-8acf0a3782d2"/>
+    <recordType typeId="c20352f5-d556-46b4-a292-95a917d65609" valueTypeId="0c67dcad-1855-4a5f-b487-4d919506854f"/>
+  </producedTypes>
+  <name>ЗаказыНаВнутреннееПотребление</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:AccumulationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <registerType>Checked</registerType>
+  </extension>
+</mdclass:AccumulationRegister>

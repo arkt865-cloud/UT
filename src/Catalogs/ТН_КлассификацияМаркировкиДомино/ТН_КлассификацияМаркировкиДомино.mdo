@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="af305933-c213-4790-8c54-a6098f9b1621" extendedConfigurationObject="8f96fa68-d2b5-4a20-a953-3a4e58e0e907">
+  <producedTypes>
+    <objectType typeId="622f6533-2b74-4283-8faa-fec3d695b363" valueTypeId="4ad23085-96dc-4c44-b39a-1e6e37ffe906"/>
+    <refType typeId="68c452b7-f25f-4c8f-9823-a34ba423b34d" valueTypeId="344f0948-b2db-47b9-8fef-5150d8e3ecb6"/>
+    <selectionType typeId="6b61443f-df96-4c2a-8ebb-3608f489cb2f" valueTypeId="b7929bdf-5ece-4252-a6fe-f871a4f32715"/>
+    <listType typeId="e2aa0f82-a1e5-462b-abda-8d4d45e4d0e7" valueTypeId="5909ea72-9d4d-459b-8811-8a1c5e1208b0"/>
+    <managerType typeId="1812900e-2e2e-4abd-a341-0002dfbc811a" valueTypeId="d5ea6c01-72e7-4484-a1d4-0ee6d2439e91"/>
+  </producedTypes>
+  <name>ТН_КлассификацияМаркировкиДомино</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+</mdclass:Catalog>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="1b328029-e050-43d4-bb1f-11852393fb4f" extendedConfigurationObject="b38dc95f-9a6e-412f-9691-611b6731a91d">
+  <producedTypes>
+    <refType typeId="9bfe7ad9-81ff-45cc-a1af-e267b3a5eca5" valueTypeId="f0c87b4d-3876-41c5-9cdb-4d73870eba85"/>
+    <listType typeId="2a32a7bf-6bad-4e30-a88f-92709e045da8" valueTypeId="faed917c-0d74-4606-9aff-ca17e3df858e"/>
+    <managerType typeId="a1ef0027-d1fd-4c7c-a809-9237132e6480" valueTypeId="e9f3e839-b7f3-4a5d-8ae0-a0277dc50d51"/>
+  </producedTypes>
+  <name>ла_ТипыОперацийТСД</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="b941ac94-bf18-4e49-b6f3-ef25e522a10a" extendedConfigurationObject="f6b07a7d-f449-46d5-ac66-123105dea503">
+    <name>ЛокальнаяИнвентаризация</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="64dbfbd9-124e-45ec-8d46-8e543f916490" extendedConfigurationObject="1d9c6967-e967-43cd-9f44-10c78ca7a87c">
+    <name>ИнвентаризацияТестеров</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="66572385-61d2-4ee1-b781-fd05dcc92bed" extendedConfigurationObject="92dd5d75-9b63-4458-8d4b-50071205ce7e">
+    <name>ПечатьЦенников</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="cafe9df6-d3a4-49b9-a21e-586c9647cf3c" extendedConfigurationObject="15f25687-841a-4acd-90c8-13666e28c263">
+    <name>ПриемкаПоГрузовымМестам</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="14f19676-284c-43af-9b3b-7a9bdca283b5" extendedConfigurationObject="105ab080-e995-485f-ad5e-d694ec474ae8">
+    <name>ПриемкаПоштучно</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="1cf7f7cc-f02d-4e9e-918c-0a81c9bc807e" extendedConfigurationObject="a9aef1c0-e2af-40bf-a9e9-97e0242dec76">
+    <name>Перемещение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="d0a354a1-6561-4493-aa96-88dc134f924f" extendedConfigurationObject="5e8fa556-62b9-4a7f-b8c2-3f933f39aaaa">
+    <name>Списание</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="f6fc209c-0d6c-40c4-bfb0-4c7b28670b05" extendedConfigurationObject="84ffa6a6-45b1-437b-8a1b-0ac08b2b8011">
+    <name>ВозвратныйПоток</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="5a0783b3-2ae5-42b0-8fa2-e35da2df2b1f" extendedConfigurationObject="da339c28-e62c-44a1-8663-08a0b48ec74d">
+    <name>ОформлениеДоставки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="d9761691-fb6c-4589-9b62-0a4473a8eeb7" extendedConfigurationObject="b05d4e56-ac11-47e3-b491-47ee4c6303f3">
+    <name>НачалоПриемки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="74bd4187-c25f-400a-b254-f0920dfd1095" extendedConfigurationObject="a6243b8d-7558-4257-b271-0f829cd11f5e">
+    <name>ОкончаниеВыкладки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

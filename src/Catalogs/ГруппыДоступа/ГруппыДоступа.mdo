@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="3a489c26-e28e-4bb4-af3e-a5347d22bc80" extendedConfigurationObject="d0106f3a-8490-4277-a278-75c318ec252c">
+  <producedTypes>
+    <objectType typeId="813c3c50-ebea-43f8-b06e-3a2b995aad42" valueTypeId="d0117679-6055-4a96-bfea-d84b8e8cac9d"/>
+    <refType typeId="8de4b691-bdbb-424c-9cc2-699f975cdd25" valueTypeId="4c4b09ce-4e87-4cd5-8dd7-159b2bab9a6d"/>
+    <selectionType typeId="677ec378-d81b-425b-8607-b44e358115f2" valueTypeId="d3b2f8de-1ef1-4ed8-a598-081cc7100316"/>
+    <listType typeId="2814a2f6-ddd6-4a29-8a98-24b8ef184183" valueTypeId="0d375391-c312-425f-83e1-e74f1ffdb353"/>
+    <managerType typeId="a6f3fe44-056c-4b82-8403-a525bda45d93" valueTypeId="8069a3fe-cba7-4e50-bce8-4471301d102a"/>
+  </producedTypes>
+  <name>ГруппыДоступа</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

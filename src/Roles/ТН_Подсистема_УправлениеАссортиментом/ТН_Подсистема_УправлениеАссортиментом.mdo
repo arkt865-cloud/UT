@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0b18df2d-7052-4f14-8b6e-9a66ee79f5ba">
+  <name>ТН_Подсистема_УправлениеАссортиментом</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема управление ассортиментом</value>
+  </synonym>
+</mdclass:Role>

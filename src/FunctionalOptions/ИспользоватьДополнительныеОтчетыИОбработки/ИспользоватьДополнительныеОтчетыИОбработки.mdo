@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8c6c3bf2-b0f6-4a86-8b50-7f6002d06bf8" extendedConfigurationObject="ef044879-e731-418a-b917-6a685f27c5f4">
+  <name>ИспользоватьДополнительныеОтчетыИОбработки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:FunctionalOptionExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <location>Checked</location>
+    <content>Extended</content>
+  </extension>
+  <location>Constant.ИспользоватьДополнительныеОтчетыИОбработки</location>
+  <content>CommonCommand.ТН_ПриемкаПоГрузовымМестам</content>
+  <content>CommonCommand.ТН_ПриемкаПоштучно</content>
+  <content>CommonCommand.ТН_ПечатьЭтикетокИЦенников</content>
+  <content>CommonCommand.ТН_ДополнительныеОтчеты</content>
+  <content>CommonCommand.ТН_ДокументыЗакупки</content>
+</mdclass:FunctionalOption>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bf4455f8-7b3f-441c-bbf9-96597c3236a6">
+  <name>ТН_Подсистема_УправлениеМагазином</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подсистема управление магазином</value>
+  </synonym>
+</mdclass:Role>

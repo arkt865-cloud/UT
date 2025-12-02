@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="778ff1f3-d672-4cca-8e98-603205e74868" extendedConfigurationObject="799cb4c4-5630-42b3-8284-7d1344970a9c">
+  <producedTypes>
+    <objectType typeId="15f791d3-bfef-4335-a7c8-82b0cee8c951" valueTypeId="eff0ac6a-5603-4870-b2a5-10ae94fd7406"/>
+    <refType typeId="6d77a51a-6636-4014-8f53-82f935d7ab66" valueTypeId="2a7adce1-c9e6-4180-a157-e0fb83cac24c"/>
+    <selectionType typeId="55b42cf9-21c6-4d85-b6d0-fb4d902df965" valueTypeId="e083b8c7-871c-4eec-acb8-88202b67d57c"/>
+    <listType typeId="e21002a1-856d-48ff-b076-b3401d3a8155" valueTypeId="541ec646-acb4-483d-83c6-53db52f670cb"/>
+    <managerType typeId="da6f63a0-7d1a-4aa8-9048-e9d4ffe7a2e8" valueTypeId="efe97ee0-2ef7-4ca0-b7df-e2be989562f0"/>
+  </producedTypes>
+  <name>ЛА_ШаблоныФайлов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

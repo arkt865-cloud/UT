@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b49c4e76-3e55-49bd-9e52-a78628049f7f" extendedConfigurationObject="953a5c06-150b-4d33-a1b3-e1b5b7d767c2">
+  <producedTypes>
+    <objectType typeId="3d0d6dbf-e57f-4912-ac8f-0a38f6ff3ce5" valueTypeId="63e46b74-b6b9-4a65-b53f-d48d42441eea"/>
+    <refType typeId="d914c6cc-fa4e-4d5a-be0f-30bb6c02d05a" valueTypeId="204a6af7-fceb-4e54-b0ce-844e4365768c"/>
+    <selectionType typeId="0c26c14f-15a3-4b64-9dfd-f38094905924" valueTypeId="9ea9737a-5218-4587-ab05-bf94a6c9a5cc"/>
+    <listType typeId="4b861977-5a5d-4b60-8dc3-5b87a8a2fd70" valueTypeId="822b57c6-ab1a-4f80-861f-5b9df88fc28d"/>
+    <managerType typeId="f11bbfe6-5d93-4190-8b78-64c17e7ab1f7" valueTypeId="f7fa2974-67e9-4e67-a60e-7e70a927551e"/>
+  </producedTypes>
+  <name>КассоваяСмена</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Document>

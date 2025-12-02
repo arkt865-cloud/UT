@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d2752f94-cf7a-47d8-9db1-aa6e9f12c3f5" extendedConfigurationObject="dbddd9b2-2a0f-4017-9949-2046e6edccef">
+  <producedTypes>
+    <selectionType typeId="8e8f50a3-0990-46c3-8780-a88bcd2ed091" valueTypeId="eca4d632-7cf4-45f8-b516-f31ea8d1b39d"/>
+    <listType typeId="42284b0f-3a22-4509-8405-9006577c196a" valueTypeId="5e7d826b-d05e-458d-8569-09c639976b18"/>
+    <managerType typeId="d8cd255e-e2cf-4f85-86a8-08c4056be662" valueTypeId="514d1e31-6e62-4417-8c15-901739d990d6"/>
+    <recordSetType typeId="781bbebf-bc65-45af-a1cf-713b64b700c4" valueTypeId="ef64d5e9-34cd-4fcc-b2b5-7456b0610beb"/>
+    <recordKeyType typeId="d8399d85-bb9a-4e95-a7de-417f1d7ec5ff" valueTypeId="2ec72d93-9686-4c49-b24f-30526db5b024"/>
+    <recordType typeId="3c5ccf90-be93-4fc6-b6c2-d362bc1aaf62" valueTypeId="4a5bb647-f4b1-42a8-a015-9105913999df"/>
+    <recordManagerType typeId="b4f39d7e-e742-4e86-94e1-bdf54da56002" valueTypeId="52ac9fd0-8492-4270-84f3-114533ba3716"/>
+  </producedTypes>
+  <name>ТН_МатрицаТТ</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <resources uuid="02be1688-02a7-445a-9d9a-95a441a87e0d" extendedConfigurationObject="dd414e2f-5920-4141-9c3a-d027ad3b2860">
+    <name>Состояние</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.ТН_СостоянияМатрицыАМТТ</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="ed76ab3d-3168-4f3b-9f8c-a22108636e36" extendedConfigurationObject="fd6c22a8-7064-4578-9f95-1938777a9372">
+    <name>Номенклатура</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>AnyRef</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+  <dimensions uuid="2d802a33-7b20-4377-84c3-9c94e229b062" extendedConfigurationObject="f3956c9d-f66a-400e-a9f7-82f7c6577892">
+    <name>Подразделение</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.СтруктураПредприятия</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

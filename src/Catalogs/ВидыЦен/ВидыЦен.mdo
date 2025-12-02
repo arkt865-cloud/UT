@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="96861467-b3ec-4cc0-9e39-df490ba79292" extendedConfigurationObject="1a6593e1-d0c4-428d-af64-b1161601c46b">
+  <producedTypes>
+    <objectType typeId="02d00b1b-3230-4ac6-9fe6-b3ca7811dcbc" valueTypeId="15433206-b23b-4dca-bc51-b1b6192b7011"/>
+    <refType typeId="d952fefe-3eb0-4ed6-ab7b-b6400744ac2e" valueTypeId="45a4cf05-a768-4dc4-a4f9-661ce34962cf"/>
+    <selectionType typeId="f500c63f-daf2-43f7-9871-27733d267d4a" valueTypeId="dcb2ba7e-d6dc-42c3-a5b8-b7a63ae881d8"/>
+    <listType typeId="435d5258-bf53-4fb8-a787-029d88fd1ec7" valueTypeId="3c05df5e-fdbd-41e5-bc80-4e134c0d0e60"/>
+    <managerType typeId="eb0639c5-a5d6-462e-86a6-bc28f4086662" valueTypeId="83cd4975-0097-45a0-a7f2-badbb734e992"/>
+  </producedTypes>
+  <name>ВидыЦен</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <codeLength>Checked</codeLength>
+    <codeAllowedLength>Checked</codeAllowedLength>
+    <descriptionLength>Checked</descriptionLength>
+    <codeType>Checked</codeType>
+    <predefined>Extended</predefined>
+  </extension>
+  <descriptionLength>50</descriptionLength>
+  <codeType>String</codeType>
+  <predefined>
+    <items id="660dd7ad-7026-4a8f-931a-735131686118">
+      <name>ЗакупочныйЕдиный</name>
+      <description>Закупочный (единый)</description>
+      <extension xsi:type="mdclassExtension:PredefinedItemExtension">
+        <state>AdoptedCheck</state>
+      </extension>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+  </predefined>
+  <attributes uuid="248d0b05-fe12-42a8-b17d-d23712c3002e" extendedConfigurationObject="a1c4c007-2fef-4363-97d4-fb6f8d42bc8c">
+    <name>ЦенаВключаетНДС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Boolean</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="4cd0d505-b51c-43fa-a3b7-c0087b74fcd3" extendedConfigurationObject="5f3d3691-8388-4756-a2be-749af7fd20be">
+    <name>ТН_БазованаяЦена</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ВидыЦен</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="068be55d-26e5-4b26-b372-d26c08f1ce5b" extendedConfigurationObject="91457b6d-ecc2-428e-8581-a1b9558d0bf1">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

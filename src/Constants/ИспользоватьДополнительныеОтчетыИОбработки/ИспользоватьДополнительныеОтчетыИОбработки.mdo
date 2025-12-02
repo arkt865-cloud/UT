@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="478f46a4-08b7-4d39-9334-246cae92bede" extendedConfigurationObject="0daac965-2026-4acc-8ba1-3c1f01779257">
+  <producedTypes>
+    <managerType typeId="67781dab-89ff-40e4-8813-c60be9b3fc98" valueTypeId="ea0bff83-0485-44d4-b968-1e7479ea1fa0"/>
+    <valueManagerType typeId="97f23a15-21b3-40d4-909e-fbdd71468fe6" valueTypeId="422df08d-8a8f-4dd9-ba34-a858bcaff450"/>
+    <valueKeyType typeId="a8724b0b-eafc-4279-a912-de3e1e373ebf" valueTypeId="f25fe0ad-7d7f-455e-9961-1699f15eaf10"/>
+  </producedTypes>
+  <name>ИспользоватьДополнительныеОтчетыИОбработки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConstantExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension>
+      <types>
+        <state>Checked</state>
+        <type>Boolean</type>
+      </types>
+    </typeExtension>
+  </extension>
+</mdclass:Constant>

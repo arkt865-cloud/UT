@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="f0fc6934-25db-4773-a3e0-f00b75f662d1" extendedConfigurationObject="fb652c53-8b80-4555-a9eb-dba4d24c612d">
+  <producedTypes>
+    <objectType typeId="48c773e9-6112-4d5b-bd71-7f68fd35b85c" valueTypeId="e837cea8-5985-4725-8d86-094ee5924766"/>
+    <refType typeId="947650f3-3593-46e5-bc6d-660150953d12" valueTypeId="91277b1d-99f7-46ea-aa8e-9b1d86cec233"/>
+    <selectionType typeId="3fe3882e-1852-41a1-8ea8-22d698c5beb6" valueTypeId="4e4e21a1-b8f3-46ab-b17c-da241e4f2077"/>
+    <listType typeId="0fbd9cce-09b6-481a-ba93-64b5775ce77f" valueTypeId="536963da-cc44-48c2-9fd6-99136a36df8b"/>
+    <managerType typeId="67de4379-10a6-4b84-ac67-c3ae150f4b10" valueTypeId="c7e7d475-6b40-48b8-92ca-dbd766988fe4"/>
+  </producedTypes>
+  <name>НоменклатураКонтрагентов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <codeLength>Checked</codeLength>
+    <codeAllowedLength>Checked</codeAllowedLength>
+    <codeType>Checked</codeType>
+  </extension>
+  <codeLength>11</codeLength>
+  <codeType>String</codeType>
+  <attributes uuid="4f4b933f-ee00-462e-bdc3-248109ece37d" extendedConfigurationObject="a2c26441-ecdb-4656-bfd2-15f5621bd867">
+    <name>Артикул</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="9cb3950e-e9d2-40ed-921f-54926aa3690d" extendedConfigurationObject="4a5e85c8-569b-4445-9689-173b0097f527">
+    <name>ВладелецНоменклатуры</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.ВладелецНоменклатурыБЭД</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </attributes>
+</mdclass:Catalog>

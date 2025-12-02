@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="55f0d5ce-42a3-4347-b3f1-521a9ce4c17f" extendedConfigurationObject="53ae58fd-269c-418d-9ff7-35861d950c1c">
+  <producedTypes>
+    <objectType typeId="5307263d-27ea-4f67-aaad-d9c40d2550c4" valueTypeId="392b5106-f6e7-4d65-a6c0-02caaa706302"/>
+    <refType typeId="dfa582c3-47ae-43e0-a55f-9e38838178ed" valueTypeId="825a598b-3fcd-41c4-89bc-e19f4b3c3d63"/>
+    <selectionType typeId="bcc88a9c-41bd-495e-b28c-c7dbc9a62e63" valueTypeId="a9977050-c568-4fdb-9a70-e1f34a77c8d8"/>
+    <listType typeId="d69fe7e4-327b-416e-9b4b-c9fc3319a702" valueTypeId="f7aeb23f-7cb6-4cc4-9f47-44cba111197b"/>
+    <managerType typeId="b70512e8-343d-47b6-ac80-af5911cc7310" valueTypeId="f13084ec-88f3-4260-91fb-b71cf81e2279"/>
+  </producedTypes>
+  <name>МаркировкаТоваровИСМП</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="3ade7d46-ea0a-4469-977b-ec5b98e5b5ac" extendedConfigurationObject="3d351100-016b-4c4c-a1d3-a06853f95afb">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

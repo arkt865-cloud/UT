@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="63b2d9cb-73fa-4b05-8114-68d253b10bfd">
+  <name>ТН_ОбработкаДанныхПриказаКлиент</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обработка данных приказа (На клиенте)</value>
+  </synonym>
+  <clientManagedApplication>true</clientManagedApplication>
+</mdclass:CommonModule>

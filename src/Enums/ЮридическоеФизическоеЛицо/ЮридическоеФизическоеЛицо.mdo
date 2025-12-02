@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="947bad52-ad49-493d-b7f4-c596576b3c80" extendedConfigurationObject="02c342c8-4238-4cef-94d6-c869e4283540">
+  <producedTypes>
+    <refType typeId="476fabb6-53de-4875-8db2-4a33a9303859" valueTypeId="211e948e-fe96-4801-aee7-7604db864e83"/>
+    <listType typeId="c03e7bca-d939-4974-9399-25b0aa73870c" valueTypeId="18ea7960-57e0-423f-9f7c-cf380a4a30bf"/>
+    <managerType typeId="5b65a035-9840-4f34-ad54-03e193dd65af" valueTypeId="c577cf91-1954-4b95-a567-2d36ae913903"/>
+  </producedTypes>
+  <name>ЮридическоеФизическоеЛицо</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Enum>

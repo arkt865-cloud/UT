@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d994ec92-d9e7-48cd-939a-aa1d78afb1a4" extendedConfigurationObject="7c1672d3-a660-46af-8f5e-1d6dc1e4ae7c">
+  <producedTypes>
+    <objectType typeId="26996ec4-be26-4d87-95f3-656d72a2f2d3" valueTypeId="edfe145d-cab0-474e-aee2-8ca256c79456"/>
+    <refType typeId="dae83114-6148-496e-860c-724c2b597e9f" valueTypeId="f0b29ce4-abdf-4d91-a910-19be7a1d08e1"/>
+    <selectionType typeId="e1ff5aab-3c7d-41d3-b867-4ff8594b3478" valueTypeId="35de7e05-594c-4fd1-84c0-22c694b4fe58"/>
+    <listType typeId="82dc2bae-4298-44fe-93d5-36b9bcaafad8" valueTypeId="85ccc74a-8660-403a-b2d3-ab3418d37711"/>
+    <managerType typeId="2f9471a7-c5c7-48fb-982c-fa3ec5236fc2" valueTypeId="11c51fd0-68b4-4877-a528-4ad1d4df0195"/>
+  </producedTypes>
+  <name>Справки2ЕГАИС</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:Catalog>

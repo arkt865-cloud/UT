@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f4116032-bbec-446a-afeb-a1b45c010a4e">
+  <name>ТН_Чтение_СвойстваГруппАнализа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Права на чтение данных справочника Свойства групп анализа</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="3ed3c68d-b3c2-4e60-88d7-c7e0a4b30a04" extendedConfigurationObject="4c821c5a-0eb6-4f9d-8333-5ddf417f087f">
+  <producedTypes>
+    <objectType typeId="5de2da66-21dc-4885-9091-05d9c5c4a6d9" valueTypeId="c45a0f03-769b-48a6-a130-6c01afaa8b5b"/>
+    <managerType typeId="a45c2cfe-9672-4dc2-b18f-b66f5155bee0" valueTypeId="8b172bf9-1ca5-46a0-8833-640d987f9f9d"/>
+  </producedTypes>
+  <name>ТН_УстановкаЦветовогоОформленияНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <defaultForm>Extended</defaultForm>
+  </extension>
+  <defaultForm>DataProcessor.ТН_УстановкаЦветовогоОформленияНоменклатуры.Form.Форма</defaultForm>
+  <attributes uuid="9177759a-acaa-428c-835a-a6ee910f11d7" extendedConfigurationObject="eb4045e2-bc1f-409b-a537-b31237bcc829">
+    <name>Документ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>250</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <attributes uuid="5970c836-3fb2-4d80-88f9-264e33a818ac" extendedConfigurationObject="102e07c2-ab96-48cc-a5c4-0e15618c0ba8">
+    <name>ТабличнаяЧасть</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>250</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <tabularSections uuid="cfd2578d-4973-4456-abc9-b497fa5b68c3" extendedConfigurationObject="51a7a5ce-0e07-436a-8e1e-adc0ac728957">
+    <producedTypes>
+      <objectType typeId="81460655-7ebf-4225-95b9-45b02db76678" valueTypeId="113a2eb9-e10d-44ca-9630-66cf0c543b2b"/>
+      <rowType typeId="9cd0b684-6dd5-42b3-a6c0-58f63ae47aa6" valueTypeId="c3a68af8-c790-4572-b948-daaa5ef9616f"/>
+    </producedTypes>
+    <name>Товары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="7434c61c-fb16-420e-bdd9-6c545f58bc78" extendedConfigurationObject="bab13daf-e113-42f8-a657-854cff05abec">
+      <name>Номенклатура</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.Номенклатура</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+    <attributes uuid="b0640681-c0e9-470c-be32-c5e934d0014d" extendedConfigurationObject="c95019eb-d1bc-49d0-9141-f1aa65629dc9">
+      <name>Цвет</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.ТН_ЦветаОформления</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+  </tabularSections>
+  <forms uuid="1b93767e-0bbb-4731-9e94-6182176b0a49">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

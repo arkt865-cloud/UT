@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоШтатныхЕдиниц</dataPath>
+			<field>КоличествоШтатныхЕдиниц</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Магазин</dataPath>
+			<field>Магазин</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗаказКлиента</dataPath>
+			<field>ЗаказКлиента</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВремяОкончанияВыкладки</dataPath>
+			<field>ВремяОкончанияВыкладки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НормативВремениВыкладки</dataPath>
+			<field>НормативВремениВыкладки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НормативВремениРазгрузки</dataPath>
+			<field>НормативВремениРазгрузки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВремяНачалаВыкладки</dataPath>
+			<field>ВремяНачалаВыкладки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НормативВыкладкиВыполнен</dataPath>
+			<field>НормативВыкладкиВыполнен</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВремяДоставки</dataPath>
+			<field>ВремяДоставки</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НормативРазгрузкиВыполнен</dataPath>
+			<field>НормативРазгрузкиВыполнен</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НормативВремениДоставкиВыполнен</dataPath>
+			<field>НормативВремениДоставкиВыполнен</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НомерЗаказаДомино</dataPath>
+			<field>НомерЗаказаДомино</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	ТН_ДанныеПоВыполнениюВремениНормативов.Магазин КАК Магазин,
+	ТН_ДанныеПоВыполнениюВремениНормативов.ЗаказКлиента КАК ЗаказКлиента,
+	ТН_ДанныеПоВыполнениюВремениНормативов.КоличествоШтатныхЕдиниц КАК КоличествоШтатныхЕдиниц,
+	ТН_ДанныеПоВыполнениюВремениНормативов.НормативВремениВыкладки КАК НормативВремениВыкладки,
+	ТН_ДанныеПоВыполнениюВремениНормативов.НормативВремениРазгрузки КАК НормативВремениРазгрузки,
+	ТН_ДанныеПоВыполнениюВремениНормативов.ВремяНачалаВыкладки КАК ВремяНачалаВыкладки,
+	ТН_ДанныеПоВыполнениюВремениНормативов.ВремяДоставки КАК ВремяДоставки,
+	ТН_ДанныеПоВыполнениюВремениНормативов.ВремяОкончанияВыкладки КАК ВремяОкончанияВыкладки,
+	ТН_ДанныеПоВыполнениюВремениНормативов.НормативВыкладкиВыполнен КАК НормативВыкладкиВыполнен,
+	ТН_ДанныеПоВыполнениюВремениНормативов.НормативРазгрузкиВыполнен КАК НормативРазгрузкиВыполнен,
+	ТН_ДанныеПоВыполнениюВремениНормативов.НормативВремениДоставкиВыполнен КАК НормативВремениДоставкиВыполнен,
+	ТН_ДанныеПоВыполнениюВремениНормативов.НомерЗаказаДомино КАК НомерЗаказаДомино
+ИЗ
+	РегистрСведений.ТН_ДанныеПоВыполнениюВремениНормативов КАК ТН_ДанныеПоВыполнениюВремениНормативов</query>
+	</dataSet>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Магазин</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоШтатныхЕдиниц</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НомерЗаказаДомино</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ЗаказКлиента</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВремяДоставки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВремяНачалаВыкладки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВремяОкончанияВыкладки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НормативВремениДоставкиВыполнен</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НормативВремениВыкладки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НормативВыкладкиВыполнен</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НормативВремениРазгрузки</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НормативРазгрузкиВыполнен</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Магазин</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>b756c1e5-65b1-4235-bd09-feca5c78b8f4</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ЗаказКлиента</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>468b83c0-35d0-437f-9dc3-45f65a6847b4</dcsset:userSettingID>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>ВремяДоставки</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Магазин</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+				<dcsset:item xsi:type="dcsset:StructureItemGroup">
+					<dcsset:order>
+						<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+					</dcsset:order>
+					<dcsset:selection>
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+					</dcsset:selection>
+				</dcsset:item>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

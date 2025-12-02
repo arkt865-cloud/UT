@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e7fbaf4b-826a-46dd-8ab3-08fd29547b4e" extendedConfigurationObject="22163f5e-b24b-429b-a671-2b293a8a2f80">
+  <producedTypes>
+    <objectType typeId="b40b8dc1-4d8b-43f9-a98a-393e4a2ec859" valueTypeId="747b6f8d-a741-4858-b176-a0031fb906b5"/>
+    <refType typeId="a38442fc-bd8b-4186-bf62-93ccab8a2561" valueTypeId="8a146c9d-92d4-4549-8987-004544ecc11f"/>
+    <selectionType typeId="21b13aff-d535-42c8-9e8d-4000fb0a463c" valueTypeId="ce186a90-b4ad-4f2c-8f93-87579643fee7"/>
+    <listType typeId="63fdae0d-32db-4589-956b-a4e5d2974252" valueTypeId="3ed417d8-8c08-434c-a811-2c9fbbc3d94d"/>
+    <managerType typeId="37fa6a8b-29de-42fa-be14-c808907eb629" valueTypeId="d9fce94e-2d14-430a-9679-59a2cdf20895"/>
+  </producedTypes>
+  <name>ТранспортнаяНакладная</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:Document>

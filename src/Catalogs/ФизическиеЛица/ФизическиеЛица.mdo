@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2367728f-c77b-43a6-98d4-91e98c64dc99" extendedConfigurationObject="92d7cba0-7873-47d5-9b94-61cc91a45609">
+  <producedTypes>
+    <objectType typeId="ab5649e5-2193-4c53-bf36-0de34a5941f9" valueTypeId="d05bbe85-9b29-40a0-948d-778d864b698f"/>
+    <refType typeId="cdc50255-bc99-4929-becf-732cd8731cc7" valueTypeId="76eb3397-61a3-4dd8-980b-847458c7c350"/>
+    <selectionType typeId="ba7b957b-655a-433f-8137-6bbc28f79966" valueTypeId="65bfdef0-3f27-4c6c-85d8-80d28ab8958c"/>
+    <listType typeId="b5181ee3-b827-4140-893f-42e6e0785517" valueTypeId="58e39806-e3a5-40e8-8dde-5f7eb3091e89"/>
+    <managerType typeId="d197c493-1f5b-4b35-afd1-d353e372907b" valueTypeId="aaedb6f8-1d4e-4cda-a065-3635d9f9c1c4"/>
+  </producedTypes>
+  <name>ФизическиеЛица</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <attributes uuid="d7060a06-6af3-487c-b107-4af697d88c41" extendedConfigurationObject="bb489c49-e459-4a14-952c-6ce0b4c7c325">
+    <name>ТН_КодДомино</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>20</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <forms uuid="2ffa8a70-3469-4940-b8ec-5f45ec418eb2" extendedConfigurationObject="a71e23ed-c886-42df-a6cd-f913b67b72ef">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="935440f1-1fe4-40de-8f53-6e815f95a25c" extendedConfigurationObject="d78b4fa3-2131-42fc-a510-d9999eac4546">
+  <producedTypes>
+    <refType typeId="6a2e0ccd-2c57-4224-b10a-5927c8207144" valueTypeId="66a657b4-576c-45b0-8a8c-d372dc805efd"/>
+    <listType typeId="6a67f8e3-0f9c-431c-9446-5994a2d10beb" valueTypeId="ea7be136-81e1-4a64-a089-3188a1e19c6f"/>
+    <managerType typeId="cba3e076-3ac7-43aa-9049-f324a7f38584" valueTypeId="999d801b-15b7-4b33-a40e-3ea8ff5e4c87"/>
+  </producedTypes>
+  <name>ТипыШтрихкодов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="53849d6b-eb40-4ef5-a5dd-d7a3557551e1" extendedConfigurationObject="b27c49b2-c05e-4410-85b4-21569a8655ff">
+    <name>QR</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="bc825aa4-aaf3-4aa6-99ad-d34e747663ae" extendedConfigurationObject="1d31cc0e-ba00-4d1f-8ecf-87988bfa6e66">
+    <name>GS1_DataMatrix</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="c356a416-d729-4b8d-be1a-e60d5f4dea75" extendedConfigurationObject="0115ea3d-c0a8-4e10-962e-aaf4e33bca1a">
+    <name>DataMatrix</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

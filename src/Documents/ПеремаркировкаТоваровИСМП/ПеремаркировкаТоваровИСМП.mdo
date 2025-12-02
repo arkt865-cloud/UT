@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="25e05dc7-1e33-407e-8bfc-d0a4ed300f17" extendedConfigurationObject="8ee14ec2-ccd5-40a4-9865-39e13d6790d5">
+  <producedTypes>
+    <objectType typeId="b8859f22-9997-42a6-9b09-c6b5cd9f1dd8" valueTypeId="be607b4d-e022-454b-8433-2a7f978b075d"/>
+    <refType typeId="533e9bc2-66d3-48fa-8a97-a2cb6fda5275" valueTypeId="df17e8e8-b4ad-48ac-b5bb-0e24e35ae78a"/>
+    <selectionType typeId="7969a7a1-e971-488f-8e97-4fcf7922ad8b" valueTypeId="34dd432d-b512-4964-a1f0-e3d4c2385029"/>
+    <listType typeId="ab6a991d-48df-429f-8c0f-b0c04683653d" valueTypeId="33fd9934-e312-42c0-a767-8295a44e6a45"/>
+    <managerType typeId="e01ae0cb-966a-4d9d-81f1-77c1caf67eaf" valueTypeId="72290752-50cb-48fa-955a-a49c50872671"/>
+  </producedTypes>
+  <name>ПеремаркировкаТоваровИСМП</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="af7d9c37-c004-4e86-bb6c-dd5199826c57">
+    <name>ЛА_ФормаПодбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма подбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="4a0aa389-a10f-45bd-9d24-94ace06e0ff0" extendedConfigurationObject="d739c2e9-7014-43b7-a4f9-4662c722f78f">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

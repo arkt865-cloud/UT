@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="de17a269-fdbc-4e77-968c-766434969072">
+  <name>ТН_ПодключенияКБазам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подключения к базам</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

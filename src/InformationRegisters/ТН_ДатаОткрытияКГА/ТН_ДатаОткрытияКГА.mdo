@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9ea934e2-ea81-46be-8887-330003f72842" extendedConfigurationObject="01bfedf0-6451-4447-bf1f-a00d9ad11a4d">
+  <producedTypes>
+    <selectionType typeId="21c84290-372b-4897-a38d-7eb079df50e9" valueTypeId="2161f3fa-a7c3-4273-8519-f6662b257ab8"/>
+    <listType typeId="920a364f-7fab-4f47-85b8-ddbf5d894cf5" valueTypeId="bb7bdcdd-9e2d-47d9-8c79-efebfab9d16a"/>
+    <managerType typeId="f7ca1a24-a30e-46a5-8afa-6079e1e177fe" valueTypeId="594e9a1a-bafb-491f-8d4f-6daee51025ed"/>
+    <recordSetType typeId="aa624104-f4ac-4b9c-88aa-5a47549d52ee" valueTypeId="1a369234-d61d-4e83-99cc-5a9236b47f71"/>
+    <recordKeyType typeId="a3dfa019-9d9f-4ee4-9534-5bda564fb8d3" valueTypeId="564ed7b7-c0b0-46a6-8773-d831d52d40b9"/>
+    <recordType typeId="bf3bc7ec-464d-446e-8e9a-db54f14105fe" valueTypeId="3ae5ad1f-0ce1-4773-8866-c07473f9c261"/>
+    <recordManagerType typeId="43f85c76-39bc-4d43-b0d1-80bbab360316" valueTypeId="16fb15b7-ee18-4da9-8e54-0f48f4285411"/>
+  </producedTypes>
+  <name>ТН_ДатаОткрытияКГА</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <resources uuid="870e69f0-65f4-47ce-ae0e-4daf25e1e45c" extendedConfigurationObject="810efa3a-5c68-4b12-8de8-9db118debaf1">
+    <name>ДатаОткрытияКГА</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <resources uuid="9b5411c9-b95d-463e-b543-e1eea00dc3a6" extendedConfigurationObject="b9c033a0-cdb7-467a-9c8a-52bfa8391c67">
+    <name>ДатаЗакрытияКГА</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>Date</type>
+        </types>
+        <dateQualifiers>
+          <dateFractions>Date</dateFractions>
+        </dateQualifiers>
+      </typeExtension>
+    </extension>
+  </resources>
+  <dimensions uuid="0c0c27bf-1499-4437-816d-a1cd15c318c3" extendedConfigurationObject="eb8d5b58-17bb-4e43-9351-a2d57c20cebf">
+    <name>КубГруппыАнализа</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>CatalogRef.ТН_КубыГруппыАнализа</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

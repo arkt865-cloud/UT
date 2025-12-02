@@ -1,0 +1,1506 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://schemas.xmlsoap.org/wsdl/"
+		xmlns:soap12bind="http://schemas.xmlsoap.org/wsdl/soap12/"
+		xmlns:soapbind="http://schemas.xmlsoap.org/wsdl/soap/"
+		xmlns:tns="http://plugins.operday.ERPIntegration.crystals.ru/"
+		xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy"
+		xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd"
+		xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+		xmlns:xsd1="http://plugins.operday.ERPIntegration.crystals.ru/"
+		name="FiscalInfoExportService"
+		targetNamespace="http://plugins.operday.ERPIntegration.crystals.ru/">
+	<types>
+		<xs:schema xmlns:ns1="http://schemas.xmlsoap.org/soap/http"
+				xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/"
+				xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/"
+				xmlns:xs="http://www.w3.org/2001/XMLSchema"
+				elementFormDefault="unqualified"
+				targetNamespace="http://plugins.operday.ERPIntegration.crystals.ru/"
+				version="1.0">
+			<xs:element name="getCancelledPurchasesByOperDay"
+					type="xsd1:getCancelledPurchasesByOperDay"/>
+			<xs:element name="getCancelledPurchasesByOperDayResponse"
+					type="xsd1:getCancelledPurchasesByOperDayResponse"/>
+			<xs:element name="getCancelledPurchasesByParams"
+					type="xsd1:getCancelledPurchasesByParams"/>
+			<xs:element name="getCancelledPurchasesByParamsResponse"
+					type="xsd1:getCancelledPurchasesByParamsResponse"/>
+			<xs:element name="getFullPurchasesByParams"
+					type="xsd1:getFullPurchasesByParams"/>
+			<xs:element name="getFullPurchasesByParamsResponse"
+					type="xsd1:getFullPurchasesByParamsResponse"/>
+			<xs:element name="getIntroductionsByOperday"
+					type="xsd1:getIntroductionsByOperday"/>
+			<xs:element name="getIntroductionsByOperdayResponse"
+					type="xsd1:getIntroductionsByOperdayResponse"/>
+			<xs:element name="getIntroductionsByPeriod"
+					type="xsd1:getIntroductionsByPeriod"/>
+			<xs:element name="getIntroductionsByPeriodResponse"
+					type="xsd1:getIntroductionsByPeriodResponse"/>
+			<xs:element name="getLoyResultsByPeriod"
+					type="xsd1:getLoyResultsByPeriod"/>
+			<xs:element name="getLoyResultsByPeriodAndProduct"
+					type="xsd1:getLoyResultsByPeriodAndProduct"/>
+			<xs:element name="getLoyResultsByPeriodAndProductResponse"
+					type="xsd1:getLoyResultsByPeriodAndProductResponse"/>
+			<xs:element name="getLoyResultsByPeriodAndShift"
+					type="xsd1:getLoyResultsByPeriodAndShift"/>
+			<xs:element name="getLoyResultsByPeriodAndShiftResponse"
+					type="xsd1:getLoyResultsByPeriodAndShiftResponse"/>
+			<xs:element name="getLoyResultsByPeriodResponse"
+					type="xsd1:getLoyResultsByPeriodResponse"/>
+			<xs:element name="getNewFullPurchasesByOperDay"
+					type="xsd1:getNewFullPurchasesByOperDay"/>
+			<xs:element name="getNewFullPurchasesByOperDayResponse"
+					type="xsd1:getNewFullPurchasesByOperDayResponse"/>
+			<xs:element name="getNewPurchasesByOperDay"
+					type="xsd1:getNewPurchasesByOperDay"/>
+			<xs:element name="getNewPurchasesByOperDayResponse"
+					type="xsd1:getNewPurchasesByOperDayResponse"/>
+			<xs:element name="getNewPurchasesByParams"
+					type="xsd1:getNewPurchasesByParams"/>
+			<xs:element name="getNewPurchasesByParamsResponse"
+					type="xsd1:getNewPurchasesByParamsResponse"/>
+			<xs:element name="getNewZReportsByOperDay"
+					type="xsd1:getNewZReportsByOperDay"/>
+			<xs:element name="getNewZReportsByOperDayResponse"
+					type="xsd1:getNewZReportsByOperDayResponse"/>
+			<xs:element name="getNewZReportsByParams"
+					type="xsd1:getNewZReportsByParams"/>
+			<xs:element name="getNewZReportsByParamsResponse"
+					type="xsd1:getNewZReportsByParamsResponse"/>
+			<xs:element name="getNonFiscalDocsByParams"
+					type="xsd1:getNonFiscalDocsByParams"/>
+			<xs:element name="getNonFiscalDocsByParamsResponse"
+					type="xsd1:getNonFiscalDocsByParamsResponse"/>
+			<xs:element name="getPurchasesByOperDay"
+					type="xsd1:getPurchasesByOperDay"/>
+			<xs:element name="getPurchasesByOperDayData"
+					type="xsd1:getPurchasesByOperDayData"/>
+			<xs:element name="getPurchasesByOperDayDataResponse"
+					type="xsd1:getPurchasesByOperDayDataResponse"/>
+			<xs:element name="getPurchasesByOperDayResponse"
+					type="xsd1:getPurchasesByOperDayResponse"/>
+			<xs:element name="getPurchasesByParams"
+					type="xsd1:getPurchasesByParams"/>
+			<xs:element name="getPurchasesByParamsResponse"
+					type="xsd1:getPurchasesByParamsResponse"/>
+			<xs:element name="getPurchasesByPeriod"
+					type="xsd1:getPurchasesByPeriod"/>
+			<xs:element name="getPurchasesByPeriodAndProduct"
+					type="xsd1:getPurchasesByPeriodAndProduct"/>
+			<xs:element name="getPurchasesByPeriodAndProductResponse"
+					type="xsd1:getPurchasesByPeriodAndProductResponse"/>
+			<xs:element name="getPurchasesByPeriodResponse"
+					type="xsd1:getPurchasesByPeriodResponse"/>
+			<xs:element name="getReportDeferredByOperDay"
+					type="xsd1:getReportDeferredByOperDay"/>
+			<xs:element name="getReportDeferredByOperDayResponse"
+					type="xsd1:getReportDeferredByOperDayResponse"/>
+			<xs:element name="getReportDeferredByParams"
+					type="xsd1:getReportDeferredByParams"/>
+			<xs:element name="getReportDeferredByParamsResponse"
+					type="xsd1:getReportDeferredByParamsResponse"/>
+			<xs:element name="getSalesReportByDay"
+					type="xsd1:getSalesReportByDay"/>
+			<xs:element name="getSalesReportByDayResponse"
+					type="xsd1:getSalesReportByDayResponse"/>
+			<xs:element name="getSalesReportOperDay"
+					type="xsd1:getSalesReportOperDay"/>
+			<xs:element name="getSalesReportOperDayResponse"
+					type="xsd1:getSalesReportOperDayResponse"/>
+			<xs:element name="getSalesReportWithTax"
+					type="xsd1:getSalesReportWithTax"/>
+			<xs:element name="getSalesReportWithTaxResponse"
+					type="xsd1:getSalesReportWithTaxResponse"/>
+			<xs:element name="getWithdrawalsByOperday"
+					type="xsd1:getWithdrawalsByOperday"/>
+			<xs:element name="getWithdrawalsByOperdayResponse"
+					type="xsd1:getWithdrawalsByOperdayResponse"/>
+			<xs:element name="getWithdrawalsByPeriod"
+					type="xsd1:getWithdrawalsByPeriod"/>
+			<xs:element name="getWithdrawalsByPeriodResponse"
+					type="xsd1:getWithdrawalsByPeriodResponse"/>
+			<xs:element name="getZReportsByOperDay"
+					type="xsd1:getZReportsByOperDay"/>
+			<xs:element name="getZReportsByOperDayData"
+					type="xsd1:getZReportsByOperDayData"/>
+			<xs:element name="getZReportsByOperDayDataResponse"
+					type="xsd1:getZReportsByOperDayDataResponse"/>
+			<xs:element name="getZReportsByOperDayResponse"
+					type="xsd1:getZReportsByOperDayResponse"/>
+			<xs:element name="getZReportsByParams"
+					type="xsd1:getZReportsByParams"/>
+			<xs:element name="getZReportsByParamsResponse"
+					type="xsd1:getZReportsByParamsResponse"/>
+			<xs:element name="getZReportsByPeriod"
+					type="xsd1:getZReportsByPeriod"/>
+			<xs:element name="getZReportsByPeriodResponse"
+					type="xsd1:getZReportsByPeriodResponse"/>
+			<xs:element name="init"
+					type="xsd1:init"/>
+			<xs:element name="initResponse"
+					type="xsd1:initResponse"/>
+			<xs:element name="sales"
+					type="xsd1:SalesXml"/>
+			<xs:element name="salesReportByDayResponse"
+					type="xsd1:salesReportByDayResponse"/>
+			<xs:complexType name="getPurchasesByPeriodAndProduct">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="fromDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="toDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="goodsCode"
+							type="xs:string"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getPurchasesByPeriodAndProductResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getZReportsByParams">
+				<xs:sequence>
+					<xs:element name="dateOperDay"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="shiftNumber"
+							type="xs:long"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getZReportsByParamsResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getLoyResultsByPeriod">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="fromDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="toDate"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getLoyResultsByPeriodResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getZReportsByPeriod">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="fromDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="toDate"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getZReportsByPeriodResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNewFullPurchasesByOperDay">
+				<xs:sequence>
+					<xs:element maxOccurs="unbounded"
+							minOccurs="0"
+							name="arrayOfParams"
+							type="xs:anyType"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNewFullPurchasesByOperDayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getPurchasesByOperDay">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="dateOperDay"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getPurchasesByOperDayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getZReportsByOperDay">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="dateOperDay"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getZReportsByOperDayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getCancelledPurchasesByOperDay">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="dateOperDay"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getCancelledPurchasesByOperDayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getLoyResultsByPeriodAndProduct">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="fromDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="toDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="goodsCode"
+							type="xs:string"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getLoyResultsByPeriodAndProductResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getPurchasesByPeriod">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="fromDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="toDate"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getPurchasesByPeriodResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNewPurchasesByParams">
+				<xs:sequence>
+					<xs:element name="dateOperDay"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="shiftNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="purchaseNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="limit"
+							type="xs:long"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNewPurchasesByParamsResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="init">
+				<xs:sequence/>
+			</xs:complexType>
+			<xs:complexType name="initResponse">
+				<xs:sequence/>
+			</xs:complexType>
+			<xs:complexType name="getNewPurchasesByOperDay">
+				<xs:sequence>
+					<xs:element maxOccurs="unbounded"
+							minOccurs="0"
+							name="arrayOfParams"
+							type="xs:anyType"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNewPurchasesByOperDayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getPurchasesByParams">
+				<xs:sequence>
+					<xs:element name="dateOperDay"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							nillable="true"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashNumber"
+							nillable="true"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="shiftNumber"
+							nillable="true"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="purchaseNumber"
+							nillable="true"
+							type="xs:long"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getPurchasesByParamsResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getLoyResultsByPeriodAndShift">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="fromDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="toDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="shiftNumber"
+							type="xs:long"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getLoyResultsByPeriodAndShiftResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getWithdrawalsByPeriod">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="fromDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="toDate"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getWithdrawalsByPeriodResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNewZReportsByParams">
+				<xs:sequence>
+					<xs:element name="dateOperDay"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="shiftNumber"
+							type="xs:long"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNewZReportsByParamsResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getIntroductionsByOperday">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="operday"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getIntroductionsByOperdayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getIntroductionsByPeriod">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="fromDate"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="toDate"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getIntroductionsByPeriodResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getWithdrawalsByOperday">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="operday"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getWithdrawalsByOperdayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNewZReportsByOperDay">
+				<xs:sequence>
+					<xs:element maxOccurs="unbounded"
+							minOccurs="0"
+							name="arrayOfParams"
+							type="xs:anyType"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNewZReportsByOperDayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getPurchasesByOperDayData">
+				<xs:sequence>
+					<xs:element name="Year"
+							type="xs:int"/>
+					<xs:element minOccurs="0"
+							name="Mobth"
+							type="xsd1:monthNames"/>
+					<xs:element name="Day"
+							type="xs:int"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getPurchasesByOperDayDataResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNonFiscalDocsByParams">
+				<xs:sequence>
+					<xs:element name="dateOperDay"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="shiftNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="purchaseNumber"
+							type="xs:long"/>
+					<xs:element name="type"
+							type="xs:string"/>
+					<xs:element name="status"
+							type="xs:string"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getNonFiscalDocsByParamsResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getCancelledPurchasesByParams">
+				<xs:sequence>
+					<xs:element name="dateOperDay"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							nillable="true"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashNumber"
+							nillable="true"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="shiftNumber"
+							nillable="true"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashierTabNo"
+							nillable="true"
+							type="xs:string"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getCancelledPurchasesByParamsResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getSalesReportOperDay">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="dateOperDay"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getSalesReportOperDayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getFullPurchasesByParams">
+				<xs:sequence>
+					<xs:element name="dateOperDay"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="shiftNumber"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="purchaseNumber"
+							type="xs:long"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getFullPurchasesByParamsResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getReportDeferredByParams">
+				<xs:sequence>
+					<xs:element name="dateOperDay"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							nillable="true"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashNumber"
+							nillable="true"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="shiftNumber"
+							nillable="true"
+							type="xs:long"/>
+					<xs:element minOccurs="0"
+							name="cashierTabNo"
+							nillable="true"
+							type="xs:string"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getReportDeferredByParamsResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getReportDeferredByOperDay">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="dateOperDay"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getReportDeferredByOperDayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getZReportsByOperDayData">
+				<xs:sequence>
+					<xs:element name="Year"
+							type="xs:int"/>
+					<xs:element minOccurs="0"
+							name="Mobth"
+							type="xsd1:monthNames"/>
+					<xs:element name="Day"
+							type="xs:int"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getZReportsByOperDayDataResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getSalesReportByDay">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="dateOperDay"
+							type="xs:dateTime"/>
+					<xs:element minOccurs="0"
+							name="shopNumber"
+							type="xs:string"/>
+					<xs:element minOccurs="0"
+							name="goodsCode"
+							type="xs:string"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getSalesReportByDayResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xsd1:salesReportByDayResponse"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="salesReportByDayResponse">
+				<xs:sequence>
+					<xs:element maxOccurs="unbounded"
+							minOccurs="0"
+							name="sales"
+							nillable="true"
+							type="xsd1:SalesXml"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="SalesXml">
+				<xs:sequence>
+					<xs:element maxOccurs="unbounded"
+							minOccurs="0"
+							name="position"
+							type="xsd1:position"/>
+				</xs:sequence>
+				<xs:attribute name="shop"
+						type="xs:integer"/>
+				<xs:attribute name="operationDay"
+						type="xs:string"/>
+			</xs:complexType>
+			<xs:complexType name="position">
+				<xs:sequence/>
+				<xs:attribute name="markingOfTheGood"
+						type="xs:string"/>
+				<xs:attribute name="name"
+						type="xs:string"/>
+				<xs:attribute name="count"
+						type="xs:long"
+						use="required"/>
+			</xs:complexType>
+			<xs:complexType name="getSalesReportWithTax">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="dateOperDay"
+							type="xs:dateTime"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:complexType name="getSalesReportWithTaxResponse">
+				<xs:sequence>
+					<xs:element minOccurs="0"
+							name="return"
+							type="xs:base64Binary"/>
+				</xs:sequence>
+			</xs:complexType>
+			<xs:simpleType name="monthNames">
+				<xs:restriction base="xs:string">
+					<xs:enumeration value="JANUARY"/>
+					<xs:enumeration value="FEBRUARY"/>
+					<xs:enumeration value="MARCH"/>
+					<xs:enumeration value="APRIL"/>
+					<xs:enumeration value="MAY"/>
+					<xs:enumeration value="JUNE"/>
+					<xs:enumeration value="JULY"/>
+					<xs:enumeration value="AUGUST"/>
+					<xs:enumeration value="SEPTEMBER"/>
+					<xs:enumeration value="OCTOBER"/>
+					<xs:enumeration value="NOVEMBER"/>
+					<xs:enumeration value="DECEMBER"/>
+				</xs:restriction>
+			</xs:simpleType>
+		</xs:schema>
+	</types>
+	<message name="getPurchasesByPeriodAndProduct">
+		<part name="parameters"
+				element="tns:getPurchasesByPeriodAndProduct"/>
+	</message>
+	<message name="getPurchasesByPeriodResponse">
+		<part name="parameters"
+				element="tns:getPurchasesByPeriodResponse"/>
+	</message>
+	<message name="getLoyResultsByPeriod">
+		<part name="parameters"
+				element="tns:getLoyResultsByPeriod"/>
+	</message>
+	<message name="getNewFullPurchasesByOperDayResponse">
+		<part name="parameters"
+				element="tns:getNewFullPurchasesByOperDayResponse"/>
+	</message>
+	<message name="getPurchasesByParamsResponse">
+		<part name="parameters"
+				element="tns:getPurchasesByParamsResponse"/>
+	</message>
+	<message name="getIntroductionsByOperdayResponse">
+		<part name="parameters"
+				element="tns:getIntroductionsByOperdayResponse"/>
+	</message>
+	<message name="getWithdrawalsByOperdayResponse">
+		<part name="parameters"
+				element="tns:getWithdrawalsByOperdayResponse"/>
+	</message>
+	<message name="getSalesReportWithTaxResponse">
+		<part name="parameters"
+				element="tns:getSalesReportWithTaxResponse"/>
+	</message>
+	<message name="getSalesReportByDayResponse">
+		<part name="parameters"
+				element="tns:getSalesReportByDayResponse"/>
+	</message>
+	<message name="getPurchasesByPeriod">
+		<part name="parameters"
+				element="tns:getPurchasesByPeriod"/>
+	</message>
+	<message name="initResponse">
+		<part name="parameters"
+				element="tns:initResponse"/>
+	</message>
+	<message name="getNewPurchasesByParams">
+		<part name="parameters"
+				element="tns:getNewPurchasesByParams"/>
+	</message>
+	<message name="init">
+		<part name="parameters"
+				element="tns:init"/>
+	</message>
+	<message name="getPurchasesByParams">
+		<part name="parameters"
+				element="tns:getPurchasesByParams"/>
+	</message>
+	<message name="getLoyResultsByPeriodAndShift">
+		<part name="parameters"
+				element="tns:getLoyResultsByPeriodAndShift"/>
+	</message>
+	<message name="getIntroductionsByOperday">
+		<part name="parameters"
+				element="tns:getIntroductionsByOperday"/>
+	</message>
+	<message name="getIntroductionsByPeriodResponse">
+		<part name="parameters"
+				element="tns:getIntroductionsByPeriodResponse"/>
+	</message>
+	<message name="getLoyResultsByPeriodResponse">
+		<part name="parameters"
+				element="tns:getLoyResultsByPeriodResponse"/>
+	</message>
+	<message name="getSalesReportOperDayResponse">
+		<part name="parameters"
+				element="tns:getSalesReportOperDayResponse"/>
+	</message>
+	<message name="getPurchasesByOperDayDataResponse">
+		<part name="parameters"
+				element="tns:getPurchasesByOperDayDataResponse"/>
+	</message>
+	<message name="getWithdrawalsByOperday">
+		<part name="parameters"
+				element="tns:getWithdrawalsByOperday"/>
+	</message>
+	<message name="getCancelledPurchasesByOperDayResponse">
+		<part name="parameters"
+				element="tns:getCancelledPurchasesByOperDayResponse"/>
+	</message>
+	<message name="getNonFiscalDocsByParamsResponse">
+		<part name="parameters"
+				element="tns:getNonFiscalDocsByParamsResponse"/>
+	</message>
+	<message name="getReportDeferredByParamsResponse">
+		<part name="parameters"
+				element="tns:getReportDeferredByParamsResponse"/>
+	</message>
+	<message name="getNewZReportsByOperDay">
+		<part name="parameters"
+				element="tns:getNewZReportsByOperDay"/>
+	</message>
+	<message name="getFullPurchasesByParamsResponse">
+		<part name="parameters"
+				element="tns:getFullPurchasesByParamsResponse"/>
+	</message>
+	<message name="getNonFiscalDocsByParams">
+		<part name="parameters"
+				element="tns:getNonFiscalDocsByParams"/>
+	</message>
+	<message name="getSalesReportOperDay">
+		<part name="parameters"
+				element="tns:getSalesReportOperDay"/>
+	</message>
+	<message name="getLoyResultsByPeriodAndShiftResponse">
+		<part name="parameters"
+				element="tns:getLoyResultsByPeriodAndShiftResponse"/>
+	</message>
+	<message name="getCancelledPurchasesByParamsResponse">
+		<part name="parameters"
+				element="tns:getCancelledPurchasesByParamsResponse"/>
+	</message>
+	<message name="getReportDeferredByOperDay">
+		<part name="parameters"
+				element="tns:getReportDeferredByOperDay"/>
+	</message>
+	<message name="getZReportsByOperDayData">
+		<part name="parameters"
+				element="tns:getZReportsByOperDayData"/>
+	</message>
+	<message name="getSalesReportByDay">
+		<part name="parameters"
+				element="tns:getSalesReportByDay"/>
+	</message>
+	<message name="getSalesReportWithTax">
+		<part name="parameters"
+				element="tns:getSalesReportWithTax"/>
+	</message>
+	<message name="getZReportsByParamsResponse">
+		<part name="parameters"
+				element="tns:getZReportsByParamsResponse"/>
+	</message>
+	<message name="getReportDeferredByOperDayResponse">
+		<part name="parameters"
+				element="tns:getReportDeferredByOperDayResponse"/>
+	</message>
+	<message name="getZReportsByParams">
+		<part name="parameters"
+				element="tns:getZReportsByParams"/>
+	</message>
+	<message name="getZReportsByPeriod">
+		<part name="parameters"
+				element="tns:getZReportsByPeriod"/>
+	</message>
+	<message name="getNewFullPurchasesByOperDay">
+		<part name="parameters"
+				element="tns:getNewFullPurchasesByOperDay"/>
+	</message>
+	<message name="getPurchasesByOperDay">
+		<part name="parameters"
+				element="tns:getPurchasesByOperDay"/>
+	</message>
+	<message name="getZReportsByOperDay">
+		<part name="parameters"
+				element="tns:getZReportsByOperDay"/>
+	</message>
+	<message name="getZReportsByPeriodResponse">
+		<part name="parameters"
+				element="tns:getZReportsByPeriodResponse"/>
+	</message>
+	<message name="getCancelledPurchasesByOperDay">
+		<part name="parameters"
+				element="tns:getCancelledPurchasesByOperDay"/>
+	</message>
+	<message name="getLoyResultsByPeriodAndProduct">
+		<part name="parameters"
+				element="tns:getLoyResultsByPeriodAndProduct"/>
+	</message>
+	<message name="getNewZReportsByParamsResponse">
+		<part name="parameters"
+				element="tns:getNewZReportsByParamsResponse"/>
+	</message>
+	<message name="getNewPurchasesByOperDay">
+		<part name="parameters"
+				element="tns:getNewPurchasesByOperDay"/>
+	</message>
+	<message name="getWithdrawalsByPeriod">
+		<part name="parameters"
+				element="tns:getWithdrawalsByPeriod"/>
+	</message>
+	<message name="getWithdrawalsByPeriodResponse">
+		<part name="parameters"
+				element="tns:getWithdrawalsByPeriodResponse"/>
+	</message>
+	<message name="getNewZReportsByParams">
+		<part name="parameters"
+				element="tns:getNewZReportsByParams"/>
+	</message>
+	<message name="getNewZReportsByOperDayResponse">
+		<part name="parameters"
+				element="tns:getNewZReportsByOperDayResponse"/>
+	</message>
+	<message name="getZReportsByOperDayDataResponse">
+		<part name="parameters"
+				element="tns:getZReportsByOperDayDataResponse"/>
+	</message>
+	<message name="getZReportsByOperDayResponse">
+		<part name="parameters"
+				element="tns:getZReportsByOperDayResponse"/>
+	</message>
+	<message name="getIntroductionsByPeriod">
+		<part name="parameters"
+				element="tns:getIntroductionsByPeriod"/>
+	</message>
+	<message name="getPurchasesByPeriodAndProductResponse">
+		<part name="parameters"
+				element="tns:getPurchasesByPeriodAndProductResponse"/>
+	</message>
+	<message name="getLoyResultsByPeriodAndProductResponse">
+		<part name="parameters"
+				element="tns:getLoyResultsByPeriodAndProductResponse"/>
+	</message>
+	<message name="getPurchasesByOperDayData">
+		<part name="parameters"
+				element="tns:getPurchasesByOperDayData"/>
+	</message>
+	<message name="getCancelledPurchasesByParams">
+		<part name="parameters"
+				element="tns:getCancelledPurchasesByParams"/>
+	</message>
+	<message name="getPurchasesByOperDayResponse">
+		<part name="parameters"
+				element="tns:getPurchasesByOperDayResponse"/>
+	</message>
+	<message name="getNewPurchasesByParamsResponse">
+		<part name="parameters"
+				element="tns:getNewPurchasesByParamsResponse"/>
+	</message>
+	<message name="getFullPurchasesByParams">
+		<part name="parameters"
+				element="tns:getFullPurchasesByParams"/>
+	</message>
+	<message name="getReportDeferredByParams">
+		<part name="parameters"
+				element="tns:getReportDeferredByParams"/>
+	</message>
+	<message name="getNewPurchasesByOperDayResponse">
+		<part name="parameters"
+				element="tns:getNewPurchasesByOperDayResponse"/>
+	</message>
+	<portType name="FiscalInfoExport">
+		<operation name="getPurchasesByPeriodAndProduct">
+			<input name="getPurchasesByPeriodAndProduct"
+					message="tns:getPurchasesByPeriodAndProduct"/>
+			<output name="getPurchasesByPeriodAndProductResponse"
+					message="tns:getPurchasesByPeriodAndProductResponse"/>
+		</operation>
+		<operation name="getZReportsByParams">
+			<input name="getZReportsByParams"
+					message="tns:getZReportsByParams"/>
+			<output name="getZReportsByParamsResponse"
+					message="tns:getZReportsByParamsResponse"/>
+		</operation>
+		<operation name="getLoyResultsByPeriod">
+			<input name="getLoyResultsByPeriod"
+					message="tns:getLoyResultsByPeriod"/>
+			<output name="getLoyResultsByPeriodResponse"
+					message="tns:getLoyResultsByPeriodResponse"/>
+		</operation>
+		<operation name="getZReportsByPeriod">
+			<input name="getZReportsByPeriod"
+					message="tns:getZReportsByPeriod"/>
+			<output name="getZReportsByPeriodResponse"
+					message="tns:getZReportsByPeriodResponse"/>
+		</operation>
+		<operation name="getNewFullPurchasesByOperDay">
+			<input name="getNewFullPurchasesByOperDay"
+					message="tns:getNewFullPurchasesByOperDay"/>
+			<output name="getNewFullPurchasesByOperDayResponse"
+					message="tns:getNewFullPurchasesByOperDayResponse"/>
+		</operation>
+		<operation name="getPurchasesByOperDay">
+			<input name="getPurchasesByOperDay"
+					message="tns:getPurchasesByOperDay"/>
+			<output name="getPurchasesByOperDayResponse"
+					message="tns:getPurchasesByOperDayResponse"/>
+		</operation>
+		<operation name="getZReportsByOperDay">
+			<input name="getZReportsByOperDay"
+					message="tns:getZReportsByOperDay"/>
+			<output name="getZReportsByOperDayResponse"
+					message="tns:getZReportsByOperDayResponse"/>
+		</operation>
+		<operation name="getCancelledPurchasesByOperDay">
+			<input name="getCancelledPurchasesByOperDay"
+					message="tns:getCancelledPurchasesByOperDay"/>
+			<output name="getCancelledPurchasesByOperDayResponse"
+					message="tns:getCancelledPurchasesByOperDayResponse"/>
+		</operation>
+		<operation name="getLoyResultsByPeriodAndProduct">
+			<input name="getLoyResultsByPeriodAndProduct"
+					message="tns:getLoyResultsByPeriodAndProduct"/>
+			<output name="getLoyResultsByPeriodAndProductResponse"
+					message="tns:getLoyResultsByPeriodAndProductResponse"/>
+		</operation>
+		<operation name="getPurchasesByPeriod">
+			<input name="getPurchasesByPeriod"
+					message="tns:getPurchasesByPeriod"/>
+			<output name="getPurchasesByPeriodResponse"
+					message="tns:getPurchasesByPeriodResponse"/>
+		</operation>
+		<operation name="getNewPurchasesByParams">
+			<input name="getNewPurchasesByParams"
+					message="tns:getNewPurchasesByParams"/>
+			<output name="getNewPurchasesByParamsResponse"
+					message="tns:getNewPurchasesByParamsResponse"/>
+		</operation>
+		<operation name="init">
+			<input name="init"
+					message="tns:init"/>
+			<output name="initResponse"
+					message="tns:initResponse"/>
+		</operation>
+		<operation name="getNewPurchasesByOperDay">
+			<input name="getNewPurchasesByOperDay"
+					message="tns:getNewPurchasesByOperDay"/>
+			<output name="getNewPurchasesByOperDayResponse"
+					message="tns:getNewPurchasesByOperDayResponse"/>
+		</operation>
+		<operation name="getPurchasesByParams">
+			<input name="getPurchasesByParams"
+					message="tns:getPurchasesByParams"/>
+			<output name="getPurchasesByParamsResponse"
+					message="tns:getPurchasesByParamsResponse"/>
+		</operation>
+		<operation name="getLoyResultsByPeriodAndShift">
+			<input name="getLoyResultsByPeriodAndShift"
+					message="tns:getLoyResultsByPeriodAndShift"/>
+			<output name="getLoyResultsByPeriodAndShiftResponse"
+					message="tns:getLoyResultsByPeriodAndShiftResponse"/>
+		</operation>
+		<operation name="getWithdrawalsByPeriod">
+			<input name="getWithdrawalsByPeriod"
+					message="tns:getWithdrawalsByPeriod"/>
+			<output name="getWithdrawalsByPeriodResponse"
+					message="tns:getWithdrawalsByPeriodResponse"/>
+		</operation>
+		<operation name="getNewZReportsByParams">
+			<input name="getNewZReportsByParams"
+					message="tns:getNewZReportsByParams"/>
+			<output name="getNewZReportsByParamsResponse"
+					message="tns:getNewZReportsByParamsResponse"/>
+		</operation>
+		<operation name="getIntroductionsByOperday">
+			<input name="getIntroductionsByOperday"
+					message="tns:getIntroductionsByOperday"/>
+			<output name="getIntroductionsByOperdayResponse"
+					message="tns:getIntroductionsByOperdayResponse"/>
+		</operation>
+		<operation name="getIntroductionsByPeriod">
+			<input name="getIntroductionsByPeriod"
+					message="tns:getIntroductionsByPeriod"/>
+			<output name="getIntroductionsByPeriodResponse"
+					message="tns:getIntroductionsByPeriodResponse"/>
+		</operation>
+		<operation name="getWithdrawalsByOperday">
+			<input name="getWithdrawalsByOperday"
+					message="tns:getWithdrawalsByOperday"/>
+			<output name="getWithdrawalsByOperdayResponse"
+					message="tns:getWithdrawalsByOperdayResponse"/>
+		</operation>
+		<operation name="getNewZReportsByOperDay">
+			<input name="getNewZReportsByOperDay"
+					message="tns:getNewZReportsByOperDay"/>
+			<output name="getNewZReportsByOperDayResponse"
+					message="tns:getNewZReportsByOperDayResponse"/>
+		</operation>
+		<operation name="getPurchasesByOperDayData">
+			<input name="getPurchasesByOperDayData"
+					message="tns:getPurchasesByOperDayData"/>
+			<output name="getPurchasesByOperDayDataResponse"
+					message="tns:getPurchasesByOperDayDataResponse"/>
+		</operation>
+		<operation name="getNonFiscalDocsByParams">
+			<input name="getNonFiscalDocsByParams"
+					message="tns:getNonFiscalDocsByParams"/>
+			<output name="getNonFiscalDocsByParamsResponse"
+					message="tns:getNonFiscalDocsByParamsResponse"/>
+		</operation>
+		<operation name="getCancelledPurchasesByParams">
+			<input name="getCancelledPurchasesByParams"
+					message="tns:getCancelledPurchasesByParams"/>
+			<output name="getCancelledPurchasesByParamsResponse"
+					message="tns:getCancelledPurchasesByParamsResponse"/>
+		</operation>
+		<operation name="getSalesReportOperDay">
+			<input name="getSalesReportOperDay"
+					message="tns:getSalesReportOperDay"/>
+			<output name="getSalesReportOperDayResponse"
+					message="tns:getSalesReportOperDayResponse"/>
+		</operation>
+		<operation name="getFullPurchasesByParams">
+			<input name="getFullPurchasesByParams"
+					message="tns:getFullPurchasesByParams"/>
+			<output name="getFullPurchasesByParamsResponse"
+					message="tns:getFullPurchasesByParamsResponse"/>
+		</operation>
+		<operation name="getReportDeferredByParams">
+			<input name="getReportDeferredByParams"
+					message="tns:getReportDeferredByParams"/>
+			<output name="getReportDeferredByParamsResponse"
+					message="tns:getReportDeferredByParamsResponse"/>
+		</operation>
+		<operation name="getReportDeferredByOperDay">
+			<input name="getReportDeferredByOperDay"
+					message="tns:getReportDeferredByOperDay"/>
+			<output name="getReportDeferredByOperDayResponse"
+					message="tns:getReportDeferredByOperDayResponse"/>
+		</operation>
+		<operation name="getZReportsByOperDayData">
+			<input name="getZReportsByOperDayData"
+					message="tns:getZReportsByOperDayData"/>
+			<output name="getZReportsByOperDayDataResponse"
+					message="tns:getZReportsByOperDayDataResponse"/>
+		</operation>
+		<operation name="getSalesReportByDay">
+			<input name="getSalesReportByDay"
+					message="tns:getSalesReportByDay"/>
+			<output name="getSalesReportByDayResponse"
+					message="tns:getSalesReportByDayResponse"/>
+		</operation>
+		<operation name="getSalesReportWithTax">
+			<input name="getSalesReportWithTax"
+					message="tns:getSalesReportWithTax"/>
+			<output name="getSalesReportWithTaxResponse"
+					message="tns:getSalesReportWithTaxResponse"/>
+		</operation>
+	</portType>
+	<binding name="FiscalInfoExportServiceSoapBinding"
+			type="tns:FiscalInfoExport">
+		<soapbind:binding style="document"
+				transport="http://schemas.xmlsoap.org/soap/http"/>
+		<operation name="getPurchasesByPeriodAndProduct">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getZReportsByParams">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getLoyResultsByPeriod">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getZReportsByPeriod">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getNewFullPurchasesByOperDay">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getPurchasesByOperDay">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getZReportsByOperDay">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getCancelledPurchasesByOperDay">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getLoyResultsByPeriodAndProduct">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getPurchasesByPeriod">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getNewPurchasesByParams">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="init">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getNewPurchasesByOperDay">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getPurchasesByParams">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getLoyResultsByPeriodAndShift">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getWithdrawalsByPeriod">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getNewZReportsByParams">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getIntroductionsByOperday">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getIntroductionsByPeriod">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getWithdrawalsByOperday">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getNewZReportsByOperDay">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getPurchasesByOperDayData">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getNonFiscalDocsByParams">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getCancelledPurchasesByParams">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getSalesReportOperDay">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getFullPurchasesByParams">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getReportDeferredByParams">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getReportDeferredByOperDay">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getZReportsByOperDayData">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getSalesReportByDay">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+		<operation name="getSalesReportWithTax">
+			<soapbind:operation style="document"/>
+			<input>
+				<soapbind:body use="literal"/>
+			</input>
+			<output>
+				<soapbind:body use="literal"/>
+			</output>
+		</operation>
+	</binding>
+	<service name="FiscalInfoExportService">
+		<port name="FiscalInfoExportPort"
+				binding="tns:FiscalInfoExportServiceSoapBinding">
+			<soapbind:address location="http://192.168.2.67:8090/SET-ERPIntegration/FiscalInfoExport"/>
+		</port>
+	</service>
+</definitions>

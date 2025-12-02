@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="94575af5-294f-4b7f-baf8-e0fd075ed7a6" extendedConfigurationObject="64369b69-ba08-4fe8-8db7-95545156f063">
+  <name>ТН_Изменено</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:SubsystemExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <content>Extended</content>
+  </extension>
+  <content>DataProcessor.ПечатьЭтикетокИЦенников2_5</content>
+</mdclass:Subsystem>

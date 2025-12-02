@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b5270c4b-9d59-43e7-a9ec-b03b98b89392">
+  <name>ла_РегистрацияДокументовДляДомино</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрация документов для домино</value>
+  </synonym>
+  <source>
+    <types>DocumentObject.СписаниеНедостачТоваров</types>
+    <types>DocumentObject.РасходныйКассовыйОрдер</types>
+    <types>DocumentObject.ВнутреннееПотребление</types>
+    <types>DocumentObject.ТН_ПереоценкаТоваров</types>
+    <types>DocumentObject.ПеремещениеТоваров</types>
+    <types>DocumentObject.ПоступлениеТоваровОтХранителя</types>
+    <types>DocumentObject.ПересчетТоваров</types>
+    <types>DocumentObject.ПередачаТоваровХранителю</types>
+    <types>DocumentObject.ТН_ЛокальнаяИнвентаризация</types>
+    <types>DocumentObject.ПриобретениеТоваровУслуг</types>
+    <types>DocumentObject.ТН_ПриказНаДобавлениеТоваровВСоглашение</types>
+    <types>DocumentObject.ТН_ПриказНаИсключениеТоваровИзСоглашение</types>
+    <types>DocumentObject.ВозвратТоваровПоставщику</types>
+    <types>DocumentObject.ОприходованиеИзлишковТоваров</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.ла_РегистрацияДокументовКОбменам.ОбменДаннымиОбменУправлениеТорговлейДоминоПередЗаписьюДокумента</handler>
+</mdclass:EventSubscription>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExchangePlan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="0bc70e50-8cde-4877-bf7f-82bd8708a287" extendedConfigurationObject="839536fe-5d5e-4e4c-ac5f-c29575aaf17f" thisNode="ddb528f3-d7cd-4054-82ab-323234ca8d6b">
+  <producedTypes>
+    <objectType typeId="7f926dca-ab7a-47af-a3fa-f0632c4131ca" valueTypeId="5ba7f9d1-27ba-44a5-bab8-e62d0302b703"/>
+    <refType typeId="6794498d-cb22-49bc-ab17-80dc423e399e" valueTypeId="0485e5d1-2cd3-4503-9632-5e12b4094f90"/>
+    <selectionType typeId="37ce30d8-993f-473c-b0d9-617ad959b744" valueTypeId="79ef1c18-558a-40f9-b886-508624daa4c0"/>
+    <listType typeId="fec03fba-17e2-4120-ba08-242b4003cc1c" valueTypeId="6ae686a9-32ad-41e3-a502-9b45debd6c08"/>
+    <managerType typeId="ae5e707b-1f78-47df-ab01-a0107d0563be" valueTypeId="c6aeaaa1-7da5-4824-a783-66c2abdecb94"/>
+  </producedTypes>
+  <name>ла_УТДомино</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ExchangePlanExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <tabularSections uuid="9a3eddd0-3429-440c-989e-b71f3cfd8bf3" extendedConfigurationObject="c7c9246b-465e-4e76-bb0d-57dea0150209">
+    <producedTypes>
+      <objectType typeId="b6729e4e-b059-48fa-91cb-631f33037f3e" valueTypeId="01de00bf-70c2-4fe5-a743-6504c8d44efa"/>
+      <rowType typeId="8929247c-a003-4e6c-b056-cf68300fd6d3" valueTypeId="aa2a90f3-4086-40ff-8cd7-6541114313d8"/>
+    </producedTypes>
+    <name>Подразделения</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+    <attributes uuid="d38eaa51-1dbf-48a0-9ab9-114880fff98b" extendedConfigurationObject="1c834612-5d9c-4918-b1dc-42935874e0ad">
+      <name>Подразделение</name>
+      <objectBelonging>Adopted</objectBelonging>
+      <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+        <extendedConfigurationObject>Checked</extendedConfigurationObject>
+        <typeExtension>
+          <types>
+            <state>Checked</state>
+            <type>CatalogRef.СтруктураПредприятия</type>
+          </types>
+        </typeExtension>
+      </extension>
+    </attributes>
+  </tabularSections>
+  <forms uuid="2fc3804a-4c3d-438c-bcbc-d4ccef9c3d3c" extendedConfigurationObject="272b51a9-43cf-4ddf-92d7-3169d8d03df6">
+    <name>ФормаУзла</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:ExchangePlan>

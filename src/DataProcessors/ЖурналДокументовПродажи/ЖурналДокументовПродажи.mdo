@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="ec3797f1-9f2b-4c53-8ae6-cb2ce97a2df5" extendedConfigurationObject="9442c42a-1265-415a-8691-6835a1a67c8b">
+  <producedTypes>
+    <objectType typeId="9256959a-c006-425b-ab32-f8de2a5384e9" valueTypeId="600bbf93-0c90-44af-9c9b-53127c5e7b85"/>
+    <managerType typeId="64d250e0-4b1f-44a9-8e99-45c5cb4a9fdd" valueTypeId="8a5e837a-8f28-4e83-8a70-302424ef5d70"/>
+  </producedTypes>
+  <name>ЖурналДокументовПродажи</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DataProcessorExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <commands uuid="9bdd06b1-e743-420f-afb3-f16dd57e3c41" extendedConfigurationObject="6688d937-2a34-4e9b-bd1d-3dc74396ca8b">
+    <name>ДокументыПродажи</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicCommandExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <group>Checked</group>
+      <commandParameterTypeExtension/>
+    </extension>
+    <group>NavigationPanelImportant</group>
+  </commands>
+  <commands uuid="f34fc09b-cf8a-493e-b0fc-d7d27f58f285" extendedConfigurationObject="aaae2263-99da-4cf9-96b3-11ec2535765b">
+    <name>НакладныеКОформлению</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicCommandExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <group>Checked</group>
+      <commandParameterTypeExtension/>
+    </extension>
+    <group>NavigationPanelOrdinary</group>
+  </commands>
+  <commands uuid="6b96e497-7830-407f-838f-418606dc80a8" extendedConfigurationObject="2afecdbc-4c29-4589-889b-4ddb8ea4011f">
+    <name>ВозвратыКОформлению</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicCommandExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <group>Checked</group>
+      <commandParameterTypeExtension/>
+    </extension>
+    <group>NavigationPanelOrdinary</group>
+  </commands>
+</mdclass:DataProcessor>

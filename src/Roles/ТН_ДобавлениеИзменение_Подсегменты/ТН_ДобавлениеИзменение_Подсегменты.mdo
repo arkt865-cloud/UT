@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="82928326-74b0-4c2b-b2e8-7231d278da45">
+  <name>ТН_ДобавлениеИзменение_Подсегменты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Права на добавление/изменение данных справочника Подсегменты</value>
+  </synonym>
+</mdclass:Role>

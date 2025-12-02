@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="63c9cfef-cbe9-4385-b07b-b0ec35937609" extendedConfigurationObject="94cb8fd8-e78e-4367-870e-e56a7e5e245d">
+  <producedTypes>
+    <selectionType typeId="fc7bb36e-3fc7-428c-a7da-e06bea7bb269" valueTypeId="d32289d2-0680-4c19-9eac-ac2b8a4502f4"/>
+    <listType typeId="c72bc688-65cd-4aae-a98f-90803e0d1e68" valueTypeId="1dec62bc-82a6-4cd5-8443-7d1d7918e9d5"/>
+    <managerType typeId="2aa2912d-13c0-478a-9e1f-2466b8c2b811" valueTypeId="0dbafc9a-425a-491b-b1da-69eb0a27b770"/>
+    <recordSetType typeId="cdfca2f5-e53d-4641-afd1-2f0c08687198" valueTypeId="3204aad2-2463-49a6-91cc-727e0cf22dc5"/>
+    <recordKeyType typeId="0e24ce24-c0e5-430c-95f5-b329e294c6ac" valueTypeId="1bc73fa6-c901-4190-b987-cbd7221c419f"/>
+    <recordType typeId="946051cc-1ed1-4dde-8842-e4b83e9b1c8b" valueTypeId="3df07b21-394f-4142-9621-12869fe4ef23"/>
+    <recordManagerType typeId="638b1a12-2f61-4a73-922d-9f2418778074" valueTypeId="6d5024c4-87cd-4eb8-bd1e-b5716f0d0419"/>
+  </producedTypes>
+  <name>СостоянияПоОбъектамУчетаЭДО</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <resources uuid="76d51cee-c0a0-403b-97ff-03af0dd0ca11" extendedConfigurationObject="9eb44008-3db8-4c27-940d-149dfe89ffe0">
+    <name>СостояниеЭДО</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>EnumRef.СостоянияДокументовЭДО</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </resources>
+  <attributes uuid="591ccc11-7893-4b78-ae20-39389cce4e9e" extendedConfigurationObject="cb90bdf4-c492-45ef-b596-12109e8f7847">
+    <name>ПредставлениеСостояния</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>String</type>
+        </types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </typeExtension>
+    </extension>
+  </attributes>
+  <dimensions uuid="082b02b6-fdef-40c8-8448-f8ce36b26440" extendedConfigurationObject="bb074754-23ca-4d93-98f1-533aec10d349">
+    <name>СсылкаНаОбъект</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFeatureExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <typeExtension>
+        <types>
+          <state>Checked</state>
+          <type>DefinedType.ОснованияЭлектронныхДокументовЭДО</type>
+        </types>
+      </typeExtension>
+    </extension>
+  </dimensions>
+</mdclass:InformationRegister>

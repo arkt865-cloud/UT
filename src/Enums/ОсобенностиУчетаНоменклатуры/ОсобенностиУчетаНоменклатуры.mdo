@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7fd099a4-e9c0-4fc9-b5fd-b588f8479a21" extendedConfigurationObject="36cfa39c-01d9-4c3a-8c10-a3ead316525f">
+  <producedTypes>
+    <refType typeId="d5018af2-494d-436b-9e89-770a8fec3921" valueTypeId="f9451dad-4ee3-4d8e-9e8e-57aad21ce8f2"/>
+    <listType typeId="4538a174-761b-413f-8acc-46092a98094f" valueTypeId="1487c1cb-4ad6-41c6-9b7a-f4981ff394d4"/>
+    <managerType typeId="376affe2-bfff-4d2c-a43c-11f4453a2ae2" valueTypeId="39e29e5f-5ddf-4752-bc37-bf12edfeb961"/>
+  </producedTypes>
+  <name>ОсобенностиУчетаНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="ac729ee8-330e-4382-bce6-e81c6021ac00" extendedConfigurationObject="8cc0bd9c-3c71-42d9-9e91-0e24c5f27eae">
+    <name>БезОсобенностейУчета</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="a5723f19-4501-41a4-b9d6-a057a8810a09" extendedConfigurationObject="40a55c86-9e43-4849-9e41-8d0bb9ee9c44">
+    <name>ОрганизациейПродавцом</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="b7c58abf-27dd-4adc-b17a-90e38d7207f7" extendedConfigurationObject="8ab3d8a7-e3f0-41d4-8628-228c473bca61">
+    <name>ТабачнаяПродукция</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="4abc2aea-8f20-4a2f-a56c-104bf3f97d06" extendedConfigurationObject="18beb79a-7168-4553-bf8b-d5feabee5519">
+    <name>АлкогольнаяПродукция</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="1786c1a6-69be-49db-997f-5b9f5af49366" extendedConfigurationObject="2144c1da-5bd3-4ec9-82ff-0f3a520ff42d">
+    <name>Пиво</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="23ddaef7-26a4-4c54-b7b8-cef5bb64bda1" extendedConfigurationObject="38df1afa-c663-4ce3-8811-9aaa4c45a70f">
+    <name>ПодконтрольнаяПродукцияВЕТИС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="1e3a9f95-5a78-4c40-85c2-f5d84fb17cfa" extendedConfigurationObject="f8de127d-f301-4092-b21c-d8c040d7f110">
+    <name>МолочнаяПродукцияПодконтрольнаяВЕТИС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="71c4a8a1-995e-4c4e-be58-a18142334bd5" extendedConfigurationObject="963d583d-b0b7-4f78-93f2-f345a57b2e52">
+    <name>ОбувнаяПродукция</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="27f84a36-3d95-4ae7-9aeb-b6c351fceae0" extendedConfigurationObject="a494bac5-216b-465d-98a7-aea19a6110cf">
+    <name>Фотоаппараты</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="56015474-b888-416f-b854-a7b7b27a006a" extendedConfigurationObject="66dbb405-f2b6-484c-b39e-1516fc44aae4">
+    <name>СодержитДрагоценныеМатериалы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="db559509-c8b1-4a35-8e56-3cfbe5390e42" extendedConfigurationObject="688102d0-3988-4933-b8ca-d7ff343d6922">
+    <name>БАДы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="d2657bb1-db8a-49d0-90d4-2e676c340d5d" extendedConfigurationObject="e04e62d0-456b-4f6c-918d-34ece1e84a40">
+    <name>ПродукцияИзНатуральногоМеха</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="a72a7f7f-456f-4db3-8c9b-44ce70acc0b2" extendedConfigurationObject="df555a39-d642-448c-974c-5c3980d7c56c">
+    <name>КиЗГИСМ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="29f0236e-046a-433f-a25f-d2caaa414110" extendedConfigurationObject="b13a98d4-156f-4bc4-8d48-581c0796e760">
+    <name>ЛегкаяПромышленность</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="19eabaa3-03d3-475e-8cc4-f63a158724f5" extendedConfigurationObject="902ca9a4-718f-4e15-afba-d260bf44ab17">
+    <name>Шины</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="b0415db6-9bf0-409f-bcfc-9a811ca5f9fc" extendedConfigurationObject="f5a847a4-a878-4e54-b6a4-a130d3823deb">
+    <name>МолочнаяПродукцияБезВЕТИС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="38660dae-453f-4636-a172-7009bf3116b6" extendedConfigurationObject="4e3f3891-d8d9-47fc-a6cb-02b6e1fceb6c">
+    <name>Духи</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="f0c5b1d1-5bf2-4a7f-915f-034a310b8206" extendedConfigurationObject="49d51449-0773-4879-af87-fe60af24a448">
+    <name>НикотиносодержащаяПродукция</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="052d94a8-9468-4189-b328-255ab3ee595c" extendedConfigurationObject="ef9d7e89-b8bc-4b79-8c2d-53ce04e78805">
+    <name>Велосипеды</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="c905f339-2772-4b38-b7d5-bfbbfad5b694" extendedConfigurationObject="b5aaee82-6680-4189-81c3-34cd217e4b9d">
+    <name>КреслаКоляски</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="bdb01592-9cce-445c-b1af-6893e66dfccc" extendedConfigurationObject="89da3256-3db0-4a14-b3c6-020e44889ea5">
+    <name>АльтернативныйТабак</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="199719d1-5e96-4f38-8a49-1fcc9e1ab8cc" extendedConfigurationObject="4b67feb2-8010-4b6f-931c-56b738fe6460">
+    <name>УпакованнаяВода</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="955d8831-b953-4c06-bed2-38be6863bbcc" extendedConfigurationObject="c2e0ea6c-58a6-4750-8e2e-cd9c64ce8c62">
+    <name>Антисептики</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="9fa56394-380e-4ac6-aedf-c91980f597f4" extendedConfigurationObject="f7a2368d-2926-4de1-8ded-a537998a060b">
+    <name>БезалкогольноеПиво</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="f09f168d-23da-4767-9611-d5561ee4d9db" extendedConfigurationObject="2a83ac80-b5e5-4d54-95c0-60ac2c462094">
+    <name>СоковаяПродукция</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="6eed2079-8058-4de0-9419-7f7afc6ea524" extendedConfigurationObject="bca5af74-66f6-44f5-8fa6-cee0b448788a">
+    <name>ОрганизациейПоАгентскойСхеме</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="6da2d8f6-4681-490e-b802-31f3c360b53c" extendedConfigurationObject="c7cc0c7c-147d-47ff-b1e1-80827888a643">
+    <name>Партнером</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="d3c6628d-5304-4233-848b-0f9c40891009" extendedConfigurationObject="09b28058-9e20-4f98-b3e6-d3d44d9e34b1">
+    <name>ПарфюмерныеИКосметическиеСредстваИБытоваяХимия</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="53d680d0-3686-4df8-b423-4fcd7dc04747" extendedConfigurationObject="339fd578-6b68-4840-96b4-860439f565d9">
+    <name>КормаДляЖивотныхВлажныеБезВЕТИС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="7207dfee-b712-41de-afd4-4f8cbf4e0226" extendedConfigurationObject="30b98c2a-19d5-4019-b961-f66e2a42e8d6">
+    <name>КормаДляЖивотныхВлажныеПодконтрольныеВЕТИС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="494671c7-55e5-40f5-8317-9b7f30a2f47d" extendedConfigurationObject="3df529c8-e543-454c-a67a-86e4f5ce47c3">
+    <name>КормаДляЖивотныхПодконтрольныеВЕТИС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="43ba5674-4587-4262-ac8e-bc39b726b1f9" extendedConfigurationObject="ba5e1607-e6ef-499d-97ec-e5afbe6d4a8d">
+    <name>Бакалея</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="e38838d9-8346-4109-a89c-b4221e7a2a1c" extendedConfigurationObject="dbd7131f-2711-459e-b82f-f69563005a99">
+    <name>КормаДляЖивотныхБезВЕТИС</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="efe815ad-1f05-4d2a-865a-daef783979dc" extendedConfigurationObject="e0c02375-f20f-49a6-8208-5b0129eead86">
+    <name>ИгрыИИгрушкиДляДетей</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>
